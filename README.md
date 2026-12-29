@@ -66,14 +66,14 @@ Windows ships with Event Viewer, which is slow to filter across hundreds of chan
 
 | Module | What It Delivers |
 | --- | --- |
-| **Live Dashboard** | Single-ring glassy Start/Stop monitoring orb, live EPS telemetry chart, severity donut, unified event stream, animated alert bell, Windows OS drive footprint, and compact Intelligence Strip. |
-| **Configure & Telemetry Engine v5.0** | Auto-detects and deep-scans **only the Windows OS drive** (skipping secondary, removable, network drives, and reparse points); per-log toggles; async archive-before-clean (`.evtx`/`.gz` + SHA-256 + free-space guard); **120 targeted DFIR/Server channels** + safe OS discovery; **50 (+2 optional) GUID `auditpol` subcategories**; Event `4688` CmdLine; NTLM `8004`; DC LDAP `2889`; ACL-hardened PS transcripts; SMB1 audit; Defender + **all 19 official ASR rules**; 32 MB Firewall logging; opt-in `WinVerifyTrust`-verified **Sysmon Schema 4.90 XML**; full rollback snapshots. |
-| **Live Events Explorer & 3rd-Party Artifacts** | Uncapped virtualized filtering, double-click XML/JSON/OSSEM/LOLBAS/Atomic inspector, custom watch paths, and SHA-256-verified exports: **JSON**, formula-safe **CSV (CWE-1236)**, **NDJSON/SIEM**, and **HTML SOC report**. |
-| **Network Logs & Live Global GeoIP Map*** | Interactive `Natural Earth 1:110m` vector world map (`177` polygons) with Full-Screen mode, HD `16`/`64` country flags, animated route arcs, live socket enrichment, and **9 binary GeoIP/ASN/Proxy/VPN/Tor MMDBs** (`MaxMind GeoLite2`, `DB-IP`, `IPinfo Lite`, `IP2Location DB11/ASN/PX10`). |
+| **Live Dashboard** | Single-ring glassy Start/Stop monitoring orb, live auto-refresh EPS telemetry chart, severity donut, unified event stream, **animated alert bell with realistic chime**, Windows OS drive footprint, and compact Intelligence Strip. |
+| **Configure & Telemetry Engine v5.0** | Auto-detects and deep-scans **only the Windows OS drive** (skipping secondary, removable, network drives, and reparse points); auto-detects existing Windows logging state with verified turn-off; per-log toggles, Select/Deselect All, **permanent log file deletion** (Admin), and async archive-before-clean (`.evtx`/`.gz` + SHA-256 + free-space guard); **120 targeted DFIR/Server channels** + safe OS discovery; **50 (+2 optional) GUID `auditpol` subcategories**; Event `4688` CmdLine; NTLM `8004`; DC LDAP `2889`; ACL-hardened PS transcripts; SMB1 audit; Defender + **all 19 official ASR rules**; 32 MB Firewall logging; opt-in `WinVerifyTrust`-verified **Sysmon Schema 4.90 XML** (`20 MB` streaming cap); full rollback snapshots. |
+| **Live Events Explorer & 3rd-Party Artifacts** | Uncapped virtualized filtering, live file tail, **double-click full-detail inspector** (unwrapped complete paths + XML/JSON/OSSEM/LOLBAS/Atomic), custom watch paths, and SHA-256-verified exports: **JSON**, formula-safe **CSV (CWE-1236)**, **NDJSON/SIEM**, and **HTML SOC report**. |
+| **Network Logs & Live Global GeoIP Map*** | Interactive `Natural Earth 1:110m` vector world map (`177` polygons) with **Full-Screen view mode**, **all 249 HD `16`/`64` ISO 3166-1 country & territory flags**, animated route arcs, live socket enrichment, and **9 binary GeoIP/ASN/Proxy/VPN/Tor MMDBs** (`MaxMind GeoLite2`, `DB-IP`, `IPinfo Lite`, `IP2Location DB11/ASN/PX10`). |
 | **Threat & Anomaly Detection** | **159 built-in MITRE ATT&CK rules** (`WLMM-001`–`WLMM-159`) with tactic/severity/search filters, bulk Arm/Disarm, real-time **IoC Watchlist**, custom **Sigma-YAML** evaluation, and automatic **CISA KEV** alert enrichment (upgrading actively exploited ransomware CVEs to Critical). |
 | **Intelligence Hub** | Local `O(1)` analytics engine featuring Welford Z-score anomaly baselining, safe PowerShell Base64 UTF-16LE decoding + Shannon entropy scoring, 15-minute MITRE kill-chain correlation, noise clustering, and a composite `0–100` risk score. |
 | **DFIR & Hunt** | Persistence hunter, live Processes (SHA-256/SHA-1 + `WinVerifyTrust` + `signature-base`/`LOLDrivers`/`LOLBAS`) & sockets, OS artifacts (`Prefetch`, `Amcache`, `SRUM`, `Minidump`, `Hosts`), offline `.evtx` + Sigma/IoC hunter, **Rule Corpus & Samples** browser (`278` `.evtx` attack samples), 6-framework Compliance Matrix, and SHA-256 File Integrity Monitoring (FIM). |
-| **Forensics, Audit & Exports** | Compliance posture scoring, rollback snapshot manager, hash-chained `wlmm-audit.jsonl`, **1-Click Forensic Case Bundle (`.zip`)**, parallel storage analyzer, lossless `.gz` compressor, sound/theme/language settings, and tuning controls. |
+| **Forensics, Audit & Exports** | Compliance posture scoring, rollback snapshot manager, hash-chained `wlmm-audit.jsonl`, **1-Click Forensic Case Bundle (`.zip`)**, parallel storage analyzer, lossless `.gz` compressor, live **Dark Glass / Frosted Light Glass** themes, procedural startup/shutdown chimes, language/sound settings, and tuning controls. |
 
 ## Threat Intelligence & Tracking DB
 
@@ -90,8 +90,13 @@ When the optional `Tracking DB` folder sits next to `WLMM.exe` (or inside `%Prog
 
 ## Global Languages & Non-English Windows Safety
 
+<p align="center">
+  <img src="Assets/wlmm-flags-marquee.svg" alt="Animated marquee of all 249 ISO 3166-1 country and territory flags bundled offline inside WLMM Tracking DB for live GeoIP tracking, paired with 16 built-in UI languages and automatic RTL layout mirroring" width="100%" />
+</p>
+
 - **Auto-Detect + 16 Built-in Languages** (instant zero-restart switching from the top-bar globe selector or **Settings & Health**, `75/75` exact resource key parity across every shell/navigation/KPI/settings pack):
-  English · हिन्दी · Español · Français · Deutsch · Português · العربية (**RTL**) · 简体中文 · 繁體中文 · 日本語 · 한국어 · Русский · Bahasa Indonesia · Türkçe · Italiano · Nederlands — plus automatic **RTL layout mirroring** for `ar`, `he`, `ur`, `fa`, `ps`, `sd`, `yi`, and `ku` via `TextInfo.IsRightToLeft`.
+  English (`US`) · हिन्दी (`IN`) · Español (`ES`) · Français (`FR`) · Deutsch (`DE`) · Português (`BR`) · العربية (`SA` · **RTL**) · 简体中文 (`CN`) · 繁體中文 (`TW`) · 日本語 (`JP`) · 한국어 (`KR`) · Русский (`RU`) · Bahasa Indonesia (`ID`) · Türkçe (`TR`) · Italiano (`IT`) · Nederlands (`NL`) — plus automatic **RTL layout mirroring** for `ar`, `he`, `ur`, `fa`, `ps`, `sd`, `yi`, and `ku` via `TextInfo.IsRightToLeft`.
+- **249 Offline Country & Territory Flags:** Complete ISO 3166-1 flag packs (`16px` & `64px` HD PNGs) bundled inside `Tracking DB` power live country identification across Network Logs, the Full-Screen GeoIP map, and top-remote-country breakdowns.
 - **Locale-Independent OS APIs:** `auditpol` checks call **Win32 `AuditQuerySystemPolicy` (`advapi32.dll`)** by canonical GUID; PowerShell transcript ACLs use `WellKnownSidType` SIDs; Firewall logging reads Registry policy directly; service health checks numeric `STATE : 4` (`SERVICE_RUNNING`).
 - **Forensic Integrity:** Event IDs, IPs, file paths, hashes, tables, and SIEM exports (`ISO-8601 UTC` / `InvariantCulture`) remain strictly **LTR** regardless of UI language.
 
@@ -223,17 +228,26 @@ Yes. WLMM is released as free, open-source software under the **[MIT License](LI
 
 Released under the **[MIT License](LICENSE)**. Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Please report security vulnerabilities responsibly via [SECURITY.md](SECURITY.md).
 
-<table>
+<table width="100%">
   <tr>
-    <td width="88" align="center">
-      <img src="Assets/developer.png" alt="xpert4cyber developer avatar" width="68" height="68" />
+    <td width="96" align="center" valign="middle">
+      <img src="Assets/developer.png" alt="xpert4cyber developer avatar" width="72" height="72" />
     </td>
-    <td>
+    <td width="64%" valign="middle">
       <strong>Developed by <a href="https://github.com/xpert4cyber">xpert4cyber</a></strong><br/>
-      Free &amp; Open Source · MIT License · Community Supported<br/><br/>
+      Free &amp; Open Source · MIT License · Community Supported<br/>
+      Building offline-first Windows event log, SIEM, SOC &amp; DFIR defense tooling for global defenders.<br/><br/>
       <a href="https://github.com/xpert4cyber"><img src="https://img.shields.io/badge/GitHub-xpert4cyber-181717?style=flat-square&amp;logo=github" alt="Follow xpert4cyber on GitHub" /></a>
       &nbsp;
       <a href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G"><img src="https://img.shields.io/badge/Support%20%26%20Updates-Donate%20via%20PayPal-0070BA?style=flat-square&amp;logo=paypal" alt="Donate via PayPal to support WLMM" /></a>
+    </td>
+    <td width="24%" valign="middle">
+      <strong>Quick Links</strong><br/>
+      <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases">Releases (v2.0.0)</a><br/>
+      <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/issues">Issues &amp; Feedback</a><br/>
+      <a href="SECURITY.md">Security Policy</a><br/>
+      <a href="CONTRIBUTING.md">Contributing Guide</a><br/>
+      <a href="LICENSE">MIT License</a>
     </td>
   </tr>
 </table>
