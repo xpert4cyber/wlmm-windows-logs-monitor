@@ -30,8 +30,6 @@
   <a href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G">Donate</a>
 </p>
 
-<img src="Assets/wlmm-divider.svg" alt="" width="100%" />
-
 </div>
 
 ## Why WLMM?
@@ -53,10 +51,6 @@ Windows ships with Event Viewer, which is slow to filter across hundreds of chan
 
 <sub>*Loaded from the optional offline <code>Tracking DB\</code> folder included in the Complete Release ZIPs. WLMM runs cleanly in Lite Mode without <code>Tracking DB\</code>.</sub>
 
-<p align="center">
-  <img src="Assets/wlmm-divider.svg" alt="" width="100%" />
-</p>
-
 ## Architecture
 
 <p align="center">
@@ -67,10 +61,6 @@ Windows ships with Event Viewer, which is slow to filter across hundreds of chan
 - **No attack surface listeners:** Zero HTTP servers, WebSockets, or open localhost ports.
 - **Adaptive Load Governor:** Automatically switches between `ECO`, `BALANCED`, and `PROTECT` modes after scans so continuous monitoring stays responsive without lagging or hanging the host.
 - **Tamper-evident auditing:** Operations append to a SHA-256 hash-chained `wlmm-audit.jsonl` ledger with pre-change rollback snapshots.
-
-<p align="center">
-  <img src="Assets/wlmm-divider.svg" alt="" width="100%" />
-</p>
 
 ## Core Capabilities
 
@@ -105,10 +95,6 @@ When the optional `Tracking DB\` folder sits next to `WLMM.exe` (or inside `%Pro
 - **Locale-Independent OS APIs:** `auditpol` checks call **Win32 `AuditQuerySystemPolicy` (`advapi32.dll`)** by canonical GUID; PowerShell transcript ACLs use `WellKnownSidType` SIDs; Firewall logging reads Registry policy directly; service health checks numeric `STATE : 4` (`SERVICE_RUNNING`).
 - **Forensic Integrity:** Event IDs, IPs, file paths, hashes, tables, and SIEM exports (`ISO-8601 UTC` / `InvariantCulture`) remain strictly **LTR** regardless of UI language.
 
-<p align="center">
-  <img src="Assets/wlmm-divider.svg" alt="" width="100%" />
-</p>
-
 ## Verified Benchmarks
 
 <p align="center">
@@ -122,10 +108,6 @@ When the optional `Tracking DB\` folder sits next to `WLMM.exe` (or inside `%Pro
 | `AnalyzeTrackingDbStorage()` | `~90,000 ms` | **`18 ms`** | **~5,000× faster** |
 | `TrackingDb.LoadAll()` | `929 ms` | **`544 ms`** | **1.7× faster** |
 | Automated verification suites | — | **`282 / 282` passed** | **0 failures** |
-
-<p align="center">
-  <img src="Assets/wlmm-divider.svg" alt="" width="100%" />
-</p>
 
 ## Download &amp; Quick Start
 
@@ -179,10 +161,6 @@ signtool verify /pa /v WLMM.exe
 - **Hardware coverage:** `x64` was tested end-to-end on Windows 10/11 workstations (`282/282` automated checks passing); `ARM64` is cross-compiled and structurally verified (`PE_MACHINE=0xAA64`, intact manifest/SHA-256) and awaits physical ARM64 runtime testing. Windows Server features use Server-safe OS APIs and await testing on a live Domain Controller.
 - **Localization scope:** All `16` languages translate `75/75` shell, navigation, top bar, orb, KPI, settings, and window-control keys (with RTL mirroring); inner technical forensic tables remain in English for precision.
 
-<p align="center">
-  <img src="Assets/wlmm-divider.svg" alt="" width="100%" />
-</p>
-
 ## FAQ
 
 ### What is WLMM and how is it different from Windows Event Viewer?
@@ -209,22 +187,21 @@ Public release binaries are currently unsigned because they do not yet carry a p
 ### Is WLMM free for personal and commercial use?
 Yes. WLMM is released as free, open-source software under the **[MIT License](LICENSE)**, permitting personal, educational, SOC/DFIR, and commercial use.
 
-<p align="center">
-  <img src="Assets/wlmm-divider.svg" alt="" width="100%" />
-</p>
-
 ## Open Source, Security &amp; Support
 
 Released under the **[MIT License](LICENSE)**. Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Please report security vulnerabilities responsibly via [SECURITY.md](SECURITY.md).
 
-<p align="center">
-  <a href="https://github.com/xpert4cyber">
-    <img src="Assets/wlmm-developer.svg" alt="Developed by xpert4cyber — Free &amp; Open Source, MIT License, Community Supported" width="100%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/xpert4cyber"><img src="https://img.shields.io/badge/GitHub-xpert4cyber-181717?style=for-the-badge&amp;logo=github" alt="Follow xpert4cyber on GitHub" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G"><img src="https://img.shields.io/badge/Support%20%26%20Updates-Donate%20via%20PayPal-0070BA?style=for-the-badge&amp;logo=paypal&amp;logoColor=white" alt="Donate via PayPal to support WLMM" /></a>
-</p>
+<table>
+  <tr>
+    <td width="88" align="center">
+      <img src="Assets/developer.png" alt="xpert4cyber developer avatar" width="68" height="68" />
+    </td>
+    <td>
+      <strong>Developed by <a href="https://github.com/xpert4cyber">xpert4cyber</a></strong><br/>
+      Free &amp; Open Source · MIT License · Community Supported<br/><br/>
+      <a href="https://github.com/xpert4cyber"><img src="https://img.shields.io/badge/GitHub-xpert4cyber-181717?style=flat-square&amp;logo=github" alt="Follow xpert4cyber on GitHub" /></a>
+      &nbsp;
+      <a href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G"><img src="https://img.shields.io/badge/Support%20%26%20Updates-Donate%20via%20PayPal-0070BA?style=flat-square&amp;logo=paypal" alt="Donate via PayPal to support WLMM" /></a>
+    </td>
+  </tr>
+</table>
