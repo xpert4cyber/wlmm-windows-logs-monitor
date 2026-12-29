@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="16" viewBox="0 0 1200 16" aria-hidden="true">
+  <defs>
+    <linearGradient id="baseLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#22D3EE" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.55"/>
+      <stop offset="75%" stop-color="#6366F1" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="divClip">
+      <rect x="0" y="0" width="1200" height="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#divClip)">
+    <line x1="0" y1="8" x2="1200" y2="8" stroke="url(#baseLine)" stroke-width="1.2"/>
+    <rect x="-240" y="7" width="240" height="2" rx="1" fill="url(#pulseBeam)">
+      <animate attributeName="x" values="-240;1200" dur="4.6s" repeatCount="indefinite"/>
+    </rect>
+    <polygon points="600,3.5 604.5,8 600,12.5 595.5,8" fill="#22D3EE" fill-opacity="0.85">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+</svg>
