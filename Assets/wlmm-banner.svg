@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
      xmlns:dc="http://purl.org/dc/elements/1.1/"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-     width="1280" height="420" viewBox="0 0 1280 420"
+     width="1280" height="430" viewBox="0 0 1280 430"
      role="img" aria-labelledby="wlmm-banner-title wlmm-banner-desc">
   <title id="wlmm-banner-title">WLMM — Windows Logs Management &amp; Monitoring</title>
   <desc id="wlmm-banner-desc">WLMM is a free, MIT-licensed offline Windows event log manager, SIEM, SOC and DFIR monitor for Windows 10, Windows 11 and Windows Server (x64 and ARM64), featuring 159 built-in MITRE ATT&amp;CK rules, 14,012 external Sigma, Hayabusa, Elastic, Splunk and Sentinel rules, 1.1M+ threat IOCs, live GeoIP map, Sysmon 4.90 telemetry, CISA KEV enrichment, 16 languages with RTL support and zero open ports.</desc>
@@ -21,111 +22,116 @@
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050A14"/>
-      <stop offset="52%" stop-color="#0A1629"/>
+      <stop offset="52%" stop-color="#0A172B"/>
       <stop offset="100%" stop-color="#071322"/>
     </linearGradient>
 
     <linearGradient id="frameStroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.65"/>
-      <stop offset="45%" stop-color="#3B82F6" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0.55"/>
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.78"/>
+      <stop offset="48%" stop-color="#3B82F6" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.72"/>
     </linearGradient>
 
     <linearGradient id="topRail" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#22D3EE" stop-opacity="1"/>
-      <stop offset="65%" stop-color="#10B981" stop-opacity="1"/>
+      <stop offset="32%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="68%" stop-color="#10B981" stop-opacity="1"/>
       <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
     </linearGradient>
 
     <linearGradient id="wordmarkGrad" x1="0%" y1="0%" x2="100%" y2="90%">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="55%" stop-color="#E0F2FE"/>
+      <stop offset="52%" stop-color="#E0F2FE"/>
       <stop offset="100%" stop-color="#22D3EE"/>
     </linearGradient>
 
     <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#22D3EE"/>
-      <stop offset="55%" stop-color="#0EA5E9"/>
+      <stop offset="52%" stop-color="#0EA5E9"/>
       <stop offset="100%" stop-color="#10B981"/>
     </linearGradient>
 
     <linearGradient id="radarSweepGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.38"/>
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.5"/>
       <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
     </linearGradient>
 
     <linearGradient id="waveCyan" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.25"/>
-      <stop offset="50%" stop-color="#22D3EE" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0.9"/>
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.35"/>
+      <stop offset="48%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="waveFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
     </linearGradient>
 
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#11223D" stop-opacity="0.78"/>
-      <stop offset="100%" stop-color="#091426" stop-opacity="0.86"/>
+      <stop offset="0%" stop-color="#112440" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#091426" stop-opacity="0.9"/>
     </linearGradient>
 
     <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.28"/>
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.32"/>
       <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
     </radialGradient>
 
     <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.26"/>
       <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </radialGradient>
 
     <radialGradient id="glowIndigo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.26"/>
       <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="gridFade" cx="52%" cy="46%" r="58%">
+    <radialGradient id="gridFade" cx="52%" cy="46%" r="60%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
 
-    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="0.7"/>
-      <circle cx="0" cy="0" r="1.1" fill="#22D3EE" fill-opacity="0.18"/>
+    <pattern id="cyberGrid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#38BDF8" stroke-opacity="0.11" stroke-width="0.7"/>
+      <circle cx="0" cy="0" r="1.15" fill="#22D3EE" fill-opacity="0.22"/>
     </pattern>
 
     <mask id="gridMask">
-      <rect width="1280" height="420" fill="url(#gridFade)"/>
+      <rect width="1280" height="430" fill="url(#gridFade)"/>
     </mask>
 
     <clipPath id="outerClip">
-      <rect x="1" y="1" width="1278" height="418" rx="20"/>
+      <rect x="1" y="1" width="1278" height="428" rx="20"/>
     </clipPath>
 
     <clipPath id="radarClip">
-      <circle cx="1023" cy="192" r="98"/>
+      <circle cx="1023" cy="194" r="99"/>
     </clipPath>
 
     <clipPath id="waveClip">
-      <rect x="842" y="324" width="362" height="36"/>
+      <rect x="842" y="328" width="362" height="42"/>
     </clipPath>
 
     <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feGaussianBlur stdDeviation="3.4" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
 
-    <filter id="tinyGlow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+    <filter id="tinyGlow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
 
-    <path id="arcRoute1" d="M 946 218 Q 1005 128 1094 156"/>
-    <path id="arcRoute2" d="M 956 150 Q 1030 232 1104 204"/>
-    <path id="arcRoute3" d="M 982 260 Q 1044 198 1072 118"/>
+    <path id="arcRoute1" d="M 944 220 Q 1005 122 1096 154"/>
+    <path id="arcRoute2" d="M 954 148 Q 1030 236 1106 206"/>
+    <path id="arcRoute3" d="M 980 264 Q 1044 198 1074 116"/>
   </defs>
 
   <style>
@@ -135,232 +141,247 @@
 
   <!-- Base Frame -->
   <g clip-path="url(#outerClip)">
-    <rect width="1280" height="420" fill="url(#bgGrad)"/>
+    <rect width="1280" height="430" fill="url(#bgGrad)"/>
 
     <!-- Ambient Breathing Radial Glows -->
-    <circle cx="195" cy="110" r="280" fill="url(#glowCyan)">
-      <animate attributeName="opacity" values="0.72;1;0.72" dur="7s" repeatCount="indefinite"/>
+    <circle cx="195" cy="115" r="290" fill="url(#glowCyan)">
+      <animate attributeName="opacity" values="0.62;1;0.62" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="270;320;270" dur="6.4s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="1025" cy="195" r="270" fill="url(#glowEmerald)">
-      <animate attributeName="opacity" values="0.65;1;0.65" dur="8.5s" repeatCount="indefinite"/>
+    <circle cx="1025" cy="196" r="275" fill="url(#glowEmerald)">
+      <animate attributeName="opacity" values="0.58;1;0.58" dur="6s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="660" cy="360" r="240" fill="url(#glowIndigo)">
-      <animate attributeName="opacity" values="0.6;0.95;0.6" dur="9s" repeatCount="indefinite"/>
+    <circle cx="650" cy="368" r="250" fill="url(#glowIndigo)">
+      <animate attributeName="opacity" values="0.52;0.98;0.52" dur="6.8s" repeatCount="indefinite"/>
     </circle>
 
     <!-- Precision Grid Layer -->
-    <rect width="1280" height="420" fill="url(#cyberGrid)" mask="url(#gridMask)"/>
+    <rect width="1280" height="430" fill="url(#cyberGrid)" mask="url(#gridMask)"/>
 
-    <!-- Diagonal Glass Sheen -->
-    <polygon points="0,0 540,0 320,420 0,420" fill="#FFFFFF" fill-opacity="0.018"/>
-
-    <!-- Animated Top Laser Shimmer -->
-    <rect x="-380" y="0.5" width="380" height="3" fill="url(#topRail)">
-      <animate attributeName="x" values="-380;1280" begin="-2.2s" dur="5.2s" repeatCount="indefinite"/>
+    <!-- Subtle Vertical Scan Line Sweeping Across Banner -->
+    <rect x="-120" y="0" width="120" height="430" fill="#22D3EE" fill-opacity="0.032">
+      <animate attributeName="x" values="-140;1320" begin="-2s" dur="7.5s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- Subtle Bottom Accent Line -->
-    <line x1="58" y1="418" x2="1222" y2="418" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1"/>
+    <!-- Diagonal Glass Sheen -->
+    <polygon points="0,0 540,0 320,430 0,430" fill="#FFFFFF" fill-opacity="0.018"/>
+
+    <!-- Animated Top & Bottom Laser Rails -->
+    <rect x="-400" y="0" width="400" height="3.5" fill="url(#topRail)">
+      <animate attributeName="x" values="-400;1280" begin="-1.6s" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1280" y="426.5" width="380" height="3" fill="url(#topRail)">
+      <animate attributeName="x" values="1280;-380" begin="-0.9s" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
   </g>
 
   <!-- Outer Rounded Border -->
-  <rect x="1" y="1" width="1278" height="418" rx="20" fill="none" stroke="url(#frameStroke)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1278" height="428" rx="20" fill="none" stroke="url(#frameStroke)" stroke-width="1.6"/>
 
-  <!-- Minimal HUD Corner Brackets -->
-  <g stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.6" fill="none">
-    <path d="M 22 40 L 22 24 L 38 24"/>
-    <path d="M 1242 24 L 1258 24 L 1258 40"/>
-    <path d="M 22 380 L 22 396 L 38 396"/>
-    <path d="M 1242 396 L 1258 396 L 1258 380"/>
+  <!-- HUD Corner Brackets -->
+  <g stroke="#22D3EE" stroke-opacity="0.65" stroke-width="1.8" fill="none">
+    <path d="M 22 42 L 22 24 L 40 24"/>
+    <path d="M 1240 24 L 1258 24 L 1258 42"/>
+    <path d="M 22 388 L 22 406 L 40 406"/>
+    <path d="M 1240 406 L 1258 406 L 1258 388"/>
   </g>
 
   <!-- ==================== LEFT CONTENT COLUMN ==================== -->
   <g>
     <!-- Status Pill -->
-    <rect x="58" y="42" width="356" height="28" rx="14" fill="#0B1F33" fill-opacity="0.88" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="76" cy="56" r="4" fill="#10B981" filter="url(#tinyGlow)">
-      <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite"/>
+    <rect x="58" y="42" width="366" height="30" rx="15" fill="#0B2036" fill-opacity="0.92" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.1"/>
+    <circle cx="76" cy="57" r="4.2" fill="#10B981" filter="url(#tinyGlow)">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="76" cy="56" r="4" fill="none" stroke="#10B981" stroke-width="1.2">
-      <animate attributeName="r" values="4;10" dur="2.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.8;0" dur="2.2s" repeatCount="indefinite"/>
+    <circle cx="76" cy="57" r="4.2" fill="none" stroke="#10B981" stroke-width="1.4">
+      <animate attributeName="r" values="4.2;12" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="1.6s" repeatCount="indefinite"/>
     </circle>
-    <text x="91" y="60.5" class="mono" font-size="11" font-weight="600" fill="#A7F3D0" letter-spacing="0.9">OPEN SOURCE · MIT · OFFLINE-FIRST · v2.0.0</text>
+    <text x="93" y="61" class="mono" font-size="11.2" font-weight="600" fill="#A7F3D0" letter-spacing="0.9">OPEN SOURCE · MIT · OFFLINE-FIRST · v2.0.0</text>
 
     <!-- Main Brand Wordmark -->
-    <text x="56" y="142" class="sans" font-size="78" font-weight="800" fill="url(#wordmarkGrad)" letter-spacing="-1.5" filter="url(#softGlow)">WLMM</text>
+    <text x="56" y="146" class="sans" font-size="80" font-weight="800" fill="url(#wordmarkGrad)" letter-spacing="-1.5" filter="url(#softGlow)">WLMM</text>
 
     <!-- Platform Pill beside Wordmark -->
-    <rect x="326" y="102" width="168" height="26" rx="13" fill="#0E243D" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="410" y="119" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#7DD3FC" letter-spacing="0.6">x64 · ARM64 · .NET 10</text>
+    <rect x="330" y="104" width="176" height="28" rx="14" fill="#0F2844" fill-opacity="0.94" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.1"/>
+    <text x="418" y="122" text-anchor="middle" class="mono" font-size="11.2" font-weight="600" fill="#7DD3FC" letter-spacing="0.6">x64 · ARM64 · .NET 10</text>
 
     <!-- Full Entity Subtitle -->
-    <text x="58" y="179" class="sans" font-size="24" font-weight="600" fill="#E2E8F0" letter-spacing="0.1">Windows Logs Management &amp; Monitoring</text>
+    <text x="58" y="183" class="sans" font-size="25" font-weight="600" fill="#F1F5F9" letter-spacing="0.1">Windows Logs Management &amp; Monitoring</text>
 
     <!-- Direct AEO / GEO Definition -->
-    <text x="58" y="211" class="sans" font-size="15" fill="#94A3B8">Free offline Windows event log manager, SIEM, SOC &amp; DFIR monitor</text>
-    <text x="58" y="233" class="sans" font-size="15" fill="#94A3B8">for Windows 10, Windows 11 &amp; Windows Server — zero open ports.</text>
+    <text x="58" y="216" class="sans" font-size="15.2" fill="#A3B3C8">Free offline Windows event log manager, SIEM, SOC &amp; DFIR monitor</text>
+    <text x="58" y="238" class="sans" font-size="15.2" fill="#A3B3C8">for Windows 10, Windows 11 &amp; Windows Server — zero open ports.</text>
 
     <!-- 4 Glass Metric Cards -->
-    <!-- Card 1: 159 MITRE -->
-    <g transform="translate(58,266)">
-      <rect width="168" height="86" rx="12" fill="url(#cardBg)" stroke="#22D3EE" stroke-opacity="0.32" stroke-width="1"/>
-      <rect x="14" y="0" width="56" height="2.6" rx="1.3" fill="#22D3EE">
-        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" begin="0s" repeatCount="indefinite"/>
+    <g transform="translate(58,270)">
+      <rect width="168" height="88" rx="12" fill="url(#cardBg)" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="1.1"/>
+      <rect x="14" y="0" width="60" height="3" rx="1.5" fill="#22D3EE">
+        <animate attributeName="width" values="36;92;36" dur="2.8s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="2.8s" begin="0s" repeatCount="indefinite"/>
       </rect>
-      <text x="16" y="38" class="sans" font-size="27" font-weight="800" fill="#F8FAFC">159</text>
-      <text x="16" y="59" class="sans" font-size="12" font-weight="600" fill="#7DD3FC">MITRE ATT&amp;CK</text>
-      <text x="16" y="75" class="mono" font-size="10.2" fill="#94A3B8">Built-in Rules</text>
+      <text x="16" y="40" class="sans" font-size="27" font-weight="800" fill="#F8FAFC">159</text>
+      <text x="16" y="61" class="sans" font-size="12" font-weight="600" fill="#7DD3FC">MITRE ATT&amp;CK</text>
+      <text x="16" y="77" class="mono" font-size="10.2" fill="#94A3B8">Built-in Rules</text>
     </g>
 
-    <!-- Card 2: 14,012 External Rules -->
-    <g transform="translate(240,266)">
-      <rect width="168" height="86" rx="12" fill="url(#cardBg)" stroke="#3B82F6" stroke-opacity="0.34" stroke-width="1"/>
-      <rect x="14" y="0" width="56" height="2.6" rx="1.3" fill="#3B82F6">
-        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" begin="0.8s" repeatCount="indefinite"/>
+    <g transform="translate(240,270)">
+      <rect width="168" height="88" rx="12" fill="url(#cardBg)" stroke="#3B82F6" stroke-opacity="0.42" stroke-width="1.1"/>
+      <rect x="14" y="0" width="60" height="3" rx="1.5" fill="#3B82F6">
+        <animate attributeName="width" values="36;92;36" dur="2.8s" begin="-0.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="2.8s" begin="-0.7s" repeatCount="indefinite"/>
       </rect>
-      <text x="16" y="38" class="sans" font-size="27" font-weight="800" fill="#F8FAFC">14,012</text>
-      <text x="16" y="59" class="sans" font-size="12" font-weight="600" fill="#93C5FD">External Rules</text>
-      <text x="16" y="75" class="mono" font-size="10.2" fill="#94A3B8">Sigma · Hayabusa</text>
+      <text x="16" y="40" class="sans" font-size="27" font-weight="800" fill="#F8FAFC">14,012</text>
+      <text x="16" y="61" class="sans" font-size="12" font-weight="600" fill="#93C5FD">External Rules</text>
+      <text x="16" y="77" class="mono" font-size="10.2" fill="#94A3B8">Sigma · Hayabusa</text>
     </g>
 
-    <!-- Card 3: 1.1M+ IOCs -->
-    <g transform="translate(422,266)">
-      <rect width="168" height="86" rx="12" fill="url(#cardBg)" stroke="#10B981" stroke-opacity="0.34" stroke-width="1"/>
-      <rect x="14" y="0" width="56" height="2.6" rx="1.3" fill="#10B981">
-        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" begin="1.6s" repeatCount="indefinite"/>
+    <g transform="translate(422,270)">
+      <rect width="168" height="88" rx="12" fill="url(#cardBg)" stroke="#10B981" stroke-opacity="0.42" stroke-width="1.1"/>
+      <rect x="14" y="0" width="60" height="3" rx="1.5" fill="#10B981">
+        <animate attributeName="width" values="36;92;36" dur="2.8s" begin="-1.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="2.8s" begin="-1.4s" repeatCount="indefinite"/>
       </rect>
-      <text x="16" y="38" class="sans" font-size="27" font-weight="800" fill="#F8FAFC">1.1M+</text>
-      <text x="16" y="59" class="sans" font-size="12" font-weight="600" fill="#6EE7B7">Threat IOCs</text>
-      <text x="16" y="75" class="mono" font-size="10.2" fill="#94A3B8">9 GeoIP MMDBs</text>
+      <text x="16" y="40" class="sans" font-size="27" font-weight="800" fill="#F8FAFC">1.1M+</text>
+      <text x="16" y="61" class="sans" font-size="12" font-weight="600" fill="#6EE7B7">Threat IOCs</text>
+      <text x="16" y="77" class="mono" font-size="10.2" fill="#94A3B8">9 GeoIP MMDBs</text>
     </g>
 
-    <!-- Card 4: 16 + RTL -->
-    <g transform="translate(604,266)">
-      <rect width="168" height="86" rx="12" fill="url(#cardBg)" stroke="#8B5CF6" stroke-opacity="0.36" stroke-width="1"/>
-      <rect x="14" y="0" width="56" height="2.6" rx="1.3" fill="#A78BFA">
-        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" begin="2.4s" repeatCount="indefinite"/>
+    <g transform="translate(604,270)">
+      <rect width="168" height="88" rx="12" fill="url(#cardBg)" stroke="#8B5CF6" stroke-opacity="0.44" stroke-width="1.1"/>
+      <rect x="14" y="0" width="60" height="3" rx="1.5" fill="#A78BFA">
+        <animate attributeName="width" values="36;92;36" dur="2.8s" begin="-2.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="2.8s" begin="-2.1s" repeatCount="indefinite"/>
       </rect>
-      <text x="16" y="38" class="sans" font-size="27" font-weight="800" fill="#F8FAFC">16 + RTL</text>
-      <text x="16" y="59" class="sans" font-size="12" font-weight="600" fill="#C4B5FD">Global Locales</text>
-      <text x="16" y="75" class="mono" font-size="10.2" fill="#94A3B8">Zero Open Ports</text>
+      <text x="16" y="40" class="sans" font-size="27" font-weight="800" fill="#F8FAFC">16 + RTL</text>
+      <text x="16" y="61" class="sans" font-size="12" font-weight="600" fill="#C4B5FD">Global Locales</text>
+      <text x="16" y="77" class="mono" font-size="10.2" fill="#94A3B8">Zero Open Ports</text>
     </g>
 
     <!-- Bottom Provenance Strip -->
-    <text x="58" y="386" class="mono" font-size="11" fill="#64748B" letter-spacing="0.3">Sysmon 4.90  ·  CISA KEV (1,870 CVEs)  ·  LOLBAS  ·  LOLRMM  ·  HijackLibs  ·  by xpert4cyber</text>
+    <text x="58" y="392" class="mono" font-size="11" fill="#7B8EA8" letter-spacing="0.3">Sysmon 4.90  ·  CISA KEV (1,870 CVEs)  ·  LOLBAS  ·  LOLRMM  ·  HijackLibs  ·  by xpert4cyber</text>
   </g>
 
   <!-- ==================== RIGHT TELEMETRY HUD PANEL ==================== -->
   <g>
-    <!-- Panel Container -->
-    <rect x="816" y="36" width="414" height="348" rx="16" fill="#071324" fill-opacity="0.78" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2"/>
+    <rect x="816" y="36" width="414" height="358" rx="16" fill="#071324" fill-opacity="0.82" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1.3"/>
 
     <!-- Header Row -->
-    <circle cx="840" cy="60" r="3.5" fill="#22D3EE">
-      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+    <circle cx="840" cy="60" r="3.8" fill="#22D3EE" filter="url(#tinyGlow)">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="852" y="64" class="mono" font-size="11" font-weight="600" fill="#CBD5E1" letter-spacing="0.9">SOC TELEMETRY CORE</text>
-    <text x="1206" y="64" text-anchor="end" class="mono" font-size="10.5" fill="#34D399" letter-spacing="0.5">IN-PROCESS · 0 PORTS</text>
-    <line x1="834" y1="78" x2="1212" y2="78" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="853" y="64" class="mono" font-size="11" font-weight="700" fill="#E2E8F0" letter-spacing="0.9">SOC TELEMETRY CORE</text>
+    <text x="1206" y="64" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#34D399" letter-spacing="0.5">IN-PROCESS · 0 PORTS</text>
+    <line x1="834" y1="78" x2="1212" y2="78" stroke="#38BDF8" stroke-opacity="0.2" stroke-width="1"/>
 
     <!-- Animated Radar & GeoIP Globe Core -->
     <g>
-      <!-- Outer Subtle Ring -->
-      <circle cx="1023" cy="192" r="98" fill="#051020" fill-opacity="0.72" stroke="#22D3EE" stroke-opacity="0.26" stroke-width="1"/>
-      <circle cx="1023" cy="192" r="70" fill="none" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 4"/>
-      <circle cx="1023" cy="192" r="42" fill="none" stroke="#10B981" stroke-opacity="0.24" stroke-width="1"/>
+      <circle cx="1023" cy="194" r="99" fill="#051020" fill-opacity="0.82" stroke="#22D3EE" stroke-opacity="0.36" stroke-width="1.2"/>
+      <circle cx="1023" cy="194" r="70" fill="none" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="4 4">
+        <animate attributeName="stroke-dashoffset" from="0" to="16" dur="2.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1023" cy="194" r="42" fill="none" stroke="#10B981" stroke-opacity="0.3" stroke-width="1"/>
 
       <!-- Stylized Latitude/Longitude Ellipses -->
-      <g fill="none" stroke="#38BDF8" stroke-opacity="0.11" stroke-width="0.9">
-        <ellipse cx="1023" cy="192" rx="98" ry="38"/>
-        <ellipse cx="1023" cy="192" rx="46" ry="98"/>
-        <line x1="925" y1="192" x2="1121" y2="192"/>
-        <line x1="1023" y1="94" x2="1023" y2="290"/>
+      <g fill="none" stroke="#38BDF8" stroke-opacity="0.14" stroke-width="0.95">
+        <ellipse cx="1023" cy="194" rx="99" ry="38"/>
+        <ellipse cx="1023" cy="194" rx="46" ry="99"/>
+        <line x1="924" y1="194" x2="1122" y2="194"/>
+        <line x1="1023" y1="95" x2="1023" y2="293"/>
       </g>
 
-      <!-- Rotating Radar Sweep Wedge -->
+      <!-- Rotating Radar Sweep Wedge (fast & crisp) -->
       <g clip-path="url(#radarClip)">
-        <g transform="translate(1023,192)">
+        <g transform="translate(1023,194)">
           <g>
-            <path d="M 0 0 L 98 -28 A 102 102 0 0 1 70 74 Z" fill="url(#radarSweepGrad)"/>
-            <line x1="0" y1="0" x2="98" y2="-28" stroke="#22D3EE" stroke-opacity="0.75" stroke-width="1.3"/>
-            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6.5s" repeatCount="indefinite"/>
+            <path d="M 0 0 L 100 -34 A 106 106 0 0 1 68 82 Z" fill="url(#radarSweepGrad)"/>
+            <line x1="0" y1="0" x2="100" y2="-34" stroke="#22D3EE" stroke-opacity="0.92" stroke-width="1.7"/>
+            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4.6s" repeatCount="indefinite"/>
           </g>
         </g>
       </g>
 
-      <!-- Curved GeoIP Telemetry Arcs -->
-      <use href="#arcRoute1" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="3 4"/>
-      <use href="#arcRoute2" fill="none" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="3 4"/>
-      <use href="#arcRoute3" fill="none" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="1.1" stroke-dasharray="3 4"/>
+      <!-- Animated Marching GeoIP Telemetry Arcs -->
+      <use href="#arcRoute1" xlink:href="#arcRoute1" fill="none" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1.35" stroke-dasharray="4 4">
+        <animate attributeName="stroke-dashoffset" from="16" to="0" dur="1.4s" repeatCount="indefinite"/>
+      </use>
+      <use href="#arcRoute2" xlink:href="#arcRoute2" fill="none" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.35" stroke-dasharray="4 4">
+        <animate attributeName="stroke-dashoffset" from="16" to="0" dur="1.7s" repeatCount="indefinite"/>
+      </use>
+      <use href="#arcRoute3" xlink:href="#arcRoute3" fill="none" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.25" stroke-dasharray="4 4">
+        <animate attributeName="stroke-dashoffset" from="16" to="0" dur="1.5s" repeatCount="indefinite"/>
+      </use>
 
-      <!-- Moving Telemetry Packets along Arcs (negative begin keeps all active from frame 0) -->
-      <circle r="3" fill="#E0F2FE" filter="url(#tinyGlow)">
-        <animateMotion dur="3.4s" begin="-0.8s" repeatCount="indefinite">
-          <mpath href="#arcRoute1"/>
+      <!-- Moving Glowing Telemetry Packets (dual href + xlink:href) -->
+      <circle r="3.8" fill="#E0F2FE" filter="url(#tinyGlow)">
+        <animateMotion dur="2.6s" begin="-0.5s" repeatCount="indefinite">
+          <mpath href="#arcRoute1" xlink:href="#arcRoute1"/>
         </animateMotion>
       </circle>
-      <circle r="2.8" fill="#6EE7B7" filter="url(#tinyGlow)">
-        <animateMotion dur="4.1s" begin="-2.1s" repeatCount="indefinite">
-          <mpath href="#arcRoute2"/>
+      <circle r="3.5" fill="#6EE7B7" filter="url(#tinyGlow)">
+        <animateMotion dur="3.1s" begin="-1.4s" repeatCount="indefinite">
+          <mpath href="#arcRoute2" xlink:href="#arcRoute2"/>
         </animateMotion>
       </circle>
-      <circle r="2.6" fill="#C4B5FD" filter="url(#tinyGlow)">
-        <animateMotion dur="3.7s" begin="-1.4s" repeatCount="indefinite">
-          <mpath href="#arcRoute3"/>
+      <circle r="3.3" fill="#DDD6FE" filter="url(#tinyGlow)">
+        <animateMotion dur="2.9s" begin="-2s" repeatCount="indefinite">
+          <mpath href="#arcRoute3" xlink:href="#arcRoute3"/>
         </animateMotion>
       </circle>
 
-      <!-- GeoIP Beacon Nodes -->
-      <g>
-        <circle cx="946" cy="218" r="3.6" fill="#22D3EE" filter="url(#tinyGlow)"/>
-        <circle cx="1094" cy="156" r="3.6" fill="#34D399" filter="url(#tinyGlow)"/>
-        <circle cx="956" cy="150" r="3" fill="#38BDF8"/>
-        <circle cx="1104" cy="204" r="3.2" fill="#F59E0B">
-          <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="982" cy="260" r="2.8" fill="#A78BFA"/>
-        <circle cx="1072" cy="118" r="3" fill="#6EE7B7"/>
-      </g>
+      <!-- GeoIP Beacon Nodes with Pulse Rings -->
+      <circle cx="944" cy="220" r="3.8" fill="#22D3EE" filter="url(#tinyGlow)"/>
+      <circle cx="1096" cy="154" r="3.8" fill="#34D399" filter="url(#tinyGlow)"/>
+      <circle cx="1096" cy="154" r="4" fill="none" stroke="#34D399" stroke-width="1.2">
+        <animate attributeName="r" values="4;13" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.85;0" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="954" cy="148" r="3.2" fill="#38BDF8"/>
+      <circle cx="1106" cy="206" r="3.6" fill="#F59E0B" filter="url(#tinyGlow)">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="980" cy="264" r="3" fill="#A78BFA"/>
+      <circle cx="1074" cy="116" r="3.2" fill="#6EE7B7"/>
 
-      <!-- Shield Pulse Ring -->
-      <circle cx="1023" cy="192" r="27" fill="none" stroke="#22D3EE" stroke-width="1.4">
-        <animate attributeName="r" values="27;48" dur="3s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.7;0" dur="3s" repeatCount="indefinite"/>
+      <!-- Dual Expanding Sonar Rings from Shield -->
+      <circle cx="1023" cy="194" r="27" fill="none" stroke="#22D3EE" stroke-width="1.6">
+        <animate attributeName="r" values="27;64" dur="2.6s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.8;0" dur="2.6s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1023" cy="194" r="27" fill="none" stroke="#10B981" stroke-width="1.4">
+        <animate attributeName="r" values="27;64" dur="2.6s" begin="-1.3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0" dur="2.6s" begin="-1.3s" repeatCount="indefinite"/>
       </circle>
 
       <!-- Center Glowing WLMM Shield -->
-      <g transform="translate(1023,192)">
+      <g transform="translate(1023,194)">
         <path d="M 0 -27 L 22 -18 L 20 5 C 18 17 10 24 0 29 C -10 24 -18 17 -20 5 L -22 -18 Z"
-              fill="#071B30" stroke="url(#shieldGrad)" stroke-width="2.4" filter="url(#softGlow)"/>
-        <path d="M -8 1 L -2 7 L 10 -6" fill="none" stroke="#6EE7B7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+              fill="#071B30" stroke="url(#shieldGrad)" stroke-width="2.6" filter="url(#softGlow)"/>
+        <path d="M -8 1 L -2 7 L 10 -6" fill="none" stroke="#6EE7B7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
     </g>
 
     <!-- Bottom Live EPS Waveform Box -->
-    <rect x="836" y="304" width="374" height="62" rx="10" fill="#050F1E" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
-    <text x="850" y="321" class="mono" font-size="9.5" font-weight="600" fill="#94A3B8" letter-spacing="0.7">LIVE EPS STREAM</text>
-    <text x="1196" y="321" text-anchor="end" class="mono" font-size="9.5" fill="#22D3EE" letter-spacing="0.5">ADAPTIVE GOVERNOR</text>
+    <rect x="836" y="308" width="374" height="68" rx="10" fill="#050F1E" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+    <text x="850" y="325" class="mono" font-size="9.6" font-weight="600" fill="#94A3B8" letter-spacing="0.7">LIVE EPS STREAM</text>
+    <text x="1196" y="325" text-anchor="end" class="mono" font-size="9.6" font-weight="600" fill="#22D3EE" letter-spacing="0.5">ADAPTIVE GOVERNOR</text>
 
-    <!-- Horizontal Grid Guide Lines -->
-    <line x1="846" y1="336" x2="1200" y2="336" stroke="#38BDF8" stroke-opacity="0.1" stroke-width="0.7"/>
-    <line x1="846" y1="350" x2="1200" y2="350" stroke="#38BDF8" stroke-opacity="0.1" stroke-width="0.7"/>
+    <line x1="846" y1="342" x2="1200" y2="342" stroke="#38BDF8" stroke-opacity="0.12" stroke-width="0.7"/>
+    <line x1="846" y1="358" x2="1200" y2="358" stroke="#38BDF8" stroke-opacity="0.12" stroke-width="0.7"/>
 
-    <!-- Scrolling EPS Wave -->
+    <!-- Scrolling Oscilloscope Wave (continuous seamless translate loop!) -->
     <g clip-path="url(#waveClip)">
-      <path d="M 780 347 L 820 347 L 832 340 L 844 352 L 856 333 L 868 349 L 882 347 L 912 347 L 924 330 L 936 355 L 948 338 L 960 347 L 990 347 L 1002 335 L 1014 351 L 1026 328 L 1038 354 L 1050 342 L 1064 347 L 1094 347 L 1106 334 L 1118 352 L 1130 331 L 1142 350 L 1156 347 L 1188 347 L 1200 338 L 1212 352 L 1224 332 L 1236 347 L 1270 347"
-            fill="none" stroke="url(#waveCyan)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="140 22">
-        <animate attributeName="stroke-dashoffset" from="162" to="0" dur="3s" repeatCount="indefinite"/>
-      </path>
-      <path d="M 800 351 L 850 351 L 864 343 L 876 355 L 892 351 L 940 351 L 954 340 L 968 356 L 984 351 L 1034 351 L 1048 342 L 1062 355 L 1080 351 L 1130 351 L 1144 341 L 1158 356 L 1176 351 L 1230 351"
-            fill="none" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="70 18">
-        <animate attributeName="stroke-dashoffset" from="0" to="88" dur="4s" repeatCount="indefinite"/>
-      </path>
+      <g>
+        <path d="M 800 356 L 832 356 L 844 344 L 856 364 L 868 336 L 880 360 L 892 356 L 920 356 L 932 334 L 944 366 L 956 346 L 968 356 L 998 356 L 1010 342 L 1022 362 L 1034 333 L 1046 365 L 1058 349 L 1072 356 L 1100 356 L 1112 336 L 1124 364 L 1136 334 L 1148 362 L 1160 356 L 1188 356 L 1200 342 L 1212 364 L 1224 333 L 1236 362 L 1252 356 L 1280 356 L 1292 344 L 1304 364 L 1316 336 L 1328 360 L 1340 356 L 1368 356 L 1380 334 L 1392 366 L 1404 346 L 1416 356"
+              fill="none" stroke="url(#waveCyan)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 800 374 L 800 356 L 832 356 L 844 344 L 856 364 L 868 336 L 880 360 L 892 356 L 920 356 L 932 334 L 944 366 L 956 346 L 968 356 L 998 356 L 1010 342 L 1022 362 L 1034 333 L 1046 365 L 1058 349 L 1072 356 L 1100 356 L 1112 336 L 1124 364 L 1136 334 L 1148 362 L 1160 356 L 1188 356 L 1200 342 L 1212 364 L 1224 333 L 1236 362 L 1252 356 L 1280 356 L 1292 344 L 1304 364 L 1316 336 L 1328 360 L 1340 356 L 1368 356 L 1380 334 L 1392 366 L 1404 346 L 1416 356 L 1416 374 Z"
+              fill="url(#waveFill)"/>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-224 0" dur="3.4s" repeatCount="indefinite"/>
+      </g>
     </g>
 
-    <!-- Live Dot Indicator -->
-    <circle cx="1196" cy="347" r="3" fill="#22D3EE" filter="url(#tinyGlow)">
-      <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/>
+    <circle cx="1196" cy="356" r="3.4" fill="#22D3EE" filter="url(#tinyGlow)">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1s" repeatCount="indefinite"/>
     </circle>
   </g>
 </svg>
