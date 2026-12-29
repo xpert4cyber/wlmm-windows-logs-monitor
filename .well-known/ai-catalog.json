@@ -1,0 +1,66 @@
+{
+  "specVersion": "1.0",
+  "publisher": "wlmm.org",
+  "entries": [
+    {
+      "identifier": "urn:air:wlmm-org:wlmm-eventprism-home",
+      "displayName": "WLMM EventPrism Home",
+      "type": "text/html",
+      "url": "https://wlmm.org/",
+      "representativeQueries": [
+        "What is WLMM EventPrism?",
+        "Free offline Windows event log monitoring and DFIR tool"
+      ]
+    },
+    {
+      "identifier": "urn:air:wlmm-org:features-capabilities",
+      "displayName": "Features & Capabilities",
+      "type": "text/html",
+      "url": "https://wlmm.org/features.html",
+      "representativeQueries": [
+        "What detection rules and GeoIP features does WLMM include?",
+        "Does WLMM open any network ports or upload logs?"
+      ]
+    },
+    {
+      "identifier": "urn:air:wlmm-org:download-v2-0-0",
+      "displayName": "Download v2.0.0",
+      "type": "text/html",
+      "url": "https://wlmm.org/download.html",
+      "representativeQueries": [
+        "Where do I download WLMM v2.0.0 for Windows x64 or ARM64?",
+        "How do I verify WLMM SHA-256 checksums?"
+      ]
+    },
+    {
+      "identifier": "urn:air:wlmm-org:security-knowledge-base",
+      "displayName": "Security Knowledge Base",
+      "type": "text/html",
+      "url": "https://wlmm.org/knowledge-base.html",
+      "representativeQueries": [
+        "Search WLMM MITRE ATT&CK rules and CISA KEV CVEs",
+        "Look up LOLBAS, LOLRMM, HijackLibs, and LOLDrivers records"
+      ]
+    },
+    {
+      "identifier": "urn:air:wlmm-org:dfir-guides",
+      "displayName": "DFIR Guides",
+      "type": "text/html",
+      "url": "https://wlmm.org/guides.html",
+      "representativeQueries": [
+        "How to enable Windows Event ID 4688 command-line auditing",
+        "How to configure Sysmon and PowerShell Event ID 4104 logging"
+      ]
+    },
+    {
+      "identifier": "urn:air:wlmm-org:llms-index",
+      "displayName": "LLMs Index",
+      "type": "text/plain",
+      "url": "https://wlmm.org/llms.txt",
+      "representativeQueries": [
+        "Concise machine-readable overview of WLMM EventPrism",
+        "Canonical documentation links for wlmm.org"
+      ]
+    }
+  ]
+}
