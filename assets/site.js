@@ -116,4 +116,38 @@
     const h = (a.getAttribute("href") || "").split("/").pop().toLowerCase();
     if (h === cur) a.classList.add("active");
   });
+
+  // 7. Reliable Anchor Navigation & Target Spotlight (closes mega-menu & clears sticky header)
+  function highlightTarget(id) {
+    if (!id) return;
+    document.querySelectorAll(".is-targeted").forEach((el) => el.classList.remove("is-targeted"));
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.classList.add("is-targeted");
+    setTimeout(() => el.classList.remove("is-targeted"), 2600);
+  }
+  document.querySelectorAll(".mega-link, .feat-jump a, .footer-summary a").forEach((a) => {
+    a.addEventListener("click", (e) => {
+      closeAll();
+      if (drawer && drawer.classList.contains("open")) {
+        drawer.classList.remove("open");
+        if (menuBtn) { menuBtn.setAttribute("aria-expanded", "false"); menuBtn.textContent = "☰"; }
+        document.body.style.overflow = "";
+      }
+      const href = a.getAttribute("href") || "";
+      const hashIdx = href.indexOf("#");
+      if (hashIdx === -1) return;
+      const pathPart = href.slice(0, hashIdx).replace(/^\/+/, "").toLowerCase();
+      const frag = href.slice(hashIdx + 1);
+      const curPage = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+      if ((!pathPart || pathPart === curPage) && frag && document.getElementById(frag)) {
+        e.preventDefault();
+        history.pushState(null, "", "#" + frag);
+        document.getElementById(frag).scrollIntoView({ behavior: "smooth", block: "start" });
+        highlightTarget(frag);
+      }
+    });
+  });
+  window.addEventListener("hashchange", () => highlightTarget(location.hash.slice(1)));
+  if (location.hash) setTimeout(() => highlightTarget(location.hash.slice(1)), 120);
 })();

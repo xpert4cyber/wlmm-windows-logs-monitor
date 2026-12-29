@@ -66,28 +66,28 @@
                 <a class="mega-link" href="features.html#dashboard"><span class="mega-ico">◉</span>Live SOC Dashboard</a>
                 <a class="mega-link" href="features.html#scanner"><span class="mega-ico">⊞</span>OS-Drive Scanner <span class="pill-tag">WIN</span></a>
                 <a class="mega-link" href="features.html#telemetry"><span class="mega-ico">🛡</span>Telemetry Engine v5.0</a>
-                <a class="mega-link" href="guides/sysmon-windows-deployment-guide.html"><span class="mega-ico">⚡</span>Sysmon 4.90 Helper</a>
+                <a class="mega-link" href="features.html#events"><span class="mega-ico">≡</span>Live Events &amp; Inspector</a>
               </div>
               <div class="mega-col">
                 <h5>Detection &amp; Intel</h5>
-                <a class="mega-link" href="knowledge-base.html"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
+                <a class="mega-link" href="features.html#corpus"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
                 <a class="mega-link" href="features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
-                <a class="mega-link" href="features.html#intel"><span class="mega-ico">∿</span>Welford Anomaly Hub</a>
+                <a class="mega-link" href="features.html#intel"><span class="mega-ico">∿</span>Welford Intelligence Hub</a>
                 <a class="mega-link" href="knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
               </div>
               <div class="mega-col">
                 <h5>Network &amp; Global</h5>
                 <a class="mega-link" href="features.html#geoip"><span class="mega-ico">◎</span>Live GeoIP World Map <span class="pill-tag">OFFLINE</span></a>
-                <a class="mega-link" href="features.html#geoip"><span class="mega-ico">⚑</span>249 HD Country Flags</a>
+                <a class="mega-link" href="features.html#artifacts"><span class="mega-ico">▤</span>Third-Party Artifacts</a>
                 <a class="mega-link" href="features.html#global"><span class="mega-ico">文</span>16 Languages + RTL</a>
-                <a class="mega-link" href="features.html#geoip"><span class="mega-ico">⛨</span>9 GeoIP/Proxy MMDBs</a>
+                <a class="mega-link" href="features.html#analytics"><span class="mega-ico">▮</span>Analytics &amp; Governor</a>
               </div>
               <div class="mega-col">
                 <h5>DFIR &amp; Governance</h5>
                 <a class="mega-link" href="features.html#dfir"><span class="mega-ico">⌕</span>Offline EVTX Hunt</a>
-                <a class="mega-link" href="features.html#dfir"><span class="mega-ico">✓</span>6-Framework Compliance</a>
-                <a class="mega-link" href="features.html#dfir"><span class="mega-ico">⌑</span>SHA-256 FIM &amp; Audit</a>
-                <a class="mega-link" href="features.html#dfir"><span class="mega-ico">▤</span>1-Click Case Bundle ZIP</a>
+                <a class="mega-link" href="features.html#posture"><span class="mega-ico">✓</span>6-Framework Compliance</a>
+                <a class="mega-link" href="features.html#posture"><span class="mega-ico">⌑</span>SHA-256 FIM &amp; Audit</a>
+                <a class="mega-link" href="features.html#retention"><span class="mega-ico">◫</span>Retention &amp; Case ZIP</a>
               </div>
             </div>
             <div class="mega-footer">
@@ -163,22 +163,380 @@
   <main id="main">
     <section class="page-hero"><div class="container">
       <div class="breadcrumb"><a href="index.html">Home</a> / <span>Features</span></div>
-      <h1>WLMM EventPrism <span class="grad-lime">Features</span></h1>
-      <p style="color:var(--muted);max-width:68ch;">Every module executes natively inside one self-contained C#/WPF (<code>.NET 10</code>) Windows process—zero cloud uploads, zero loose helper scripts, zero open ports.</p>
+      <h1>WLMM EventPrism <span class="grad-lime">Complete Features</span></h1>
+      <p style="color:var(--muted);max-width:74ch;">Every module below corresponds directly to the real <strong>12 tabs and backend engines</strong> inside WLMM v2.0.0 (<code>C# / WPF / .NET 10</code>)—running 100% locally in one process with zero external browser, zero helper scripts, zero telemetry phone-home, and <strong>zero open network ports</strong>.</p>
     </div></section>
-    <section class="section"><div class="container">
-      <div class="feat-grid">
-        <article class="feat-card" id="dashboard"><div class="feat-top"><span class="feat-ico">◉</span><h2>Live SOC Dashboard</h2></div><p>Glassy Start/Stop orb, live auto-refresh EPS chart, severity donut, unified event stream, animated alert bell with realistic chime, OS-drive footprint, and compact Intelligence Strip.</p></article>
-        <article class="feat-card" id="scanner"><div class="feat-top"><span class="feat-ico">⊞</span><h2>OS-Drive-Only Deep Scanner</h2></div><p>Auto-detects the volume hosting Windows, ignores secondary/removable/network drives and reparse points, offers per-log toggles, Select/Deselect All, async archive-before-clean (<code>.evtx</code>/<code>.gz</code> + SHA-256), and permanent Admin log deletion.</p></article>
-        <article class="feat-card" id="telemetry"><div class="feat-top"><span class="feat-ico">🛡</span><h2>Enterprise Telemetry Engine v5.0</h2></div><p>Auto-detects current Windows logging state with verified turn-off. Configures 120 DFIR/Server channels, 50 (+2 optional) GUID <code>auditpol</code> subcategories, Event 4688 CmdLine, NTLM 8004, DC LDAP 2889, PS transcripts, 19 Defender ASR rules, 32 MB Firewall logging, and opt-in Sysmon 4.90.</p></article>
-        <article class="feat-card" id="events"><div class="feat-top"><span class="feat-ico">▤</span><h2>Live Events Explorer &amp; Inspector</h2></div><p>Uncapped virtualized filtering, live file tail, double-click full-detail inspector (unwrapped paths + XML/JSON/OSSEM/LOLBAS/Atomic), custom watch paths, and CWE-1236 formula-safe CSV/JSON/NDJSON/HTML exports.</p></article>
-        <article class="feat-card" id="geoip"><div class="feat-top"><span class="feat-ico">◎</span><h2>Network Logs &amp; Live GeoIP Map</h2></div><p>Interactive Natural Earth 1:110m vector world map (177 polygons) with Full-Screen mode, animated arcs, 9 offline GeoIP/ASN/Proxy/VPN/Tor MMDBs, and all 249 HD 16/64px ISO 3166-1 country flags.</p></article>
-        <article class="feat-card" id="corpus"><div class="feat-top"><span class="feat-ico">✦</span><h2>Rules, IOCs &amp; CISA KEV</h2></div><p>159 built-in MITRE rules (<code>WLMM-001</code>–<code>WLMM-159</code>), custom Sigma-YAML, IoC Watchlist, 14,012 external rules (SigmaHQ, Hayabusa, Elastic, Splunk, Sentinel), 1.1M+ IOCs, and 1,870 CISA KEV CVEs.</p></article>
-        <article class="feat-card" id="intel"><div class="feat-top"><span class="feat-ico">∿</span><h2>Local Intelligence Hub</h2></div><p>O(1) Welford Z-score anomaly baselining, safe PowerShell Base64 UTF-16LE decoder, Shannon entropy scoring, 15-minute MITRE kill-chain correlation, noise clustering, and 0–100 composite risk score.</p></article>
-        <article class="feat-card" id="dfir"><div class="feat-top"><span class="feat-ico">✓</span><h2>DFIR, FIM &amp; Case Bundles</h2></div><p>Persistence hunter, live Processes (<code>WinVerifyTrust</code> + SHA-256/SHA-1), OS artifacts (Prefetch, Amcache, SRUM, Minidump, Hosts), 278 EVTX attack samples, 6-framework Compliance Matrix, SHA-256 FIM, and 1-click Case Bundle ZIPs.</p></article>
-        <article class="feat-card" id="global"><div class="feat-top"><span class="feat-ico">文</span><h2>16 Languages, RTL &amp; Themes</h2></div><p>Instant zero-restart switching across 16 languages with automatic RTL mirroring (8 locales), Dark Glass &amp; Frosted Light Glass themes, and locale-independent Win32 auditing APIs.</p></article>
+    <section class="section" style="padding-top:34px;"><div class="container">
+      <nav class="feat-jump" aria-label="Jump to feature section">
+        <a href="#dashboard">◉ Live Dashboard</a>
+        <a href="#scanner">⊞ OS-Drive Scanner</a>
+        <a href="#telemetry">🛡 Telemetry v5.0</a>
+        <a href="#events">≡ Live Events</a>
+        <a href="#geoip">◎ Network &amp; GeoIP</a>
+        <a href="#artifacts">▤ 3rd-Party Artifacts</a>
+        <a href="#corpus">✦ Threat Detection</a>
+        <a href="#intel">◉ Intelligence Hub</a>
+        <a href="#dfir">⌕ DFIR &amp; Hunt</a>
+        <a href="#posture">✓ Audit &amp; Posture</a>
+        <a href="#analytics">▮ Analytics &amp; Governor</a>
+        <a href="#retention">◫ Retention &amp; Exports</a>
+        <a href="#global">文 16 Languages &amp; Themes</a>
+      </nav>
+
+      <div class="feat-detail-list">
+
+        <article class="feat-detail" id="dashboard">
+          <div class="feat-detail-head">
+            <span class="feat-ico">◉</span>
+            <div>
+              <h2>Live SOC Dashboard</h2>
+              <div class="feat-detail-meta">
+                <span class="feat-badge">Tab 1 · DashboardView.cs</span>
+                <span class="feat-badge">Real-Time Auto-Refresh</span>
+                <span class="feat-badge">Dark &amp; Light Glass</span>
+              </div>
+            </div>
+          </div>
+          <p>The primary command surface opens directly onto a live operational view of your Windows host—combining one-click monitoring controls, real-time KPIs, severity breakdowns, and instant alert awareness without switching screens.</p>
+          <div class="feat-cols">
+            <ul>
+              <li><strong>196px Glassy Start / Stop Orb:</strong> Animated monitoring toggle with live status indicator dot and clear state caption.</li>
+              <li><strong>6 Live KPI Tiles:</strong> Real-time counters for <em>Sources</em>, <em>Channels</em>, <em>Files</em>, <em>Events Per Second (EPS)</em>, <em>Alerts</em>, and <em>Enterprise Posture</em>—updating continuously while monitoring runs.</li>
+              <li><strong>Live Sparkline &amp; Severity Donut:</strong> Smooth EPS trend chart paired with color-coded Critical/High/Medium/Low/Info donut distribution.</li>
+              <li><strong>Alert Bell &amp; Procedural Chime:</strong> Animated bell icon with synthesized audio chimes (<code>SoundFx.cs</code>) for high-severity detections, plus a compact <strong>Intelligence Strip</strong> and OS-drive footprint summary.</li>
+            </ul>
+            <div class="feat-spec-box">
+              <p><strong>Module:</strong> <code>Views/DashboardView.cs</code>, <code>Controls/GlassyControls.cs</code>, <code>Controls/SoundFx.cs</code></p>
+              <p><strong>Data refresh:</strong> Live in-memory ticks throttled cleanly by the Adaptive Load Governor (<code>ECO</code> / <code>BALANCED</code> / <code>PROTECT</code>).</p>
+              <p><strong>Related:</strong> <a href="#events">Live Events Explorer</a> · <a href="#analytics">Adaptive Governor</a></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="feat-detail" id="scanner">
+          <div class="feat-detail-head">
+            <span class="feat-ico">⊞</span>
+            <div>
+              <h2>Configure &amp; OS-Drive-Only Deep Scanner</h2>
+              <div class="feat-detail-meta">
+                <span class="feat-badge">Tab 2 · ConfigureView.cs</span>
+                <span class="feat-badge">OS Volume Only</span>
+                <span class="feat-badge">Admin Delete + Audit</span>
+              </div>
+            </div>
+          </div>
+          <p>Built specifically to discover and manage logs strictly on the <strong>Windows installation drive</strong> (auto-detected, e.g., <code>C:\</code> or <code>D:\</code>)—protecting secondary storage, USB media, and network shares from unintended scans or deletions.</p>
+          <div class="feat-cols">
+            <ul>
+              <li><strong>OS-Drive Safety Isolation:</strong> Auto-detects the volume hosting Windows and explicitly skips secondary, removable, and network drives plus directory reparse points/symlinks.</li>
+              <li><strong>Deep Parallel Enumeration:</strong> Walks Windows event channels and OS-drive log/artifact folders with per-log checkboxes plus Select All / Deselect All controls.</li>
+              <li><strong>Async Archive-Before-Clean:</strong> Exports selected logs as <code>.evtx</code> or gzip-compressed <code>.gz</code> backups with streaming SHA-256 checksums recorded in <code>manifest.jsonl</code> before cleaning.</li>
+              <li><strong>Permanent Admin Delete Feature:</strong> Permanently deletes selected log files using elevated Administrator permissions when explicitly confirmed, logging every action to the hash-chained audit ledger.</li>
+            </ul>
+            <div class="feat-spec-box">
+              <p><strong>Module:</strong> <code>Views/ConfigureView.cs</code>, <code>Backend/DriveDeepScanner.cs</code></p>
+              <p><strong>Safety note:</strong> Always review selected paths and regulatory retention requirements before triggering permanent Admin deletion.</p>
+              <p><strong>Related:</strong> <a href="#retention">Retention &amp; Backups</a> · <a href="#artifacts">Third-Party Artifacts</a></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="feat-detail" id="telemetry">
+          <div class="feat-detail-head">
+            <span class="feat-ico">🛡</span>
+            <div>
+              <h2>Enterprise Telemetry Engine v5.0 &amp; Sysmon 4.90 Helper</h2>
+              <div class="feat-detail-meta">
+                <span class="feat-badge">120 DFIR/Server Channels</span>
+                <span class="feat-badge">50+2 GUID Auditpol</span>
+                <span class="feat-badge">Rollback Snapshots</span>
+              </div>
+            </div>
+          </div>
+          <p>One-click Windows maximum-logging baseline designed to work identically on <strong>English and non-English Windows</strong> installations—with automatic state detection, full rollback snapshots, and verified turn-off.</p>
+          <div class="feat-cols">
+            <ul>
+              <li><strong>120 Targeted Channels + OS Discovery:</strong> Enables high-value DFIR, PowerShell, Defender, TaskScheduler, TerminalServices, WMI, and Windows Server channels with sane circular caps.</li>
+              <li><strong>50 (+2 Optional) GUID Auditpol Subcategories:</strong> Queries and applies policies via canonical Win32 GUIDs and <code>AuditQuerySystemPolicy</code> so localized Windows editions never fail silently.</li>
+              <li><strong>Deep Telemetry Switches:</strong> Event <code>4688</code> full command lines, NTLM <code>8004</code>, Domain Controller LDAP <code>2889</code>, ACL-hardened PowerShell transcripts, <strong>19 Defender ASR rules</strong> + Network Protection, and <code>32 MB</code> Windows Firewall logging.</li>
+              <li><strong>Opt-In Sysmon Schema 4.90 Helper:</strong> Optional HTTPS download of Microsoft-signed Sysmon enforced with TLS 1.2+/1.3, <code>WinVerifyTrust</code> signature checking, and a <code>20 MB</code> byte-counting streaming cap (including chunked responses).</li>
+            </ul>
+            <div class="feat-spec-box">
+              <p><strong>Module:</strong> <code>EnterpriseTelemetryEngine.cs</code>, <code>EmbeddedTelemetryScript.cs</code>, <code>EmbeddedSysmonConfig.cs</code></p>
+              <p><strong>Rollback:</strong> Captures a complete baseline snapshot before applying changes so administrators can revert cleanly.</p>
+              <p><strong>Guides:</strong> <a href="guides/windows-maximum-logging-auditpol.html">GUID Auditpol</a> · <a href="guides/sysmon-windows-deployment-guide.html">Sysmon 4.90</a> · <a href="guides/windows-event-id-4688-command-line.html">Event 4688</a></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="feat-detail" id="events">
+          <div class="feat-detail-head">
+            <span class="feat-ico">≡</span>
+            <div>
+              <h2>Live Events Explorer, Live Tail &amp; Full-Detail Inspector</h2>
+              <div class="feat-detail-meta">
+                <span class="feat-badge">Tab 3 · WindowsEventMonitor.cs</span>
+                <span class="feat-badge">Virtualized Grid</span>
+                <span class="feat-badge">Unwrapped Full Inspector</span>
+              </div>
+            </div>
+          </div>
+          <p>Replaces sluggish legacy Event Viewer grids with an uncapped, virtualized live event stream supporting structured filtering, real-time file tailing, and complete unwrapped forensic inspection on double-click.</p>
+          <div class="feat-cols">
+            <ul>
+              <li><strong>Unified Real-Time Stream:</strong> Monitors native Windows Event channels (<code>WindowsEventMonitor.cs</code>) alongside custom text/log file watch paths (<code>FileLogMonitor.cs</code>) with live updating dates and timestamps.</li>
+              <li><strong>Double-Click Full-Detail Inspector:</strong> Opens every single field unwrapped and readable—full executable paths, complete command lines, raw XML/JSON, OSSEM data dictionary context, matching LOLBAS/Atomic hints, and copy buttons.</li>
+              <li><strong>Live Tail Window:</strong> Streams appending <code>.log</code> / <code>.txt</code> files in real time with optional line wrapping and instant search.</li>
+              <li><strong>Multi-Format Parsers:</strong> Parses EVTX, XML, JSON/NDJSON, CSV, and plain text logs (<code>LogParsers.cs</code>) with CWE-1236 formula-safe export options.</li>
+            </ul>
+            <div class="feat-spec-box">
+              <p><strong>Module:</strong> <code>WindowsEventMonitor.cs</code>, <code>FileLogMonitor.cs</code>, <code>LogParsers.cs</code>, <code>Views/AppDialogs.cs</code></p>
+              <p><strong>Related:</strong> <a href="guides/powershell-script-block-logging-4104.html">PowerShell Event 4104</a> · <a href="#retention">Safe Exports</a></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="feat-detail" id="geoip">
+          <div class="feat-detail-head">
+            <span class="feat-ico">◎</span>
+            <div>
+              <h2>Network Logs &amp; Live Global GeoIP World Map</h2>
+              <div class="feat-detail-meta">
+                <span class="feat-badge">Tab 4 · NetworkLogsView.cs</span>
+                <span class="feat-badge">9 Offline MMDBs</span>
+                <span class="feat-badge">249 ISO Flags</span>
+              </div>
+            </div>
+          </div>
+          <p>Tracks network-related Windows event and firewall logs in real time—enriching every remote public IP completely offline with country, city, ASN, organization, and Tor/VPN/Proxy risk signals on an animated vector world map.</p>
+          <div class="feat-cols">
+            <ul>
+              <li><strong>Natural Earth 1:110m Vector World Map:</strong> Offline canvas rendered from <code>177</code> real country polygons (<code>WorldMapLoader.cs</code>) with animated connection arcs, live endpoint pins, IPs, and country flags.</li>
+              <li><strong>Full-Screen Mode Toggle:</strong> Dedicated icon expands the live global GeoIP map edge-to-edge for SOC wall viewing, with a clean Exit Full-Screen mini icon.</li>
+              <li><strong>9 Offline GeoIP &amp; Threat MMDBs:</strong> Pure C# <code>MmdbReader.cs</code> resolves Country, City, ASN, ISP, Proxy, VPN, and Tor exit-node databases with zero external API calls.</li>
+              <li><strong>249 HD Country &amp; Territory Flags:</strong> Mini inline flags (<code>16px</code>/<code>64px</code>) appear consistently across Network Logs, tables, maps, and detection views for every detected ISO 3166-1 code.</li>
+            </ul>
+            <div class="feat-spec-box">
+              <p><strong>Module:</strong> <code>Views/NetworkLogsView.cs</code>, <code>Backend/MmdbReader.cs</code>, <code>Backend/WorldMapLoader.cs</code></p>
+              <p><strong>Live monitoring sync:</strong> Refreshes immediately as new network log events arrive during active monitoring.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="feat-detail" id="artifacts">
+          <div class="feat-detail-head">
+            <span class="feat-ico">▤</span>
+            <div>
+              <h2>Third-Party &amp; OS-Drive Log Artifacts</h2>
+              <div class="feat-detail-meta">
+                <span class="feat-badge">Tab 5 · Third-Party Artifacts</span>
+                <span class="feat-badge">Prefetch · Amcache · SRUM</span>
+              </div>
+            </div>
+          </div>
+          <p>Surfaces non-EVTX logs and Windows execution artifacts discovered across the primary OS volume—giving responders quick visibility into browsers, security tools, crash dumps, and forensic persistence records.</p>
+          <div class="feat-cols">
+            <ul>
+              <li><strong>Third-Party App Logs:</strong> Auto-catalogs application, installer, browser, and runtime logs found on the OS drive for rapid filtering, inspection, Live Tail, or archival.</li>
+              <li><strong>Windows Execution Artifacts:</strong> Tracks presence, size, timestamp, and risk status of <em>Prefetch</em>, <em>Amcache</em>, <em>SRUM</em>, <em>CrashDump / Minidump</em>, <em>PowerShell Transcripts</em>, and <em>RecycleBin</em> artifacts.</li>
+              <li><strong>Clean Unwrapped Viewing:</strong> Full absolute file paths and metadata display without clipping or abnormal table expansion.</li>
+            </ul>
+            <div class="feat-spec-box">
+              <p><strong>Module:</strong> <code>Views/OtherViews.cs</code>, <code>Backend/DriveDeepScanner.cs</code>, <code>Backend/DfirArtifactsCollector.cs</code></p>
+              <p><strong>Related:</strong> <a href="#scanner">OS-Drive Scanner</a> · <a href="#dfir">DFIR &amp; Hunt</a></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="feat-detail" id="corpus">
+          <div class="feat-detail-head">
+            <span class="feat-ico">✦</span>
+            <div>
+              <h2>Threat Detection &amp; Compressed Offline Corpus</h2>
+              <div class="feat-detail-meta">
+                <span class="feat-badge">Tab 6 · 159 Built-In Rules</span>
+                <span class="feat-badge">14,012 External Rules</span>
+                <span class="feat-badge">1.1M+ IOCs</span>
+              </div>
+            </div>
+          </div>
+          <p>Pairs WLMM's fast in-process MITRE ATT&amp;CK engine with a massively optimized offline <code>Tracking DB</code>—shrinking <strong>16.065 GiB</strong> of raw threat repositories down to <strong>2.694 GiB</strong> (<code>83.2%</code> smaller) without losing a single rule or indicator.</p>
+          <div class="feat-cols">
+            <ul>
+              <li><strong>159 Built-In MITRE Rules (<code>WLMM-001</code>–<code>WLMM-159</code>):</strong> Real-time alerts covering log clearing (<code>1102</code>/<code>104</code>), encoded PowerShell, LSASS/credential theft, ransomware shadow-copy deletion, LOLBins, brute force, Defender tampering, Kerberoasting, and persistence—with triage status (Open/Investigating/Closed).</li>
+              <li><strong>14,012 External Detection Rules:</strong> Streams <em>SigmaHQ</em>, <em>Hayabusa</em>, <em>Elastic</em>, <em>Splunk</em>, and <em>Azure Sentinel</em> packs directly from lossless ZIP bundles inside <code>Tracking DB</code>.</li>
+              <li><strong>Custom Sigma-YAML &amp; IoC Watchlist:</strong> Load and run your own custom detection YAML rules and custom IP/domain/hash watchlists via <code>CustomHuntEngine.cs</code>.</li>
+              <li><strong>1,109,536 Unified Threat IOCs + CISA KEV:</strong> Cross-checks IPs, domains, hashes, <code>1,870</code> CISA KEV CVEs, <code>LOLBAS</code>, <code>LOLDrivers</code>, <code>LOLRMM</code>, <code>HijackLibs</code>, <code>signature-base</code>, and SIMD-accelerated <code>ThreatHunting-Keywords</code>.</li>
+            </ul>
+            <div class="feat-spec-box">
+              <p><strong>Tracking DB Optimization:</strong> <code>16.065 GiB</code> (<code>531,323</code> files) → <strong><code>2.694 GiB</code> (<code>846</code> files)</strong>.</p>
+              <p><strong>Measured Speedups:</strong> <code>Corpus.LoadAll()</code> <strong>130× faster</strong> (<code>14,049 ms → 108 ms</code>); <code>AnalyzeTrackingDbStorage()</code> <strong>~5,000× faster</strong> (<code>~90s → 18 ms</code>).</p>
+              <p><strong>Browse online:</strong> <a href="knowledge-base.html">Search 4,631 JSON Records →</a></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="feat-detail" id="intel">
+          <div class="feat-detail-head">
+            <span class="feat-ico">◉</span>
+            <div>
+              <h2>Local Intelligence Hub</h2>
+              <div class="feat-detail-meta">
+                <span class="feat-badge">Tab 7 · IntelligenceView.cs</span>
+                <span class="feat-badge">Zero Cloud AI</span>
+                <span class="feat-badge">0–100 Risk Score</span>
+              </div>
+            </div>
+          </div>
+          <p>Deterministic, explainable local analytics built in pure C# (<code>LogIntelligenceEngine.cs</code>)—surfacing anomalies, deobfuscated scripts, and correlated multi-stage attack chains without uploading a single byte to an external AI API.</p>
+          <div class="feat-cols">
+            <ul>
+              <li><strong>O(1) Welford Z-Score Anomaly Baselining:</strong> Streaming mean/variance tracking flags sudden spikes in Event ID volume, logon failures, or process churn with constant memory.</li>
+              <li><strong>Safe PowerShell Base64 UTF-16LE Decoder:</strong> Automatically decodes <code>-EncodedCommand</code> payloads offline (never executes them) and exposes readable commands for analyst review.</li>
+              <li><strong>Shannon Entropy Scoring:</strong> Highlights high-entropy obfuscated scripts, packed strings, and randomized filenames/domains.</li>
+              <li><strong>15-Minute MITRE Kill-Chain Correlation:</strong> Groups related alerts across tactics into attack chains, clusters repetitive noise, and produces a composite <strong>0–100 risk score</strong>.</li>
+            </ul>
+            <div class="feat-spec-box">
+              <p><strong>Module:</strong> <code>Views/IntelligenceView.cs</code>, <code>Backend/LogIntelligenceEngine.cs</code></p>
+              <p><strong>Privacy:</strong> 100% deterministic math on-device—safe for classified and air-gapped networks.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="feat-detail" id="dfir">
+          <div class="feat-detail-head">
+            <span class="feat-ico">⌕</span>
+            <div>
+              <h2>DFIR &amp; Threat Hunt Workbench</h2>
+              <div class="feat-detail-meta">
+                <span class="feat-badge">Tab 8 · DfirHuntView.cs</span>
+                <span class="feat-badge">278 EVTX Samples</span>
+                <span class="feat-badge">WinVerifyTrust</span>
+              </div>
+            </div>
+          </div>
+          <p>Dedicated incident-response workspace combining live persistence triage, signed-binary process verification, and offline <code>.evtx</code> threat hunting—backed by <strong>278 real-world <code>EVTX-ATTACK-SAMPLES</code></strong> bundled inside <code>Tracking DB</code>.</p>
+          <div class="feat-cols">
+            <ul>
+              <li><strong>Persistence Hunter:</strong> Scans high-risk autorun locations—<em>Run Keys</em>, <em>Winlogon</em>, <em>IFEO</em>, <em>Services</em>, <em>Startup Folders</em>, and <em>AppInit DLLs</em>—assigning High/Medium/Info risk tags and findings.</li>
+              <li><strong>Live Processes Triage:</strong> Enumerates running PIDs, full executable paths, memory usage, cryptographic hashes (<code>SHA-256</code>/<code>SHA-1</code>), and native <strong><code>WinVerifyTrust</code></strong> Authenticode signature status.</li>
+              <li><strong>Offline EVTX Attack Hunt:</strong> Test detection rules safely against the <code>278</code> included attack samples or load exported <code>.evtx</code> directories from compromised endpoints.</li>
+            </ul>
+            <div class="feat-spec-box">
+              <p><strong>Module:</strong> <code>Views/DfirHuntView.cs</code>, <code>Backend/DfirArtifactsCollector.cs</code>, <code>Backend/WinVerifyTrustHelper.cs</code></p>
+              <p><strong>Guide:</strong> <a href="guides/offline-evtx-dfir-triage-checklist.html">Offline EVTX Triage Checklist →</a></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="feat-detail" id="posture">
+          <div class="feat-detail-head">
+            <span class="feat-ico">✓</span>
+            <div>
+              <h2>Audit, Compliance Posture &amp; FIM</h2>
+              <div class="feat-detail-meta">
+                <span class="feat-badge">Tab 9 · TelemetryPostureService.cs</span>
+                <span class="feat-badge">6 Frameworks</span>
+                <span class="feat-badge">Hash-Chained Audit</span>
+              </div>
+            </div>
+          </div>
+          <p>Continuously grades your Windows endpoint auditing readiness using locale-independent Win32 checks, verifies critical file integrity, and maintains a tamper-evident record of administrative actions performed inside WLMM.</p>
+          <div class="feat-cols">
+            <ul>
+              <li><strong>6-Framework Compliance Matrix:</strong> Tracks logging and hardening posture against six major security baselines with clear pass/gap scores.</li>
+              <li><strong>SHA-256 File Integrity Monitoring (FIM):</strong> Hashes critical system files and configurations to detect unauthorized changes locally.</li>
+              <li><strong>Hash-Chained Audit Ledger:</strong> Every destructive or policy-changing operation appends a SHA-256 chained entry to <code>wlmm-audit.jsonl</code> for tamper-evident accountability.</li>
+            </ul>
+            <div class="feat-spec-box">
+              <p><strong>Module:</strong> <code>Backend/TelemetryPostureService.cs</code>, <code>Backend/WlmAuditTrail.cs</code></p>
+              <p><strong>API safety:</strong> Queries native <code>AuditQuerySystemPolicy</code> so results stay accurate across all Windows UI languages.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="feat-detail" id="analytics">
+          <div class="feat-detail-head">
+            <span class="feat-ico">▮</span>
+            <div>
+              <h2>Analytics, Forensics &amp; Adaptive Load Governor</h2>
+              <div class="feat-detail-meta">
+                <span class="feat-badge">Tab 10 · AdaptiveLoadGovernor.cs</span>
+                <span class="feat-badge">ECO / BALANCED / PROTECT</span>
+              </div>
+            </div>
+          </div>
+          <p>Visualizes historical distributions across sources, Event IDs, tactics, and hours—while the built-in <strong>Adaptive Load Governor</strong> keeps Windows and the WLMM UI smooth and responsive even during massive event storms.</p>
+          <div class="feat-cols">
+            <ul>
+              <li><strong>Visual Forensics Charts:</strong> Top noisy log sources, Event ID histograms, MITRE tactic breakdown, and alert severity trends for fast baseline tuning.</li>
+              <li><strong>3-Gear Adaptive Load Governor:</strong> Automatically shifts between <code>ECO</code> (full decoding, crisp refresh), <code>BALANCED</code> (skips slow RPC <code>FormatDescription</code> when XML exists), and <code>PROTECT</code> (survival throttling with hysteresis to prevent UI/OS freezes).</li>
+            </ul>
+            <div class="feat-spec-box">
+              <p><strong>Module:</strong> <code>Views/OtherViews.cs</code>, <code>Backend/AdaptiveLoadGovernor.cs</code></p>
+              <p><strong>Design goal:</strong> Zero hangs, zero runaway memory spikes, and stable live monitoring during log floods.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="feat-detail" id="retention">
+          <div class="feat-detail-head">
+            <span class="feat-ico">◫</span>
+            <div>
+              <h2>Retention, Safe Exports &amp; Forensic Case Bundles</h2>
+              <div class="feat-detail-meta">
+                <span class="feat-badge">Tab 11 · RetentionExportService.cs</span>
+                <span class="feat-badge">CWE-1236 Safe</span>
+                <span class="feat-badge">1-Click Case ZIP</span>
+              </div>
+            </div>
+          </div>
+          <p>Handles log lifecycle management, verified SHA-256 archival, and courtroom-clean reporting exports—protecting spreadsheet reviewers against formula-injection attacks.</p>
+          <div class="feat-cols">
+            <ul>
+              <li><strong>Retention Modes:</strong> Manage Circular vs Archive log policies cleanly per channel alongside backup manifests (<code>manifest.jsonl</code>).</li>
+              <li><strong>CWE-1236 Formula-Safe Exports:</strong> Exports filtered logs, alerts, and network records to <strong>CSV, JSON, NDJSON, and HTML</strong> while neutralizing cells beginning with <code>=</code>, <code>+</code>, <code>-</code>, or <code>@</code>.</li>
+              <li><strong>1-Click Forensic Case Bundle ZIP:</strong> Packages alerts, triage notes, posture snapshot, GeoIP evidence, and SHA-256 hash manifest into a single portable archive.</li>
+            </ul>
+            <div class="feat-spec-box">
+              <p><strong>Module:</strong> <code>Backend/RetentionExportService.cs</code>, <code>Views/OtherViews.cs</code> (<code>RetentionView</code>)</p>
+              <p><strong>Checksum guarantee:</strong> <code>HashingWriteStream</code> calculates SHA-256 inline while archiving.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="feat-detail" id="global">
+          <div class="feat-detail-head">
+            <span class="feat-ico">文</span>
+            <div>
+              <h2>Settings, Health, 16 Languages, Auto RTL &amp; Themes</h2>
+              <div class="feat-detail-meta">
+                <span class="feat-badge">Tab 12 · LocalizationService.cs</span>
+                <span class="feat-badge">16 Languages + RTL</span>
+                <span class="feat-badge">x64 &amp; ARM64</span>
+              </div>
+            </div>
+          </div>
+          <p>Built from day one for global blue teams—instant zero-restart switching between 16 languages, automatic right-to-left layout mirroring, dual high-contrast Glass themes, and live self-health telemetry.</p>
+          <div class="feat-cols">
+            <ul>
+              <li><strong>16 Built-In Languages + OS Auto-Detect:</strong> English, Hindi, Spanish, French, German, Portuguese, Arabic (RTL), Chinese Simplified, Chinese Traditional, Japanese, Korean, Russian, Indonesian, Turkish, Italian, and Dutch (<code>75/75</code> exact shell/nav/KPI/settings keys).</li>
+              <li><strong>Automatic RTL Mirroring:</strong> Supports 8 RTL locales (<code>ar</code>, <code>he</code>, <code>ur</code>, <code>fa</code>, <code>ps</code>, <code>sd</code>, <code>yi</code>, <code>ku</code>) seamlessly with readable contrast in both themes.</li>
+              <li><strong>Dark Glass &amp; Frosted Light Glass Themes:</strong> Crisp contrast across menus, buttons, dropdowns, tables, and hover states via <code>ThemeManager.cs</code>.</li>
+              <li><strong>Live App Health &amp; Storage Check:</strong> Displays real-time CPU, RAM, active watcher count, and <code>18 ms</code> <code>Tracking DB</code> footprint diagnostics.</li>
+            </ul>
+            <div class="feat-spec-box">
+              <p><strong>Transparency:</strong> <code>x64</code> verified end-to-end (<code>282/282</code> checks); <code>ARM64</code> cross-compiled &amp; structurally verified (awaiting physical ARM64 test); Server features use Server-safe APIs (awaiting live Domain Controller test); inner forensic tables remain English for technical precision.</p>
+            </div>
+          </div>
+        </article>
+
       </div>
-      <div style="text-align:center;margin-top:42px;"><a class="btn-pill btn-pill-green" href="download.html">Download WLMM v2.0.0 — Free</a></div>
+
+      <div style="text-align:center;margin-top:42px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+        <a class="btn-pill btn-pill-green" href="download.html">Download WLMM v2.0.0 — Free</a>
+        <a class="btn-pill" href="knowledge-base.html" style="background:#ffffff;color:#078399;border:1.5px solid #078399;">Search 4,631 Threat Records →</a>
+      </div>
     </div></section>
   </main>
 
