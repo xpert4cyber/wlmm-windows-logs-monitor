@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="bl-t bl-d">
+  <title id="bl-t">WLMM v2.0.0 Verified Performance Benchmarks</title>
+  <desc id="bl-d">Tracking DB reduced 83.2% from 16.065 GiB to 2.694 GiB; Corpus.LoadAll sped up 130x from 14,049 ms to 108 ms; Storage Analyzer sped up about 5,000x from ~90,000 ms to 18 ms; automated tests 282 of 282 passed.</desc>
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#078399"/><stop offset="100%" stop-color="#30D0B0"/></linearGradient>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#0B6FA4"/><stop offset="100%" stop-color="#3B82F6"/></linearGradient>
+    <linearGradient id="blSh" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <clipPath id="bc1"><rect x="34" y="96" width="445" height="12" rx="6"/></clipPath>
+    <clipPath id="bc2"><rect x="34" y="144" width="528" height="12" rx="6"/></clipPath>
+    <clipPath id="bc3"><rect x="34" y="192" width="533" height="12" rx="6"/></clipPath>
+    <clipPath id="bc4"><rect x="34" y="236" width="534" height="12" rx="6"/></clipPath>
+  </defs>
+  <style>.sans{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;}.mono{font-family:'Cascadia Code',Consolas,ui-monospace,monospace;}</style>
+  <rect x="1" y="1" width="1198" height="258" rx="18" fill="#FFFFFF" stroke="#D2E2E8" stroke-width="1.3"/>
+  <circle cx="38" cy="29" r="4.5" fill="#078399"><animate attributeName="opacity" values="1;0.35;1" dur="1.7s" repeatCount="indefinite"/></circle>
+  <text x="52" y="34" class="sans" font-size="13.5" font-weight="800" fill="#0C2333">Verified Release Benchmarks — .NET 10 · 0 Warnings · 0 Errors</text>
+  <text x="1166" y="34" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#078399">WINDOWS x64 RELEASE</text>
+  <line x1="34" y1="49" x2="1166" y2="49" stroke="#E0EDF2"/>
+
+  <text x="34" y="77" class="sans" font-size="13" font-weight="700" fill="#0C2333">Tracking DB Footprint</text>
+  <text x="568" y="77" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#078399">83.2% SMALLER</text>
+  <text x="34" y="91" class="mono" font-size="10" fill="#6A6C70">16.065 GiB (531,323 files) → 2.694 GiB (846 files)</text>
+  <rect x="34" y="96" width="534" height="12" rx="6" fill="#E0EDF2"/><rect x="34" y="96" width="445" height="12" rx="6" fill="url(#bg1)"/>
+  <g clip-path="url(#bc1)"><rect x="-120" y="96" width="120" height="12" fill="url(#blSh)"><animate attributeName="x" values="-120;580" dur="2.8s" repeatCount="indefinite"/></rect></g>
+
+  <text x="34" y="125" class="sans" font-size="13" font-weight="700" fill="#0C2333">Corpus.LoadAll() Startup</text>
+  <text x="568" y="125" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#0B6FA4">130× FASTER</text>
+  <text x="34" y="139" class="mono" font-size="10" fill="#6A6C70">14,049 ms → 108 ms (Brotli SHA-256 bundle)</text>
+  <rect x="34" y="144" width="534" height="12" rx="6" fill="#E0EDF2"/><rect x="34" y="144" width="528" height="12" rx="6" fill="url(#bg2)"/>
+  <g clip-path="url(#bc2)"><rect x="-120" y="144" width="120" height="12" fill="url(#blSh)"><animate attributeName="x" values="-120;580" begin="-0.7s" dur="2.8s" repeatCount="indefinite"/></rect></g>
+
+  <text x="34" y="173" class="sans" font-size="13" font-weight="700" fill="#0C2333">AnalyzeTrackingDbStorage()</text>
+  <text x="568" y="173" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#078399">~5,000× FASTER</text>
+  <text x="34" y="187" class="mono" font-size="10" fill="#6A6C70">~90,000 ms → 18 ms (parallel enumerator)</text>
+  <rect x="34" y="192" width="534" height="12" rx="6" fill="#E0EDF2"/><rect x="34" y="192" width="533" height="12" rx="6" fill="url(#bg1)"/>
+  <g clip-path="url(#bc3)"><rect x="-120" y="192" width="120" height="12" fill="url(#blSh)"><animate attributeName="x" values="-120;580" begin="-1.4s" dur="2.8s" repeatCount="indefinite"/></rect></g>
+
+  <text x="34" y="219" class="sans" font-size="13" font-weight="700" fill="#0C2333">Automated Verification Suites</text>
+  <text x="568" y="219" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#055B66">282 / 282 PASSED</text>
+  <text x="34" y="232" class="mono" font-size="10" fill="#6A6C70">10 suites · 0 failures · 6 locales + RTL</text>
+  <rect x="34" y="236" width="534" height="12" rx="6" fill="#E0EDF2"/><rect x="34" y="236" width="534" height="12" rx="6" fill="#078399"/>
+
+  <line x1="600" y1="68" x2="600" y2="244" stroke="#E0EDF2"/>
+  <g transform="translate(632,68)"><rect width="256" height="82" rx="12" fill="#EFFBFC" stroke="#9EE2E4"/><text x="20" y="40" class="sans" font-size="30" font-weight="800" fill="#078399">83.2%</text><text x="20" y="62" class="sans" font-size="12.5" font-weight="700" fill="#0C2333">Smaller Tracking DB</text></g>
+  <g transform="translate(910,68)"><rect width="256" height="82" rx="12" fill="#ECF8FC" stroke="#B5E2F2"/><text x="20" y="40" class="sans" font-size="30" font-weight="800" fill="#0B6FA4">130×</text><text x="20" y="62" class="sans" font-size="12.5" font-weight="700" fill="#0C2333">Faster Rule Corpus Load</text></g>
+  <g transform="translate(632,164)"><rect width="256" height="82" rx="12" fill="#EFFBFC" stroke="#9EE2E4"/><text x="20" y="40" class="sans" font-size="30" font-weight="800" fill="#078399">18 ms</text><text x="20" y="62" class="sans" font-size="12.5" font-weight="700" fill="#0C2333">Storage Scan (was ~90 s)</text></g>
+  <g transform="translate(910,164)"><rect width="256" height="82" rx="12" fill="#EFFBFC" stroke="#9EE2E4"/><text x="20" y="40" class="sans" font-size="30" font-weight="800" fill="#055B66">282/282</text><text x="20" y="62" class="sans" font-size="12.5" font-weight="700" fill="#0C2333">Checks Passed · 0 Fails</text></g>
+</svg>

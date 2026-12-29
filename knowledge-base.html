@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Security Knowledge Base: Rules, MITRE, KEV &amp; LOLBAS</title>
+  <meta name="description" content="Search 4,579 verified records: 159 WLMM rules, 706 MITRE techniques, 1,870 CISA KEV CVEs, LOLBAS, LOLRMM, HijackLibs &amp; LOLDrivers." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://wlmm.org/knowledge-base.html" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="shortcut icon" href="assets/favicon.ico" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WLMM EventPrism" />
+  <meta property="og:title" content="Security Knowledge Base: Rules, MITRE, KEV &amp; LOLBAS" />
+  <meta property="og:description" content="Search 4,579 verified records: 159 WLMM rules, 706 MITRE techniques, 1,870 CISA KEV CVEs, LOLBAS, LOLRMM, HijackLibs &amp; LOLDrivers." />
+  <meta property="og:url" content="https://wlmm.org/knowledge-base.html" />
+  <meta property="og:image" content="https://wlmm.org/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Security Knowledge Base: Rules, MITRE, KEV &amp; LOLBAS" />
+  <meta name="twitter:description" content="Search 4,579 verified records: 159 WLMM rules, 706 MITRE techniques, 1,870 CISA KEV CVEs, LOLBAS, LOLRMM, HijackLibs &amp; LOLDrivers." />
+  <meta name="twitter:image" content="https://wlmm.org/assets/og-image.png" />
+  <meta name="theme-color" content="#078399" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "Organization", "@id": "https://wlmm.org/#org", "name": "WLMM EventPrism — Windows Logs Management & Monitoring", "url": "https://wlmm.org/", "logo": "https://wlmm.org/assets/wlmm-logo.png", "email": "xpert4cyber@gmail.com", "sameAs": ["https://github.com/xpert4cyber", "https://github.com/xpert4cyber/wlmm-windows-logs-monitor"] },
+    { "@type": "Person", "@id": "https://wlmm.org/#author", "name": "Xpert4Cyber", "url": "https://github.com/xpert4cyber", "sameAs": ["https://github.com/xpert4cyber"] },
+    { "@type": "WebSite", "@id": "https://wlmm.org/#website", "url": "https://wlmm.org/", "name": "WLMM EventPrism", "publisher": { "@id": "https://wlmm.org/#org" }, "inLanguage": "en" }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases" target="_blank" rel="noopener noreferrer">Release v2.0.0</a>
+        <a href="guides.html">DFIR Guides</a>
+        <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor" target="_blank" rel="noopener noreferrer">GitHub Source</a>
+        <span class="utility-sep"></span>
+        <a href="knowledge-base.html" aria-label="Search Threat Knowledge Base">⌕ Search KB</a>
+      </div>
+    </div>
+    <div class="container primary-inner">
+      <a class="brand" href="index.html" aria-label="WLMM EventPrism Home">
+        <img src="assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
+        <span class="brand-text">
+          <span class="brand-name">WLMM</span>
+          <span class="brand-sub">EventPrism</span>
+        </span>
+      </a>
+
+      <nav class="nav-wrap" aria-label="Primary navigation">
+        <div class="nav-item" data-mega>
+          <button type="button" class="nav-trigger" aria-expanded="false">Features <span class="chev">▾</span></button>
+          <div class="mega-panel" role="region" aria-label="Features menu">
+            <div class="mega-grid-4">
+              <div class="mega-col">
+                <h5>Monitoring &amp; Telemetry</h5>
+                <a class="mega-link" href="features.html#dashboard"><span class="mega-ico">◉</span>Live SOC Dashboard</a>
+                <a class="mega-link" href="features.html#scanner"><span class="mega-ico">⊞</span>OS-Drive Scanner <span class="pill-tag">WIN</span></a>
+                <a class="mega-link" href="features.html#telemetry"><span class="mega-ico">🛡</span>Telemetry Engine v5.0</a>
+                <a class="mega-link" href="guides/sysmon-windows-deployment-guide.html"><span class="mega-ico">⚡</span>Sysmon 4.90 Helper</a>
+              </div>
+              <div class="mega-col">
+                <h5>Detection &amp; Intel</h5>
+                <a class="mega-link" href="knowledge-base.html"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
+                <a class="mega-link" href="features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
+                <a class="mega-link" href="features.html#intel"><span class="mega-ico">∿</span>Welford Anomaly Hub</a>
+                <a class="mega-link" href="knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
+              </div>
+              <div class="mega-col">
+                <h5>Network &amp; Global</h5>
+                <a class="mega-link" href="features.html#geoip"><span class="mega-ico">◎</span>Live GeoIP World Map <span class="pill-tag">OFFLINE</span></a>
+                <a class="mega-link" href="features.html#geoip"><span class="mega-ico">⚑</span>249 HD Country Flags</a>
+                <a class="mega-link" href="features.html#global"><span class="mega-ico">文</span>16 Languages + RTL</a>
+                <a class="mega-link" href="features.html#geoip"><span class="mega-ico">⛨</span>9 GeoIP/Proxy MMDBs</a>
+              </div>
+              <div class="mega-col">
+                <h5>DFIR &amp; Governance</h5>
+                <a class="mega-link" href="features.html#dfir"><span class="mega-ico">⌕</span>Offline EVTX Hunt</a>
+                <a class="mega-link" href="features.html#dfir"><span class="mega-ico">✓</span>6-Framework Compliance</a>
+                <a class="mega-link" href="features.html#dfir"><span class="mega-ico">⌑</span>SHA-256 FIM &amp; Audit</a>
+                <a class="mega-link" href="features.html#dfir"><span class="mega-ico">▤</span>1-Click Case Bundle ZIP</a>
+              </div>
+            </div>
+            <div class="mega-footer">
+              <a href="features.html">All Features →</a>
+              <a href="download.html">Download v2.0.0 →</a>
+              <a href="compare.html">Compare Alternatives →</a>
+            </div>
+          </div>
+        </div>
+
+        <a class="nav-link" href="knowledge-base.html">Knowledge Base</a>
+
+        <div class="nav-item" data-mega>
+          <button type="button" class="nav-trigger" aria-expanded="false">Resources <span class="chev">▾</span></button>
+          <div class="mega-panel" role="region" aria-label="Resources menu">
+            <div class="mega-split">
+              <div class="mega-rail">
+                <a class="rail-card" href="guides.html"><strong>DFIR Playbooks →</strong><span>8 practical Windows logging &amp; IR guides</span></a>
+                <a class="rail-card" href="knowledge-base.html"><strong>Threat Knowledge Base →</strong><span>Search 4,579+ verified JSON records</span></a>
+                <a class="rail-card" href="docs.html"><strong>Documentation →</strong><span>Quick Start, CLI self-test &amp; rollback</span></a>
+              </div>
+              <div class="mega-right-grid">
+                <div class="mega-col">
+                  <h5>Core Windows Logs</h5>
+                  <a class="mega-link" href="guides/windows-event-id-4688-command-line.html">Event ID 4688 CmdLine</a>
+                  <a class="mega-link" href="guides/powershell-script-block-logging-4104.html">PowerShell Event 4104</a>
+                  <a class="mega-link" href="guides/detecting-kerberoasting-event-4769.html">Kerberoasting 4769</a>
+                </div>
+                <div class="mega-col">
+                  <h5>Hardening &amp; Defense</h5>
+                  <a class="mega-link" href="guides/windows-maximum-logging-auditpol.html">GUID Auditpol Guide</a>
+                  <a class="mega-link" href="guides/sysmon-windows-deployment-guide.html">Sysmon 4.90 Setup</a>
+                  <a class="mega-link" href="guides/ransomware-early-warning-windows-logs.html">Ransomware Signals</a>
+                </div>
+                <div class="mega-col">
+                  <h5>Triage &amp; Trust</h5>
+                  <a class="mega-link" href="guides/offline-evtx-dfir-triage-checklist.html">Offline EVTX Checklist</a>
+                  <a class="mega-link" href="guides/living-off-the-land-lolbas-detection.html">LOLBAS &amp; HijackLibs</a>
+                  <a class="mega-link" href="about.html">About Xpert4Cyber</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a class="nav-link" href="compare.html">Compare</a>
+        <a class="nav-link" href="docs.html">Docs</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-ctas">
+        <a class="hdr-donate" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate</a>
+        <a class="hdr-cta" href="download.html">Download Free</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
+    <a href="index.html">Home</a>
+    <a href="features.html">Features</a>
+    <a href="knowledge-base.html">Knowledge Base (4,579+)</a>
+    <a href="guides.html">DFIR Guides</a>
+    <a href="compare.html">Compare Alternatives</a>
+    <a href="docs.html">Docs &amp; CLI</a>
+    <a href="about.html">About Xpert4Cyber</a>
+    <a href="contact.html">Contact</a>
+    <a href="download.html" style="color:var(--green);font-weight:800;">⬇ Download v2.0.0 Free</a>
+    <a href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer" style="color:var(--green-dark);font-weight:800;">♥ Donate via PayPal</a>
+  </div>
+
+  <main id="main">
+    <section class="page-hero"><div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span>Knowledge Base</span></div>
+      <h1>Security <span class="grad-lime">Knowledge Base</span></h1>
+      <p style="color:var(--muted);max-width:72ch;">Search <strong>4,579 verified defensive records</strong> plus <strong>52 integrated open-source threat-intelligence feeds</strong> stored cleanly in structured JSON datasets—sourced directly from WLMM v2.0.0.</p>
+    </div></section>
+    <section class="section"><div class="container">
+      <div id="kbTabs" class="kb-tabs" role="tablist" aria-label="Knowledge base categories"></div>
+      <div class="kb-controls">
+        <input type="search" id="kbSearch" class="kb-search" placeholder="Search rules, Event IDs, CVEs, MITRE IDs, LOLBAS binaries, DLLs…" aria-label="Search knowledge base" />
+        <select id="kbSev" class="kb-search" style="flex:0 0 180px;" aria-label="Filter by severity">
+          <option value="">All severities</option><option value="Critical">Critical</option><option value="High">High</option><option value="Medium">Medium</option><option value="Low">Low</option>
+        </select>
+      </div>
+      <p id="kbStatus" style="font-family:var(--mono);font-size:0.84rem;color:var(--muted);margin-bottom:14px;">Loading datasets…</p>
+      <div id="kbGrid" class="kb-grid"></div>
+      <div id="kbPager" class="kb-pager"></div>
+      <noscript><div class="notice info">JavaScript is disabled. You can browse the static summary table below or read our full <a href="guides.html">DFIR Guides</a>.</div></noscript>
+      <div class="kb-static prose" id="kbStaticIndex">
+        <h2>Static Reference Overview: 8 Datasets, 4,631 Verified Records</h2>
+        <p>The interactive explorer above loads structured JSON datasets directly from <code>/data/</code> so you can filter instantly in your browser with zero server calls. For quick reference—and for readers without JavaScript enabled—below is a verified overview of the bundled datasets and the first 20 built-in detection rules shipped inside WLMM EventPrism v2.0.0.</p>
+        <div class="table-wrap" style="margin:18px 0 28px;">
+          <table>
+            <thead><tr><th>Dataset</th><th>Records</th><th>File</th><th>Operational Purpose</th></tr></thead>
+            <tbody>
+              <tr><td><strong>WLMM Built-In Rules</strong></td><td>159</td><td><code>data/wlmm-rules.json</code></td><td>In-process real-time MITRE ATT&amp;CK Windows event detections</td></tr>
+              <tr><td><strong>MITRE ATT&amp;CK Techniques</strong></td><td>706</td><td><code>data/mitre-techniques.json</code></td><td>Adversary tactics &amp; technique IDs mapped to alert triage</td></tr>
+              <tr><td><strong>CISA KEV CVEs</strong></td><td>1,870</td><td><code>data/cisa-kev.json</code></td><td>Known Exploited Vulnerabilities catalog for exposure prioritization</td></tr>
+              <tr><td><strong>LOLBAS Binaries</strong></td><td>259</td><td><code>data/lolbas.json</code></td><td>Living-off-the-land signed Windows binaries abused for evasion</td></tr>
+              <tr><td><strong>LOLRMM Tools</strong></td><td>263</td><td><code>data/lolrmm.json</code></td><td>Remote monitoring &amp; management tools abused for stealth persistence</td></tr>
+              <tr><td><strong>HijackLibs DLLs</strong></td><td>623</td><td><code>data/hijacklibs.json</code></td><td>DLL search-order hijacking targets and expected file paths</td></tr>
+              <tr><td><strong>LOLDrivers</strong></td><td>699</td><td><code>data/loldrivers.json</code></td><td>Vulnerable and malicious Windows kernel drivers (BYOVD)</td></tr>
+              <tr><td><strong>Threat-Intel Sources</strong></td><td>52</td><td><code>data/intel-sources.json</code></td><td>Open-source repositories and feeds integrated into <code>Tracking DB</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>Featured Built-In Detection Rules (WLMM-001 through WLMM-020)</h2>
+        <p>Each built-in rule runs entirely locally against parsed Windows Event Logs, Sysmon operational channels, PowerShell Script Block logs, and Microsoft Defender events. Enable JavaScript above to search all 159 WLMM rules and the remaining 4,472 external records, or explore our in-depth <a href="guides.html">Windows DFIR guides</a>.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>Detection Rule &amp; Summary</th><th>Severity</th><th>Tactic / MITRE</th><th>Primary Indicator</th></tr></thead>
+            <tbody>
+              <tr><td><code>WLMM-001</code></td><td><strong>Audit Log Cleared (Security)</strong><br><span style='font-size:0.84rem;color:var(--muted);'>Security Event Log was cleared (Event ID 1102).</span></td><td>Critical</td><td>Defense Evasion<br><code>T1070.001</code></td><td><code>Event ID 1102</code></td></tr><tr><td><code>WLMM-002</code></td><td><strong>System/Channel Event Log Cleared</strong><br><span style='font-size:0.84rem;color:var(--muted);'>Windows Event Log channel was cleared (Event ID 104).</span></td><td>High</td><td>Defense Evasion<br><code>T1070.001</code></td><td><code>Event ID 104</code></td></tr><tr><td><code>WLMM-003</code></td><td><strong>Encoded PowerShell Execution</strong><br><span style='font-size:0.84rem;color:var(--muted);'>Detected Base64-encoded PowerShell command invocation.</span></td><td>High</td><td>Execution<br><code>T1059.001</code></td><td><code>Regex: -EncodedCommand / -enc</code></td></tr><tr><td><code>WLMM-004</code></td><td><strong>Suspicious PowerShell ScriptBlock / Cradle</strong><br><span style='font-size:0.84rem;color:var(--muted);'>PowerShell script contains download cradle, IEX, or execution-bypass indicators.</span></td><td>High</td><td>Execution<br><code>T1059.001</code></td><td><code>Event 4104 / CmdLine patterns</code></td></tr><tr><td><code>WLMM-005</code></td><td><strong>Credential Dumping / LSASS Access Attempt</strong><br><span style='font-size:0.84rem;color:var(--muted);'>Indicators of LSASS, SAM, NTDS, or Mimikatz credential theft.</span></td><td>Critical</td><td>Credential Access<br><code>T1003.001</code></td><td><code>Sysmon 10 / CmdLine / Reg save</code></td></tr><tr><td><code>WLMM-006</code></td><td><strong>Shadow Copy / Recovery Destruction (Ransomware)</strong><br><span style='font-size:0.84rem;color:var(--muted);'>Detected vssadmin/wbadmin/bcdedit command disabling backups or recovery.</span></td><td>Critical</td><td>Impact<br><code>T1490</code></td><td><code>LOLBin/Ransomware regex</code></td></tr><tr><td><code>WLMM-007</code></td><td><strong>LOLBin Abuse (Certutil / Mshta / Regsvr32 / Rundll32)</strong><br><span style='font-size:0.84rem;color:var(--muted);'>Signed living-off-the-land binary used for download or proxy execution.</span></td><td>High</td><td>Defense Evasion<br><code>T1218</code></td><td><code>Event 4688 / Sysmon 1</code></td></tr><tr><td><code>WLMM-008</code></td><td><strong>Brute-Force Authentication Spike</strong><br><span style='font-size:0.84rem;color:var(--muted);'>5+ failed logon events (4625) within 2 minutes from the same source.</span></td><td>High</td><td>Credential Access<br><code>T1110</code></td><td><code>Event 4625 &gt;= 5 / 2m</code></td></tr><tr><td><code>WLMM-009</code></td><td><strong>New Windows Service Installed</strong><br><span style='font-size:0.84rem;color:var(--muted);'>A new service was installed in the system (Event 7045 or 4697).</span></td><td>Medium</td><td>Persistence<br><code>T1543.003</code></td><td><code>Event ID 7045 / 4697</code></td></tr><tr><td><code>WLMM-010</code></td><td><strong>Scheduled Task Created or Modified</strong><br><span style='font-size:0.84rem;color:var(--muted);'>A scheduled task was created/updated (Event 4698 / 4702).</span></td><td>Medium</td><td>Persistence<br><code>T1053.005</code></td><td><code>Event ID 4698 / 4702</code></td></tr><tr><td><code>WLMM-011</code></td><td><strong>Local Account Created</strong><br><span style='font-size:0.84rem;color:var(--muted);'>New local/domain user account created (Event 4720).</span></td><td>Medium</td><td>Persistence<br><code>T1136.001</code></td><td><code>Event ID 4720</code></td></tr><tr><td><code>WLMM-012</code></td><td><strong>Privileged Security Group Modification</strong><br><span style='font-size:0.84rem;color:var(--muted);'>Member added to privileged/security-enabled group (4728/4732/4756).</span></td><td>High</td><td>Privilege Escalation<br><code>T1098</code></td><td><code>Event ID 4728 / 4732 / 4756</code></td></tr><tr><td><code>WLMM-013</code></td><td><strong>Audit Policy Changed</strong><br><span style='font-size:0.84rem;color:var(--muted);'>System audit policy was modified (Event 4719).</span></td><td>High</td><td>Defense Evasion<br><code>T1562.002</code></td><td><code>Event ID 4719</code></td></tr><tr><td><code>WLMM-014</code></td><td><strong>Microsoft Defender Real-Time Disabled / Tampered</strong><br><span style='font-size:0.84rem;color:var(--muted);'>Defender real-time protection disabled or tampered (Event 5001 / 5010 / 5012).</span></td><td>Critical</td><td>Defense Evasion<br><code>T1562.001</code></td><td><code>Event ID 5001 / 5010 / 5012</code></td></tr><tr><td><code>WLMM-015</code></td><td><strong>Malware / Threat Detected by Defender</strong><br><span style='font-size:0.84rem;color:var(--muted);'>Microsoft Defender detected malware or PUA (Event 1116 / 1117).</span></td><td>Critical</td><td>Execution<br><code>T1204</code></td><td><code>Event ID 1116 / 1117</code></td></tr><tr><td><code>WLMM-016</code></td><td><strong>Sysmon Driver / Service Unloaded or Stopped</strong><br><span style='font-size:0.84rem;color:var(--muted);'>Sysmon eventing stopped or config altered (Event 4 / 16).</span></td><td>Critical</td><td>Defense Evasion<br><code>T1562.001</code></td><td><code>Sysmon Event 4 / 16</code></td></tr><tr><td><code>WLMM-017</code></td><td><strong>Sysmon Process Injection / Remote Thread</strong><br><span style='font-size:0.84rem;color:var(--muted);'>CreateRemoteThread detected across process boundaries (Sysmon Event 8).</span></td><td>High</td><td>Privilege Escalation<br><code>T1055</code></td><td><code>Sysmon Event ID 8</code></td></tr><tr><td><code>WLMM-018</code></td><td><strong>Firewall Rule Changed or Dropped Spike</strong><br><span style='font-size:0.84rem;color:var(--muted);'>Windows Firewall rule added/modified/deleted (Event 2004/2005/2006/2033).</span></td><td>Medium</td><td>Defense Evasion<br><code>T1562.004</code></td><td><code>Firewall Event 2004-2006/2033</code></td></tr><tr><td><code>WLMM-019</code></td><td><strong>WMI Permanent Event Subscription</strong><br><span style='font-size:0.84rem;color:var(--muted);'>WMI consumer/filter binding detected (Sysmon 19/20/21 or WMI Activity 5861).</span></td><td>High</td><td>Persistence<br><code>T1546.003</code></td><td><code>Event 5861 / Sysmon 19-21</code></td></tr><tr><td><code>WLMM-020</code></td><td><strong>Web Attack Payload in Third-Party Logs</strong><br><span style='font-size:0.84rem;color:var(--muted);'>HTTP/app log shows SQLi, XSS, path traversal, or WebShell probe.</span></td><td>High</td><td>Initial Access<br><code>T1190</code></td><td><code>Web log regex</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-summary">
+        <strong>All-in-one Windows defense:</strong>
+        <a href="features.html#scanner">OS-Drive Scanner</a> ·
+        <a href="features.html#telemetry">Telemetry v5.0</a> ·
+        <a href="guides/sysmon-windows-deployment-guide.html">Sysmon 4.90</a> ·
+        <a href="knowledge-base.html">MITRE ATT&amp;CK</a> ·
+        <a href="features.html#corpus">Sigma / Hayabusa</a> ·
+        <a href="features.html#geoip">GeoIP Map &amp; 249 Flags</a> ·
+        <a href="features.html#intel">Welford Anomaly</a> ·
+        <a href="features.html#dfir">DFIR &amp; FIM</a>
+      </div>
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" style="margin-bottom:12px;">
+            <img src="assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
+            <span class="brand-text"><span class="brand-name">WLMM</span><span class="brand-sub">EventPrism</span></span>
+          </a>
+          <p style="font-size:0.89rem;color:#475569;max-width:34ch;margin:8px 0 16px;">Free, MIT-licensed offline Windows event log manager, SIEM, SOC &amp; DFIR monitor with zero open network ports.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            <a class="btn-sm green" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate via PayPal</a>
+            <a class="btn-sm" href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases" target="_blank" rel="noopener noreferrer">Releases v2.0.0 ↗</a>
+          </div>
+          <p style="font-size:0.83rem;color:#6a6c70;margin-top:12px;">Contact: <a href="mailto:xpert4cyber@gmail.com">xpert4cyber@gmail.com</a></p>
+        </div>
+        <div>
+          <p class="footer-heading">Monitoring &amp; Intel</p>
+          <ul class="footer-links">
+            <li><a href="features.html">All Features</a></li>
+            <li><a href="download.html">Download x64 &amp; ARM64</a></li>
+            <li><a href="knowledge-base.html">Knowledge Base (4,579+)</a></li>
+            <li><a href="compare.html">Compare Alternatives</a></li>
+            <li><a href="docs.html">Documentation &amp; CLI</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">DFIR Guides</p>
+          <ul class="footer-links">
+            <li><a href="guides.html">All 8 Technical Guides</a></li>
+            <li><a href="guides/windows-event-id-4688-command-line.html">Event ID 4688 Guide</a></li>
+            <li><a href="guides/sysmon-windows-deployment-guide.html">Sysmon 4.90 Setup</a></li>
+            <li><a href="guides/powershell-script-block-logging-4104.html">PowerShell 4104</a></li>
+            <li><a href="guides/ransomware-early-warning-windows-logs.html">Ransomware Signals</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Resources &amp; Legal</p>
+          <ul class="footer-links">
+            <li><a href="about.html">About &amp; Mission</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="cookies.html">Cookie Policy</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <a href="index.html">Home</a> ·
+          <a href="privacy-policy.html">Privacy Policy</a> ·
+          <a href="terms.html">Terms</a> ·
+          <a href="cookies.html">Cookies</a> ·
+          <a href="disclaimer.html">Disclaimer</a> ·
+          <a href="sitemap.xml">Sitemap</a> ·
+          <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">Security</a>
+        </div>
+        <div>© 2027 WLMM EventPrism (wlmm.org) · MIT License · Developed by <a href="https://github.com/xpert4cyber" target="_blank" rel="noopener noreferrer" style="font-weight:700;">Xpert4Cyber</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Right-edge sticky action dock (desktop only) -->
+  <div class="side-dock" aria-label="Quick actions">
+    <a class="dock-btn" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate</a>
+    <a class="dock-btn alt" href="contact.html">Contact</a>
+  </div>
+
+  <!-- Circular SVG Scroll-Progress Go-To-Top Button -->
+  <button type="button" id="goTopBtn" aria-label="Scroll back to top">
+    <svg viewBox="0 0 54 54" aria-hidden="true">
+      <circle class="ring-track" cx="27" cy="27" r="23"/>
+      <circle class="ring-prog" id="goTopRing" cx="27" cy="27" r="23"/>
+    </svg>
+    <span class="gt-center"><span class="gt-arrow">↑</span><span id="goTopPct">0%</span></span>
+  </button>
+
+  <script src="assets/site.js" defer></script>
+  <script src="assets/kb.js" defer></script>
+</body>
+</html>

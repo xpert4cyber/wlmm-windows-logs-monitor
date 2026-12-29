@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://wlmm.org/</loc><lastmod>2026-12-29</lastmod><priority>1.0</priority></url>
+  <url><loc>https://wlmm.org/features.html</loc><lastmod>2026-12-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://wlmm.org/download.html</loc><lastmod>2026-12-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://wlmm.org/knowledge-base.html</loc><lastmod>2026-12-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://wlmm.org/guides.html</loc><lastmod>2026-12-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://wlmm.org/compare.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlmm.org/docs.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlmm.org/about.html</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wlmm.org/contact.html</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wlmm.org/privacy-policy.html</loc><lastmod>2026-12-29</lastmod><priority>0.4</priority></url>
+  <url><loc>https://wlmm.org/terms.html</loc><lastmod>2026-12-29</lastmod><priority>0.4</priority></url>
+  <url><loc>https://wlmm.org/cookies.html</loc><lastmod>2026-12-29</lastmod><priority>0.4</priority></url>
+  <url><loc>https://wlmm.org/disclaimer.html</loc><lastmod>2026-12-29</lastmod><priority>0.4</priority></url>
+  <url><loc>https://wlmm.org/guides/windows-event-id-4688-command-line.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlmm.org/guides/sysmon-windows-deployment-guide.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlmm.org/guides/powershell-script-block-logging-4104.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlmm.org/guides/detecting-kerberoasting-event-4769.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlmm.org/guides/windows-maximum-logging-auditpol.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlmm.org/guides/ransomware-early-warning-windows-logs.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlmm.org/guides/offline-evtx-dfir-triage-checklist.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlmm.org/guides/living-off-the-land-lolbas-detection.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+</urlset>

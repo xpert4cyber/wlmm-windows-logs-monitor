@@ -1,0 +1,31 @@
+# WLMM EventPrism (wlmm.org)
+
+> Free, MIT-licensed, offline-first Windows event log manager, SIEM, SOC & DFIR desktop application (Windows Logs Management & Monitoring) developed by Xpert4Cyber. Runs on Windows 10, 11, and Server (x64 & ARM64) with zero open network ports and zero telemetry uploads.
+
+Disambiguation: WLMM EventPrism is unrelated to Microsoft Windows Live Movie Maker and unrelated to event management companies or mobile apps named EventPrism.
+
+## Core Pages
+- [Home](https://wlmm.org/): Product overview, benchmarks, architecture, FAQ, and downloads.
+- [Features](https://wlmm.org/features.html): OS-drive scanner, Enterprise Telemetry Engine v5.0, 159 built-in MITRE rules, 14,012 external Sigma/Hayabusa/Elastic/Splunk/Sentinel rules, 9 offline GeoIP MMDBs, 249 ISO flags, 16 languages + RTL.
+- [Download v2.0.0](https://wlmm.org/download.html): Windows x64 and ARM64 release links and SHA-256 checksums.
+- [Knowledge Base](https://wlmm.org/knowledge-base.html): Client-side searchable index of 4,579 defensive records plus 52 threat-intelligence sources (JSON datasets under /data/).
+- [Compare Alternatives](https://wlmm.org/compare.html): Comparison with Windows Event Viewer, Hayabusa, Chainsaw, EventHawk, Velociraptor, Wazuh, and Security Onion.
+- [Documentation](https://wlmm.org/docs.html): Quick start, CLI self-test, and rollback snapshots.
+- [About](https://wlmm.org/about.html): Project mission and Xpert4Cyber author profile.
+- [Contact](https://wlmm.org/contact.html): FormSubmit contact form and email xpert4cyber@gmail.com.
+
+## DFIR Guides
+- [Event ID 4688 Command-Line Auditing](https://wlmm.org/guides/windows-event-id-4688-command-line.html)
+- [PowerShell Script Block Logging (Event ID 4104)](https://wlmm.org/guides/powershell-script-block-logging-4104.html)
+- [Detecting Kerberoasting (Event ID 4769)](https://wlmm.org/guides/detecting-kerberoasting-event-4769.html)
+- [GUID-Based Auditpol Baseline](https://wlmm.org/guides/windows-maximum-logging-auditpol.html)
+- [Sysmon 4.90 Deployment Guide](https://wlmm.org/guides/sysmon-windows-deployment-guide.html)
+- [Ransomware Early-Warning Indicators](https://wlmm.org/guides/ransomware-early-warning-windows-logs.html)
+- [Offline EVTX DFIR Triage Checklist](https://wlmm.org/guides/offline-evtx-dfir-triage-checklist.html)
+- [LOLBAS & DLL Hijacking Detection](https://wlmm.org/guides/living-off-the-land-lolbas-detection.html)
+
+## Source & Releases
+- GitHub Repository: https://github.com/xpert4cyber/wlmm-windows-logs-monitor
+- Releases (v2.0.0): https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases
+- Security Policy: https://github.com/xpert4cyber/wlmm-windows-logs-monitor/blob/main/SECURITY.md
+- License: MIT

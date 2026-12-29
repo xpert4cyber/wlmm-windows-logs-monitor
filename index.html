@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WLMM EventPrism: Offline Windows Log Monitor &amp; DFIR</title>
+  <meta name="description" content="Free MIT-licensed offline Windows event log monitor, SIEM &amp; DFIR tool with 159 MITRE rules, 14K+ Sigma rules, GeoIP map &amp; 0 open ports." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://wlmm.org/" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="shortcut icon" href="assets/favicon.ico" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WLMM EventPrism" />
+  <meta property="og:title" content="WLMM EventPrism: Offline Windows Log Monitor &amp; DFIR" />
+  <meta property="og:description" content="Free MIT-licensed offline Windows event log monitor, SIEM &amp; DFIR tool with 159 MITRE rules, 14K+ Sigma rules, GeoIP map &amp; 0 open ports." />
+  <meta property="og:url" content="https://wlmm.org/" />
+  <meta property="og:image" content="https://wlmm.org/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WLMM EventPrism: Offline Windows Log Monitor &amp; DFIR" />
+  <meta name="twitter:description" content="Free MIT-licensed offline Windows event log monitor, SIEM &amp; DFIR tool with 159 MITRE rules, 14K+ Sigma rules, GeoIP map &amp; 0 open ports." />
+  <meta name="twitter:image" content="https://wlmm.org/assets/og-image.png" />
+  <meta name="theme-color" content="#078399" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://wlmm.org/#org",
+      "name": "WLMM EventPrism — Windows Logs Management & Monitoring",
+      "alternateName": [
+        "WLMM",
+        "Windows Logs Management & Monitoring"
+      ],
+      "url": "https://wlmm.org/",
+      "logo": "https://wlmm.org/assets/wlmm-logo.png",
+      "email": "xpert4cyber@gmail.com",
+      "sameAs": [
+        "https://github.com/xpert4cyber",
+        "https://github.com/xpert4cyber/wlmm-windows-logs-monitor"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://wlmm.org/#author",
+      "name": "Xpert4Cyber",
+      "url": "https://github.com/xpert4cyber",
+      "sameAs": [
+        "https://github.com/xpert4cyber"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://wlmm.org/#website",
+      "url": "https://wlmm.org/",
+      "name": "WLMM EventPrism",
+      "publisher": {
+        "@id": "https://wlmm.org/#org"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://wlmm.org/#app",
+      "name": "WLMM EventPrism — Windows Logs Management & Monitoring",
+      "applicationCategory": "SecurityApplication",
+      "operatingSystem": "Windows 10, Windows 11, Windows Server 2016, Windows Server 2019, Windows Server 2022, Windows Server 2025",
+      "processorRequirements": "x64, ARM64",
+      "softwareVersion": "2.0.0",
+      "license": "https://opensource.org/licenses/MIT",
+      "url": "https://wlmm.org/",
+      "image": "https://wlmm.org/assets/og-image.png",
+      "downloadUrl": "https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases",
+      "author": {
+        "@id": "https://wlmm.org/#author"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "OS-drive Windows event log scanning",
+        "159 built-in MITRE ATT&CK rules",
+        "14,012 external Sigma, Hayabusa, Elastic, Splunk, and Sentinel rules",
+        "Offline GeoIP mapping with 9 MMDBs and 249 ISO 3166-1 flags",
+        "16 UI languages with automatic RTL mirroring",
+        "Zero open network ports"
+      ],
+      "description": "Free, MIT-licensed offline Windows event log manager, SIEM, SOC & DFIR monitor with zero open ports."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://wlmm.org/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is WLMM EventPrism and how is it different from Event Viewer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WLMM (Windows Logs Management & Monitoring) is a free, MIT-licensed native desktop monitor that replaces slow Event Viewer filtering with parallel OS-drive discovery, 159 built-in MITRE ATT&CK rules, 14,012 external Sigma/Hayabusa/Elastic/Splunk/Sentinel rules, 1.1M+ threat IOCs, live GeoIP mapping, and 1-click Forensic Case Bundles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does WLMM require internet access or open any network ports?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It runs 100% locally and in-process with zero open TCP or localhost ports and zero telemetry uploads. Optional outbound HTTPS is used only if you trigger the opt-in Microsoft-signed Sysmon download (TLS 1.2+/1.3, WinVerifyTrust, 20 MB streaming cap)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Windows versions and architectures are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Windows 10, Windows 11, and Windows Server 2016, 2019, 2022, and 2025 on both x64 and ARM64. Self-contained ZIPs bundle the .NET 10 runtime."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Windows SmartScreen warn on first launch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Public v2.0.0 binaries are currently unsigned (no paid OV/EV Authenticode certificate yet). Verify published SHA-256 checksums on our Download page or build directly from source."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is WLMM EventPrism related to Windows Live Movie Maker or EventPrism apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. WLMM EventPrism (wlmm.org) stands for Windows Logs Management & Monitoring—a free, MIT-licensed cybersecurity, SIEM, and DFIR desktop tool built by Xpert4Cyber. It has no affiliation with Microsoft Windows Live Movie Maker or event-planning services and mobile apps named EventPrism."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is WLMM free for personal and commercial SOC use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — released under the permissive MIT License for free personal, educational, DFIR, and commercial use."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases" target="_blank" rel="noopener noreferrer">Release v2.0.0</a>
+        <a href="guides.html">DFIR Guides</a>
+        <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor" target="_blank" rel="noopener noreferrer">GitHub Source</a>
+        <span class="utility-sep"></span>
+        <a href="knowledge-base.html" aria-label="Search Threat Knowledge Base">⌕ Search KB</a>
+      </div>
+    </div>
+    <div class="container primary-inner">
+      <a class="brand" href="index.html" aria-label="WLMM EventPrism Home">
+        <img src="assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
+        <span class="brand-text">
+          <span class="brand-name">WLMM</span>
+          <span class="brand-sub">EventPrism</span>
+        </span>
+      </a>
+
+      <nav class="nav-wrap" aria-label="Primary navigation">
+        <div class="nav-item" data-mega>
+          <button type="button" class="nav-trigger" aria-expanded="false">Features <span class="chev">▾</span></button>
+          <div class="mega-panel" role="region" aria-label="Features menu">
+            <div class="mega-grid-4">
+              <div class="mega-col">
+                <h5>Monitoring &amp; Telemetry</h5>
+                <a class="mega-link" href="features.html#dashboard"><span class="mega-ico">◉</span>Live SOC Dashboard</a>
+                <a class="mega-link" href="features.html#scanner"><span class="mega-ico">⊞</span>OS-Drive Scanner <span class="pill-tag">WIN</span></a>
+                <a class="mega-link" href="features.html#telemetry"><span class="mega-ico">🛡</span>Telemetry Engine v5.0</a>
+                <a class="mega-link" href="guides/sysmon-windows-deployment-guide.html"><span class="mega-ico">⚡</span>Sysmon 4.90 Helper</a>
+              </div>
+              <div class="mega-col">
+                <h5>Detection &amp; Intel</h5>
+                <a class="mega-link" href="knowledge-base.html"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
+                <a class="mega-link" href="features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
+                <a class="mega-link" href="features.html#intel"><span class="mega-ico">∿</span>Welford Anomaly Hub</a>
+                <a class="mega-link" href="knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
+              </div>
+              <div class="mega-col">
+                <h5>Network &amp; Global</h5>
+                <a class="mega-link" href="features.html#geoip"><span class="mega-ico">◎</span>Live GeoIP World Map <span class="pill-tag">OFFLINE</span></a>
+                <a class="mega-link" href="features.html#geoip"><span class="mega-ico">⚑</span>249 HD Country Flags</a>
+                <a class="mega-link" href="features.html#global"><span class="mega-ico">文</span>16 Languages + RTL</a>
+                <a class="mega-link" href="features.html#geoip"><span class="mega-ico">⛨</span>9 GeoIP/Proxy MMDBs</a>
+              </div>
+              <div class="mega-col">
+                <h5>DFIR &amp; Governance</h5>
+                <a class="mega-link" href="features.html#dfir"><span class="mega-ico">⌕</span>Offline EVTX Hunt</a>
+                <a class="mega-link" href="features.html#dfir"><span class="mega-ico">✓</span>6-Framework Compliance</a>
+                <a class="mega-link" href="features.html#dfir"><span class="mega-ico">⌑</span>SHA-256 FIM &amp; Audit</a>
+                <a class="mega-link" href="features.html#dfir"><span class="mega-ico">▤</span>1-Click Case Bundle ZIP</a>
+              </div>
+            </div>
+            <div class="mega-footer">
+              <a href="features.html">All Features →</a>
+              <a href="download.html">Download v2.0.0 →</a>
+              <a href="compare.html">Compare Alternatives →</a>
+            </div>
+          </div>
+        </div>
+
+        <a class="nav-link" href="knowledge-base.html">Knowledge Base</a>
+
+        <div class="nav-item" data-mega>
+          <button type="button" class="nav-trigger" aria-expanded="false">Resources <span class="chev">▾</span></button>
+          <div class="mega-panel" role="region" aria-label="Resources menu">
+            <div class="mega-split">
+              <div class="mega-rail">
+                <a class="rail-card" href="guides.html"><strong>DFIR Playbooks →</strong><span>8 practical Windows logging &amp; IR guides</span></a>
+                <a class="rail-card" href="knowledge-base.html"><strong>Threat Knowledge Base →</strong><span>Search 4,579+ verified JSON records</span></a>
+                <a class="rail-card" href="docs.html"><strong>Documentation →</strong><span>Quick Start, CLI self-test &amp; rollback</span></a>
+              </div>
+              <div class="mega-right-grid">
+                <div class="mega-col">
+                  <h5>Core Windows Logs</h5>
+                  <a class="mega-link" href="guides/windows-event-id-4688-command-line.html">Event ID 4688 CmdLine</a>
+                  <a class="mega-link" href="guides/powershell-script-block-logging-4104.html">PowerShell Event 4104</a>
+                  <a class="mega-link" href="guides/detecting-kerberoasting-event-4769.html">Kerberoasting 4769</a>
+                </div>
+                <div class="mega-col">
+                  <h5>Hardening &amp; Defense</h5>
+                  <a class="mega-link" href="guides/windows-maximum-logging-auditpol.html">GUID Auditpol Guide</a>
+                  <a class="mega-link" href="guides/sysmon-windows-deployment-guide.html">Sysmon 4.90 Setup</a>
+                  <a class="mega-link" href="guides/ransomware-early-warning-windows-logs.html">Ransomware Signals</a>
+                </div>
+                <div class="mega-col">
+                  <h5>Triage &amp; Trust</h5>
+                  <a class="mega-link" href="guides/offline-evtx-dfir-triage-checklist.html">Offline EVTX Checklist</a>
+                  <a class="mega-link" href="guides/living-off-the-land-lolbas-detection.html">LOLBAS &amp; HijackLibs</a>
+                  <a class="mega-link" href="about.html">About Xpert4Cyber</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a class="nav-link" href="compare.html">Compare</a>
+        <a class="nav-link" href="docs.html">Docs</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-ctas">
+        <a class="hdr-donate" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate</a>
+        <a class="hdr-cta" href="download.html">Download Free</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
+    <a href="index.html">Home</a>
+    <a href="features.html">Features</a>
+    <a href="knowledge-base.html">Knowledge Base (4,579+)</a>
+    <a href="guides.html">DFIR Guides</a>
+    <a href="compare.html">Compare Alternatives</a>
+    <a href="docs.html">Docs &amp; CLI</a>
+    <a href="about.html">About Xpert4Cyber</a>
+    <a href="contact.html">Contact</a>
+    <a href="download.html" style="color:var(--green);font-weight:800;">⬇ Download v2.0.0 Free</a>
+    <a href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer" style="color:var(--green-dark);font-weight:800;">♥ Donate via PayPal</a>
+  </div>
+
+  <main id="main">
+    <!-- BAND 1: PASTEL MESH HERO + FLOATING DASHBOARD MOCKUP + ECOSYSTEM MARQUEE -->
+    <section class="hero-mesh">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero">
+            <div class="hero-eyebrow"><span class="dot-pulse"></span> FREE · MIT OPEN SOURCE · v2.0.0 · ZERO OPEN PORTS</div>
+            <h1><span class="grad-lime">Offline-first</span> Windows log monitoring &amp; DFIR</h1>
+            <p class="hero-sub"><strong>WLMM EventPrism</strong> (Windows Logs Management &amp; Monitoring) unifies OS-drive event log scanning, 159 built-in MITRE ATT&amp;CK rules, 14,012 external Sigma/Hayabusa rules, 1.1M+ threat IOCs, and live GeoIP mapping in one native Windows app—with zero cloud uploads.</p>
+            <div class="hero-ctas">
+              <a class="btn-pill btn-pill-green" href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases" target="_blank" rel="noopener noreferrer">Download WLMM v2.0.0 — Free</a>
+              <a class="btn-pill btn-pill-outline" href="knowledge-base.html">Explore 4,579+ Records →</a>
+            </div>
+            <div class="hero-meta">
+              <span>✓ Windows 10 / 11 &amp; Server</span>
+              <span>✓ x64 &amp; ARM64</span>
+              <span>✓ 16 Languages + RTL</span>
+              <span>✓ 282/282 Verified Checks</span>
+            </div>
+          </div>
+          <div>
+            <img src="assets/hero-visual.svg" alt="WLMM EventPrism live monitoring console with offline status, EPS chart, telemetry tile grid and CISA KEV tracking" width="660" height="470"  fetchpriority="high" />
+          </div>
+        </div>
+      </div>
+      <div class="trust-strip">
+        <div class="trust-label">Powered Offline by Trusted Open-Source Security Intelligence</div>
+        <div class="marquee" aria-label="Integrated open-source security projects">
+          <div class="marquee-track"><span class="mq-item">MITRE ATT&CK</span><span class="mq-item">SigmaHQ</span><span class="mq-item">Hayabusa</span><span class="mq-item">Elastic Rules</span><span class="mq-item">Splunk Content</span><span class="mq-item">Azure Sentinel</span><span class="mq-item">Sysmon 4.90</span><span class="mq-item">CISA KEV</span><span class="mq-item">LOLBAS</span><span class="mq-item">LOLDrivers</span><span class="mq-item">LOLRMM</span><span class="mq-item">HijackLibs</span><span class="mq-item">Spamhaus DROP</span><span class="mq-item">Abuse.ch Feodo</span><span class="mq-item">FireHOL L1</span><span class="mq-item">Hagezi TIF</span><span class="mq-item">MaxMind GeoLite2</span><span class="mq-item">Natural Earth</span><span class="mq-item">MITRE ATT&CK</span><span class="mq-item">SigmaHQ</span><span class="mq-item">Hayabusa</span><span class="mq-item">Elastic Rules</span><span class="mq-item">Splunk Content</span><span class="mq-item">Azure Sentinel</span><span class="mq-item">Sysmon 4.90</span><span class="mq-item">CISA KEV</span><span class="mq-item">LOLBAS</span><span class="mq-item">LOLDrivers</span><span class="mq-item">LOLRMM</span><span class="mq-item">HijackLibs</span><span class="mq-item">Spamhaus DROP</span><span class="mq-item">Abuse.ch Feodo</span><span class="mq-item">FireHOL L1</span><span class="mq-item">Hagezi TIF</span><span class="mq-item">MaxMind GeoLite2</span><span class="mq-item">Natural Earth</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 2: 5x2 HAIRLINE BENTO PILLAR GRID -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>All-in-One Windows Security Monitoring</h2>
+          <p>Ten core defense modules inside a single self-contained <code>.NET 10</code> desktop console—no servers, no agents, no browser tabs.</p>
+        </div>
+        <div class="bento-10">
+          <a class="bento-tile featured" href="features.html#scanner"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6M8 9h2"/></svg><h3>OS-Drive Event Log Monitoring</h3><span class="bento-arr">→</span></a>
+          <a class="bento-tile" href="guides/sysmon-windows-deployment-guide.html"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><h3>Sysmon 4.90 Telemetry</h3><span class="bento-arr">→</span></a>
+          <a class="bento-tile" href="features.html#telemetry"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg><h3>Enterprise Auditpol v5.0</h3><span class="bento-arr">→</span></a>
+          <a class="bento-tile" href="knowledge-base.html"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg><h3>159 MITRE ATT&amp;CK Rules</h3><span class="bento-arr">→</span></a>
+          <a class="bento-tile" href="features.html#corpus"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><h3>Sigma &amp; Hayabusa Hunt</h3><span class="bento-arr">→</span></a>
+          <a class="bento-tile" href="features.html#geoip"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><h3>Live Global GeoIP Map</h3><span class="bento-arr">→</span></a>
+          <a class="bento-tile" href="features.html#corpus"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 12 19 5"/><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg><h3>1.1M+ Threat IOC Engine</h3><span class="bento-arr">→</span></a>
+          <a class="bento-tile" href="features.html#intel"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><h3>Welford Anomaly Hub</h3><span class="bento-arr">→</span></a>
+          <a class="bento-tile" href="features.html#dfir"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg><h3>DFIR &amp; Case Bundles</h3><span class="bento-arr">→</span></a>
+          <a class="bento-tile" href="features.html#dfir"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m8 12 3 3 5-6"/></svg><h3>SHA-256 FIM &amp; Compliance</h3><span class="bento-arr">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 3: DEEP EMERALD ACTION BAND WITH SCROLLING LIVE FEED -->
+    <section class="emerald-band">
+      <div class="container">
+        <div class="emerald-grid">
+          <div>
+            <h2>Experience WLMM EventPrism in action</h2>
+            <p>Watch real Windows Event IDs, PowerShell obfuscation, Kerberoasting bursts, CISA KEV CVEs, and malicious drivers surface instantaneously—processed 100% locally with zero open ports.</p>
+            <a class="btn-pill btn-pill-white" href="knowledge-base.html">Try the Knowledge Base →</a>
+          </div>
+          <div class="feed-window" aria-label="Live simulated detection stream">
+            <div class="feed-track"><div class="feed-card crit"><div><strong>Security · Event 1102</strong><span>Audit log clear detected · MITRE T1070.001</span></div><span class="feed-chk">✓</span></div><div class="feed-card warn"><div><strong>PowerShell · Event 4104</strong><span>UTF-16LE Base64 decoded · Shannon entropy 5.4</span></div><span class="feed-chk">✓</span></div><div class="feed-card crit"><div><strong>Sysmon · Event 10 LSASS</strong><span>Credential access attempt · Rule WLMM-042</span></div><span class="feed-chk">✓</span></div><div class="feed-card warn"><div><strong>Kerberos · Event 4769</strong><span>RC4 downgrade burst (0x17) · T1558.003</span></div><span class="feed-chk">✓</span></div><div class="feed-card crit"><div><strong>CISA KEV · Enrichment</strong><span>Active ransomware CVE upgraded to Critical</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>GeoIP · Tor / C2 Match</strong><span>1.1M+ offline IOC hit · zero DNS leak</span></div><span class="feed-chk">✓</span></div><div class="feed-card warn"><div><strong>LOLDrivers · BYOVD</strong><span>Vulnerable kernel driver SHA-256 flagged</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>Defender · ASR Triggered</strong><span>19 official rules audited via Registry</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>Telemetry v5.0 · Auditpol</strong><span>50+2 GUID subcategories verified (en/ar/hi)</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>Case Bundle · Exported</strong><span>SHA-256 hash-chained wlmm-audit.jsonl</span></div><span class="feed-chk">✓</span></div><div class="feed-card crit"><div><strong>Security · Event 1102</strong><span>Audit log clear detected · MITRE T1070.001</span></div><span class="feed-chk">✓</span></div><div class="feed-card warn"><div><strong>PowerShell · Event 4104</strong><span>UTF-16LE Base64 decoded · Shannon entropy 5.4</span></div><span class="feed-chk">✓</span></div><div class="feed-card crit"><div><strong>Sysmon · Event 10 LSASS</strong><span>Credential access attempt · Rule WLMM-042</span></div><span class="feed-chk">✓</span></div><div class="feed-card warn"><div><strong>Kerberos · Event 4769</strong><span>RC4 downgrade burst (0x17) · T1558.003</span></div><span class="feed-chk">✓</span></div><div class="feed-card crit"><div><strong>CISA KEV · Enrichment</strong><span>Active ransomware CVE upgraded to Critical</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>GeoIP · Tor / C2 Match</strong><span>1.1M+ offline IOC hit · zero DNS leak</span></div><span class="feed-chk">✓</span></div><div class="feed-card warn"><div><strong>LOLDrivers · BYOVD</strong><span>Vulnerable kernel driver SHA-256 flagged</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>Defender · ASR Triggered</strong><span>19 official rules audited via Registry</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>Telemetry v5.0 · Auditpol</strong><span>50+2 GUID subcategories verified (en/ar/hi)</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>Case Bundle · Exported</strong><span>SHA-256 hash-chained wlmm-audit.jsonl</span></div><span class="feed-chk">✓</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 4: 3x3 ROUNDED FEATURES OVERVIEW -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Features Overview</h2>
+          <p>Engineered for SOC analysts, incident responders, and Windows administrators who demand full visibility with complete privacy.</p>
+        </div>
+        <div class="feat-grid">
+          <article class="feat-card"><div class="feat-top"><span class="feat-ico">⊞</span><h3>OS-Drive Deep Scanner</h3></div><p>Auto-detects the volume hosting Windows, skips removable/network drives and reparse points, and cleans or archives logs safely with SHA-256 checks. Review <a href="guides/offline-evtx-dfir-triage-checklist.html">offline triage best practices</a>.</p><a class="feat-more" href="features.html#scanner">Explore OS-Drive Scanner ›</a></article>
+          <article class="feat-card"><div class="feat-top"><span class="feat-ico">🛡</span><h3>Enterprise Telemetry v5.0</h3></div><p>One-click hardening configures 120 DFIR/Server channels, 50 (+2 optional) <a href="guides/windows-maximum-logging-auditpol.html">GUID auditpol subcategories</a>, Event 4688 CmdLine, 19 Defender ASR rules, and full rollback snapshots.</p><a class="feat-more" href="features.html#telemetry">Explore Telemetry v5.0 ›</a></article>
+          <article class="feat-card"><div class="feat-top"><span class="feat-ico">⌘</span><h3>Command-Line &amp; Script Hunting</h3></div><p>Inspect <a href="guides/windows-event-id-4688-command-line.html">Event ID 4688</a> arguments and <a href="guides/powershell-script-block-logging-4104.html">PowerShell 4104</a> script blocks with automatic Base64 UTF-16LE decoding and Shannon entropy scoring.</p><a class="feat-more" href="features.html#intel">Explore Command-Line Hunting ›</a></article>
+          <article class="feat-card"><div class="feat-top"><span class="feat-ico">◎</span><h3>Live GeoIP Map &amp; 249 Flags</h3></div><p>Visualize remote sockets on a Natural Earth vector world map with Full-Screen mode, 9 offline MMDBs, Tor/Proxy/VPN detection, and all 249 HD ISO 3166-1 country flags.</p><a class="feat-more" href="features.html#geoip">Explore Offline GeoIP Map ›</a></article>
+          <article class="feat-card"><div class="feat-top"><span class="feat-ico">✦</span><h3>14,012 External Rules</h3></div><p>Stream SigmaHQ, Hayabusa, Elastic, Splunk, and Azure Sentinel rules straight from lossless ZIP archives alongside 278 real-world EVTX attack samples in <code>Tracking DB</code>.</p><a class="feat-more" href="features.html#corpus">Explore 14,012 External Rules ›</a></article>
+          <article class="feat-card"><div class="feat-top"><span class="feat-ico">!</span><h3>Ransomware &amp; KEV Enrichment</h3></div><p>Correlates <a href="guides/ransomware-early-warning-windows-logs.html">pre-encryption signals</a>, Event 1102 log clears, and 1,870 CISA KEV CVEs—upgrading known ransomware vulnerabilities to Critical automatically.</p><a class="feat-more" href="knowledge-base.html">Explore KEV ›</a></article>
+          <article class="feat-card"><div class="feat-top"><span class="feat-ico">⚡</span><h3>LOLBAS, LOLRMM &amp; HijackLibs</h3></div><p>Cross-check processes and DLL loads against <a href="guides/living-off-the-land-lolbas-detection.html">259 LOLBAS binaries</a>, 263 RMM tools, 623 HijackLibs DLLs, and 699 vulnerable BYOVD kernel drivers.</p><a class="feat-more" href="knowledge-base.html">Search Records ›</a></article>
+          <article class="feat-card"><div class="feat-top"><span class="feat-ico">✓</span><h3>6-Framework Compliance</h3></div><p>Track auditing posture across six security frameworks with locale-independent Win32 policy checks, SHA-256 FIM, and a hash-chained <code>wlmm-audit.jsonl</code> ledger.</p><a class="feat-more" href="features.html#dfir">Explore 6-Framework Compliance ›</a></article>
+          <article class="feat-card"><div class="feat-top"><span class="feat-ico">文</span><h3>16 Languages + Auto RTL</h3></div><p>Switch instantly between English, Hindi, Spanish, French, German, Portuguese, Arabic (RTL), Chinese, Japanese, Korean, Russian, Indonesian, Turkish, Italian, and Dutch.</p><a class="feat-more" href="features.html#global">Explore 16 Languages + RTL ›</a></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 5: DARK FOREST-BLACK CONTRAST SECTION (#0a1816) -->
+    <section class="dark-band">
+      <div class="container">
+        <div class="section-head">
+          <h2>Built for zero-trust, offline defense</h2>
+          <p>Ensuring privacy, host stability, global compatibility, and forensic integrity on every Windows machine.</p>
+        </div>
+        <div class="res-grid">
+          <article class="res-card"><span class="res-tag">ZERO ATTACK SURFACE</span><h3>0 Open Ports · 100% In-Process</h3><p>No local HTTP server, no WebSocket listener, no bundled Chromium, and no loose <code>.ps1</code> or <code>.bat</code> helpers. Everything executes safely inside one native WPF binary.</p><a class="feat-more" href="compare.html">Compare architectures ›</a></article>
+          <article class="res-card"><span class="res-tag">HOST STABILITY</span><h3>Adaptive Load Governor</h3><p>After parallel deep scans finish, WLMM automatically shifts between <code>ECO</code>, <code>BALANCED</code>, and <code>PROTECT</code> modes so live monitoring stays silky smooth without lagging the PC.</p><a class="feat-more" href="docs.html">Read tuning docs ›</a></article>
+          <article class="res-card"><span class="res-tag">GLOBAL ACCESS</span><h3>249 Flags &amp; Locale-Safe Win32 APIs</h3><p>Uses canonical GUID <code>AuditQuerySystemPolicy</code>, WellKnown SIDs, and Registry checks so auditing accuracy never breaks on non-English Windows 10, 11, or Server hosts.</p><a class="feat-more" href="guides/windows-maximum-logging-auditpol.html">See GUID guide ›</a></article>
+          <article class="res-card"><span class="res-tag">OPEN KNOWLEDGE</span><h3>4,579+ Verified Reference Records</h3><p>Browse real WLMM rules, MITRE ATT&amp;CK techniques, CISA KEV CVEs, LOLBAS, LOLRMM, HijackLibs, and LOLDrivers right on <strong>wlmm.org</strong>—powered by structured JSON.</p><a class="feat-more" href="knowledge-base.html">Open Knowledge Base ›</a></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 6: SOFT PASTEL ARCHITECTURE & BENCHMARKS SHOWCASE -->
+    <section class="pastel-band">
+      <div class="container">
+        <div class="section-head">
+          <h2>Your entire Windows defense stack, one platform</h2>
+          <p>Compressed offline <code>Tracking DB</code> loads 130× faster and reduces disk footprint by 83.2% with SHA-256 verification.</p>
+        </div>
+        <img src="assets/wlmm-architecture-light.svg" alt="WLMM five-stage offline pipeline diagram" width="1200" height="248" loading="lazy" style="margin-bottom:28px;"  decoding="async" />
+        <img src="assets/wlmm-benchmarks-light.svg" alt="WLMM verified benchmarks: 83.2% smaller Tracking DB, 130x faster load, ~5,000x faster storage scan, 282/282 tests passed" width="1200" height="260" loading="lazy"  decoding="async" />
+      </div>
+    </section>
+
+    <!-- BAND 7: GLOBAL FLAGS + GUIDES CAROUSEL + FAQ + PRE-FOOTER CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Trusted <span class="grad-lime">worldwide</span> visibility &amp; playbooks</h2>
+          <p>Complete offline ISO 3166-1 flag packs and practical DFIR guides built for global defenders.</p>
+        </div>
+        <img src="assets/wlmm-flags-light.svg" alt="Animated marquee of all 249 ISO 3166-1 country and territory flags bundled offline inside WLMM" width="1200" height="142" loading="lazy" style="margin-bottom:44px;"  decoding="async" />
+
+        <div class="car-wrap">
+          <div class="car-track">
+            <article class="car-card"><span class="res-tag">GUIDE · EVENT 4688</span><h3>Command-Line Process Auditing</h3><p>Capture full command lines in Security Event 4688 to spot encoded PowerShell, LOLBins, and lateral movement early.</p><a class="btn-sm green" style="width:fit-content;margin-top:auto;" href="guides/windows-event-id-4688-command-line.html">Read guide</a></article>
+            <article class="car-card"><span class="res-tag">GUIDE · SYSMON 4.90</span><h3>Sysmon Deployment &amp; Hardening</h3><p>Essential Event IDs (1, 3, 7, 10, 11, 13, 22), XML validation, and WinVerifyTrust safety for workstations and servers.</p><a class="feat-more" href="guides/sysmon-windows-deployment-guide.html">Read guide ›</a></article>
+            <article class="car-card"><span class="res-tag">GUIDE · RANSOMWARE</span><h3>Early-Warning Ransomware Signals</h3><p>Detect Event 1102 log clearing, shadow-copy deletion, Defender tampering, and LOLRMM tools before encryption finishes.</p><a class="feat-more" href="guides/ransomware-early-warning-windows-logs.html">Read guide ›</a></article>
+            <article class="car-card"><span class="res-tag">GUIDE · ACTIVE DIRECTORY</span><h3>Detecting Kerberoasting (4769)</h3><p>Spot RC4 downgrade bursts (0x17), filter SPN noise, and migrate service accounts safely to gMSA.</p><a class="feat-more" href="guides/detecting-kerberoasting-event-4769.html">Read guide ›</a></article>
+            <article class="car-card"><span class="res-tag">GUIDE · AUDITPOL</span><h3>GUID-Based Maximum Logging</h3><p>Build locale-independent Windows audit baselines using Win32 AuditQuerySystemPolicy across non-English OS installs.</p><a class="feat-more" href="guides/windows-maximum-logging-auditpol.html">Read guide ›</a></article>
+            <article class="car-card"><span class="res-tag">GUIDE · DFIR</span><h3>Offline EVTX Triage Checklist</h3><p>Preserve channels, verify SHA-256 chain of custody, run Sigma hunts, and produce CWE-1236-safe reports.</p><a class="feat-more" href="guides/offline-evtx-dfir-triage-checklist.html">Read guide ›</a></article>
+          </div>
+          <div class="car-nav">
+            <button type="button" class="car-btn" id="carPrev" aria-label="Previous guides">←</button>
+            <button type="button" class="car-btn active" id="carNext" aria-label="Next guides">→</button>
+          </div>
+        </div>
+
+        <div class="section-head" style="margin-top:68px;">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary>What is WLMM EventPrism and how is it different from Event Viewer?</summary><div class="faq-body">WLMM (Windows Logs Management &amp; Monitoring) is a free, MIT-licensed native desktop monitor that replaces slow Event Viewer filtering with parallel OS-drive discovery, 159 built-in MITRE ATT&amp;CK rules, 14,012 external Sigma/Hayabusa/Elastic/Splunk/Sentinel rules, 1.1M+ threat IOCs, live GeoIP mapping, and 1-click Forensic Case Bundles.</div></details>
+          <details class="faq-item"><summary>Does WLMM require internet access or open any network ports?</summary><div class="faq-body">No. It runs 100% locally and in-process with zero open TCP or localhost ports and zero telemetry uploads. Optional outbound HTTPS is used only if you trigger the opt-in Microsoft-signed Sysmon download (TLS 1.2+/1.3, <code>WinVerifyTrust</code>, 20 MB streaming cap).</div></details>
+          <details class="faq-item"><summary>Which Windows versions and architectures are supported?</summary><div class="faq-body">Windows 10, Windows 11, and Windows Server 2016, 2019, 2022, and 2025 on both <strong>x64</strong> and <strong>ARM64</strong>. Self-contained ZIPs bundle the .NET 10 runtime.</div></details>
+          <details class="faq-item"><summary>Why does Windows SmartScreen warn on first launch?</summary><div class="faq-body">Public v2.0.0 binaries are currently unsigned (no paid OV/EV Authenticode certificate yet). Verify published SHA-256 checksums on our <a href="download.html">Download page</a> or build directly from source.</div></details>
+                    <details class="faq-item"><summary>Is WLMM EventPrism related to Windows Live Movie Maker or EventPrism apps?</summary><div class="faq-body">No. WLMM EventPrism (wlmm.org) stands for Windows Logs Management &amp; Monitoring—a free, MIT-licensed cybersecurity, SIEM, and DFIR desktop tool built by Xpert4Cyber. It has no affiliation with Microsoft Windows Live Movie Maker or event-planning services and mobile apps named EventPrism.</div></details>
+          <details class="faq-item"><summary>Is WLMM free for personal and commercial SOC use?</summary><div class="faq-body">Yes — released under the permissive MIT License for free personal, educational, DFIR, and commercial use.</div></details>
+        </div>
+
+        <div style="text-align:center;margin:58px 0 42px;">
+          <h2 style="font-size:clamp(1.7rem,3vw,2.3rem);color:var(--text);margin:0 0 18px;">Ready to upgrade your Windows log visibility?</h2>
+          <a class="btn-pill btn-pill-green" href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases" target="_blank" rel="noopener noreferrer">Download WLMM v2.0.0 — Free</a>
+        </div>
+
+        <div class="dev-card">
+          <img class="dev-avatar" src="assets/developer.webp" alt="Xpert4Cyber developer portrait" width="76" height="76" loading="lazy"  decoding="async" />
+          <div style="flex:1 1 320px;">
+            <h3 style="margin:0 0 4px;color:var(--text);">Developed by <a href="https://github.com/xpert4cyber" target="_blank" rel="noopener noreferrer">Xpert4Cyber</a></h3>
+            <p style="margin:0;color:var(--body);font-size:0.94rem;">Open-source, free forever, and community-supported. Donations help fund rule updates, code signing, and Windows Server/ARM64 validation.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <a class="btn-pill btn-pill-green" style="padding:11px 22px;font-size:0.8rem;" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate via PayPal</a>
+            <a class="btn-pill btn-pill-outline" style="padding:11px 20px;font-size:0.8rem;" href="contact.html">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-summary">
+        <strong>All-in-one Windows defense:</strong>
+        <a href="features.html#scanner">OS-Drive Scanner</a> ·
+        <a href="features.html#telemetry">Telemetry v5.0</a> ·
+        <a href="guides/sysmon-windows-deployment-guide.html">Sysmon 4.90</a> ·
+        <a href="knowledge-base.html">MITRE ATT&amp;CK</a> ·
+        <a href="features.html#corpus">Sigma / Hayabusa</a> ·
+        <a href="features.html#geoip">GeoIP Map &amp; 249 Flags</a> ·
+        <a href="features.html#intel">Welford Anomaly</a> ·
+        <a href="features.html#dfir">DFIR &amp; FIM</a>
+      </div>
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" style="margin-bottom:12px;">
+            <img src="assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
+            <span class="brand-text"><span class="brand-name">WLMM</span><span class="brand-sub">EventPrism</span></span>
+          </a>
+          <p style="font-size:0.89rem;color:#475569;max-width:34ch;margin:8px 0 16px;">Free, MIT-licensed offline Windows event log manager, SIEM, SOC &amp; DFIR monitor with zero open network ports.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            <a class="btn-sm green" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate via PayPal</a>
+            <a class="btn-sm" href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases" target="_blank" rel="noopener noreferrer">Releases v2.0.0 ↗</a>
+          </div>
+          <p style="font-size:0.83rem;color:#6a6c70;margin-top:12px;">Contact: <a href="mailto:xpert4cyber@gmail.com">xpert4cyber@gmail.com</a></p>
+        </div>
+        <div>
+          <p class="footer-heading">Monitoring &amp; Intel</p>
+          <ul class="footer-links">
+            <li><a href="features.html">All Features</a></li>
+            <li><a href="download.html">Download x64 &amp; ARM64</a></li>
+            <li><a href="knowledge-base.html">Knowledge Base (4,579+)</a></li>
+            <li><a href="compare.html">Compare Alternatives</a></li>
+            <li><a href="docs.html">Documentation &amp; CLI</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">DFIR Guides</p>
+          <ul class="footer-links">
+            <li><a href="guides.html">All 8 Technical Guides</a></li>
+            <li><a href="guides/windows-event-id-4688-command-line.html">Event ID 4688 Guide</a></li>
+            <li><a href="guides/sysmon-windows-deployment-guide.html">Sysmon 4.90 Setup</a></li>
+            <li><a href="guides/powershell-script-block-logging-4104.html">PowerShell 4104</a></li>
+            <li><a href="guides/ransomware-early-warning-windows-logs.html">Ransomware Signals</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Resources &amp; Legal</p>
+          <ul class="footer-links">
+            <li><a href="about.html">About &amp; Mission</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="cookies.html">Cookie Policy</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <a href="index.html">Home</a> ·
+          <a href="privacy-policy.html">Privacy Policy</a> ·
+          <a href="terms.html">Terms</a> ·
+          <a href="cookies.html">Cookies</a> ·
+          <a href="disclaimer.html">Disclaimer</a> ·
+          <a href="sitemap.xml">Sitemap</a> ·
+          <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">Security</a>
+        </div>
+        <div>© 2027 WLMM EventPrism (wlmm.org) · MIT License · Developed by <a href="https://github.com/xpert4cyber" target="_blank" rel="noopener noreferrer" style="font-weight:700;">Xpert4Cyber</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Right-edge sticky action dock (desktop only) -->
+  <div class="side-dock" aria-label="Quick actions">
+    <a class="dock-btn" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate</a>
+    <a class="dock-btn alt" href="contact.html">Contact</a>
+  </div>
+
+  <!-- Circular SVG Scroll-Progress Go-To-Top Button -->
+  <button type="button" id="goTopBtn" aria-label="Scroll back to top">
+    <svg viewBox="0 0 54 54" aria-hidden="true">
+      <circle class="ring-track" cx="27" cy="27" r="23"/>
+      <circle class="ring-prog" id="goTopRing" cx="27" cy="27" r="23"/>
+    </svg>
+    <span class="gt-center"><span class="gt-arrow">↑</span><span id="goTopPct">0%</span></span>
+  </button>
+
+  <script src="assets/site.js" defer></script>
+
+</body>
+</html>

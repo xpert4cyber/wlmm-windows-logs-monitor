@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sysmon Deployment &amp; Event IDs Guide | WLMM</title>
+  <meta name="description" content="Practical Sysmon deployment guide covering high-value Event IDs (1, 3, 7, 10, 11, 13, 22), XML tuning, WinVerifyTrust verification, and Server stability." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://wlmm.org/guides/sysmon-windows-deployment-guide.html" />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WLMM EventPrism" />
+  <meta property="og:title" content="Sysmon Deployment &amp; Event IDs Guide | WLMM" />
+  <meta property="og:description" content="Practical Sysmon deployment guide covering high-value Event IDs (1, 3, 7, 10, 11, 13, 22), XML tuning, WinVerifyTrust verification, and Server stability." />
+  <meta property="og:url" content="https://wlmm.org/guides/sysmon-windows-deployment-guide.html" />
+  <meta property="og:image" content="https://wlmm.org/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sysmon Deployment &amp; Event IDs Guide | WLMM" />
+  <meta name="twitter:description" content="Practical Sysmon deployment guide covering high-value Event IDs (1, 3, 7, 10, 11, 13, 22), XML tuning, WinVerifyTrust verification, and Server stability." />
+  <meta name="twitter:image" content="https://wlmm.org/assets/og-image.png" />
+  <meta name="theme-color" content="#078399" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "Organization", "@id": "https://wlmm.org/#org", "name": "WLMM EventPrism — Windows Logs Management & Monitoring", "url": "https://wlmm.org/", "logo": "https://wlmm.org/assets/wlmm-logo.png", "email": "xpert4cyber@gmail.com", "sameAs": ["https://github.com/xpert4cyber", "https://github.com/xpert4cyber/wlmm-windows-logs-monitor"] },
+    { "@type": "Person", "@id": "https://wlmm.org/#author", "name": "Xpert4Cyber", "url": "https://github.com/xpert4cyber", "sameAs": ["https://github.com/xpert4cyber"] },
+    { "@type": "WebSite", "@id": "https://wlmm.org/#website", "url": "https://wlmm.org/", "name": "WLMM EventPrism", "publisher": { "@id": "https://wlmm.org/#org" }, "inLanguage": "en" },
+    { "@type": "Article", "headline": "Sysmon on Windows: Essential Event IDs, Hardening \u0026 Safe Deployment", "description": "Practical Sysmon deployment guide covering high-value Event IDs (1, 3, 7, 10, 11, 13, 22), XML tuning, WinVerifyTrust verification, and Server stability.", "url": "https://wlmm.org/guides/sysmon-windows-deployment-guide.html", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "author": { "@id": "https://wlmm.org/#author" }, "publisher": { "@id": "https://wlmm.org/#org" }, "image": "https://wlmm.org/assets/og-image.png" },
+    { "@type": "BreadcrumbList", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://wlmm.org/" }, { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://wlmm.org/guides.html" }, { "@type": "ListItem", "position": 3, "name": "SYSMON 4.90", "item": "https://wlmm.org/guides/sysmon-windows-deployment-guide.html" } ] }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases" target="_blank" rel="noopener noreferrer">Release v2.0.0</a>
+        <a href="../guides.html">DFIR Guides</a>
+        <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor" target="_blank" rel="noopener noreferrer">GitHub Source</a>
+        <span class="utility-sep"></span>
+        <a href="../knowledge-base.html" aria-label="Search Threat Knowledge Base">⌕ Search KB</a>
+      </div>
+    </div>
+    <div class="container primary-inner">
+      <a class="brand" href="../index.html" aria-label="WLMM EventPrism Home">
+        <img src="../assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
+        <span class="brand-text">
+          <span class="brand-name">WLMM</span>
+          <span class="brand-sub">EventPrism</span>
+        </span>
+      </a>
+
+      <nav class="nav-wrap" aria-label="Primary navigation">
+        <div class="nav-item" data-mega>
+          <button type="button" class="nav-trigger" aria-expanded="false">Features <span class="chev">▾</span></button>
+          <div class="mega-panel" role="region" aria-label="Features menu">
+            <div class="mega-grid-4">
+              <div class="mega-col">
+                <h5>Monitoring &amp; Telemetry</h5>
+                <a class="mega-link" href="../features.html#dashboard"><span class="mega-ico">◉</span>Live SOC Dashboard</a>
+                <a class="mega-link" href="../features.html#scanner"><span class="mega-ico">⊞</span>OS-Drive Scanner <span class="pill-tag">WIN</span></a>
+                <a class="mega-link" href="../features.html#telemetry"><span class="mega-ico">🛡</span>Telemetry Engine v5.0</a>
+                <a class="mega-link" href="../guides/sysmon-windows-deployment-guide.html"><span class="mega-ico">⚡</span>Sysmon 4.90 Helper</a>
+              </div>
+              <div class="mega-col">
+                <h5>Detection &amp; Intel</h5>
+                <a class="mega-link" href="../knowledge-base.html"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
+                <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
+                <a class="mega-link" href="../features.html#intel"><span class="mega-ico">∿</span>Welford Anomaly Hub</a>
+                <a class="mega-link" href="../knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
+              </div>
+              <div class="mega-col">
+                <h5>Network &amp; Global</h5>
+                <a class="mega-link" href="../features.html#geoip"><span class="mega-ico">◎</span>Live GeoIP World Map <span class="pill-tag">OFFLINE</span></a>
+                <a class="mega-link" href="../features.html#geoip"><span class="mega-ico">⚑</span>249 HD Country Flags</a>
+                <a class="mega-link" href="../features.html#global"><span class="mega-ico">文</span>16 Languages + RTL</a>
+                <a class="mega-link" href="../features.html#geoip"><span class="mega-ico">⛨</span>9 GeoIP/Proxy MMDBs</a>
+              </div>
+              <div class="mega-col">
+                <h5>DFIR &amp; Governance</h5>
+                <a class="mega-link" href="../features.html#dfir"><span class="mega-ico">⌕</span>Offline EVTX Hunt</a>
+                <a class="mega-link" href="../features.html#dfir"><span class="mega-ico">✓</span>6-Framework Compliance</a>
+                <a class="mega-link" href="../features.html#dfir"><span class="mega-ico">⌑</span>SHA-256 FIM &amp; Audit</a>
+                <a class="mega-link" href="../features.html#dfir"><span class="mega-ico">▤</span>1-Click Case Bundle ZIP</a>
+              </div>
+            </div>
+            <div class="mega-footer">
+              <a href="../features.html">All Features →</a>
+              <a href="../download.html">Download v2.0.0 →</a>
+              <a href="../compare.html">Compare Alternatives →</a>
+            </div>
+          </div>
+        </div>
+
+        <a class="nav-link" href="../knowledge-base.html">Knowledge Base</a>
+
+        <div class="nav-item" data-mega>
+          <button type="button" class="nav-trigger" aria-expanded="false">Resources <span class="chev">▾</span></button>
+          <div class="mega-panel" role="region" aria-label="Resources menu">
+            <div class="mega-split">
+              <div class="mega-rail">
+                <a class="rail-card" href="../guides.html"><strong>DFIR Playbooks →</strong><span>8 practical Windows logging &amp; IR guides</span></a>
+                <a class="rail-card" href="../knowledge-base.html"><strong>Threat Knowledge Base →</strong><span>Search 4,579+ verified JSON records</span></a>
+                <a class="rail-card" href="../docs.html"><strong>Documentation →</strong><span>Quick Start, CLI self-test &amp; rollback</span></a>
+              </div>
+              <div class="mega-right-grid">
+                <div class="mega-col">
+                  <h5>Core Windows Logs</h5>
+                  <a class="mega-link" href="../guides/windows-event-id-4688-command-line.html">Event ID 4688 CmdLine</a>
+                  <a class="mega-link" href="../guides/powershell-script-block-logging-4104.html">PowerShell Event 4104</a>
+                  <a class="mega-link" href="../guides/detecting-kerberoasting-event-4769.html">Kerberoasting 4769</a>
+                </div>
+                <div class="mega-col">
+                  <h5>Hardening &amp; Defense</h5>
+                  <a class="mega-link" href="../guides/windows-maximum-logging-auditpol.html">GUID Auditpol Guide</a>
+                  <a class="mega-link" href="../guides/sysmon-windows-deployment-guide.html">Sysmon 4.90 Setup</a>
+                  <a class="mega-link" href="../guides/ransomware-early-warning-windows-logs.html">Ransomware Signals</a>
+                </div>
+                <div class="mega-col">
+                  <h5>Triage &amp; Trust</h5>
+                  <a class="mega-link" href="../guides/offline-evtx-dfir-triage-checklist.html">Offline EVTX Checklist</a>
+                  <a class="mega-link" href="../guides/living-off-the-land-lolbas-detection.html">LOLBAS &amp; HijackLibs</a>
+                  <a class="mega-link" href="../about.html">About Xpert4Cyber</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a class="nav-link" href="../compare.html">Compare</a>
+        <a class="nav-link" href="../docs.html">Docs</a>
+        <a class="nav-link" href="../about.html">About</a>
+        <a class="nav-link" href="../contact.html">Contact</a>
+      </nav>
+
+      <div class="header-ctas">
+        <a class="hdr-donate" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate</a>
+        <a class="hdr-cta" href="../download.html">Download Free</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
+    <a href="../index.html">Home</a>
+    <a href="../features.html">Features</a>
+    <a href="../knowledge-base.html">Knowledge Base (4,579+)</a>
+    <a href="../guides.html">DFIR Guides</a>
+    <a href="../compare.html">Compare Alternatives</a>
+    <a href="../docs.html">Docs &amp; CLI</a>
+    <a href="../about.html">About Xpert4Cyber</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../download.html" style="color:var(--green);font-weight:800;">⬇ Download v2.0.0 Free</a>
+    <a href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer" style="color:var(--green-dark);font-weight:800;">♥ Donate via PayPal</a>
+  </div>
+
+  <main id="main">
+    <section class="page-hero"><div class="container">
+      <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../guides.html">Guides</a> / <span>SYSMON 4.90</span></div>
+      <h1>Sysmon on Windows: Essential Event IDs, Hardening & Safe Deployment</h1>
+      <p style="color:var(--muted);max-width:72ch;">Practical Sysmon deployment guide covering high-value Event IDs (1, 3, 7, 10, 11, 13, 22), XML tuning, WinVerifyTrust verification, and Server stability.</p>
+      <p style="font-family:var(--mono);font-size:0.79rem;color:var(--muted);margin:10px 0 0;">By Xpert4Cyber · Updated 2026-12-29 · Defensive Security Reference</p>
+    </div></section>
+    <section class="section"><div class="container prose" style="max-width:86ch;">
+<p><strong>Sysmon (System Monitor)</strong> is a free Microsoft Sysinternals system service and device driver that records rich endpoint telemetry directly into the <code>Microsoft-Windows-Sysmon/Operational</code> channel. Compared to native Security logs alone, Sysmon captures cryptographic file hashes, parent command lines, registry modifications, DLL loads, cross-process LSASS access, and DNS queries—making it a cornerstone of modern Windows DFIR and threat hunting.</p>
+
+<h2>Event ID 4688 vs Sysmon Event ID 1: Do You Need Both?</h2>
+<p>Running both is best practice on high-value workstations and servers: Event 4688 cannot be disabled by stopping the Sysmon user-mode service alone, while Sysmon adds file hashes, <code>OriginalFileName</code>, and <code>ParentCommandLine</code>.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Dimension</th><th>Windows Event ID 4688</th><th>Sysmon Event ID 1</th></tr></thead>
+<tbody>
+<tr><td>Deployment</td><td>Built into Windows (GPO toggle)</td><td>Requires signed Sysmon binary + XML config</td></tr>
+<tr><td><code>Hashes</code> (SHA256/IMPHASH)</td><td>No</td><td>Yes (configurable)</td></tr>
+<tr><td><code>ParentCommandLine</code></td><td>No (name only)</td><td>Yes</td></tr>
+<tr><td><code>OriginalFileName</code></td><td>No</td><td>Yes (exposes renamed LOLBins)</td></tr>
+<tr><td>Event log channel</td><td><code>Security</code></td><td><code>Microsoft-Windows-Sysmon/Operational</code></td></tr>
+<tr><td>Granular filtering</td><td>All-or-nothing</td><td>Fine-grained XML rules</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Essential Sysmon Event IDs for Blue Teams</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Event ID</th><th>Event Type</th><th>Primary Attack Technique Caught</th></tr></thead>
+<tbody>
+<tr><td><strong>1</strong></td><td>Process Create</td><td>Suspicious parent-child chains, renamed binaries, encoded flags (T1059)</td></tr>
+<tr><td><strong>3</strong></td><td>Network Connection</td><td>Unexpected C2 beacons, living-off-the-land outbound sockets (T1071)</td></tr>
+<tr><td><strong>7</strong></td><td>Image Loaded</td><td>Unsigned DLL sideloading &amp; HijackLibs abuse (T1574.002)</td></tr>
+<tr><td><strong>10</strong></td><td>ProcessAccess</td><td>Credential dumping against <code>lsass.exe</code> (T1003.001)</td></tr>
+<tr><td><strong>11</strong></td><td>FileCreate</td><td>Droppers, web shells, startup scripts, and ransomware notes (T1105)</td></tr>
+<tr><td><strong>13</strong></td><td>RegistryEvent (Value Set)</td><td>Run keys, IFEO persistence, Defender exclusions (T1547.001)</td></tr>
+<tr><td><strong>22</strong></td><td>DNSEvent (Query)</td><td>C2 domains, DGA lookups, and DNS tunneling before TCP connect (T1071.004)</td></tr>
+<tr><td><strong>255 / 4</strong></td><td>Service / Tampering</td><td>Sysmon stopped, unloaded, or configuration altered (T1562.001)</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Safe Deployment Checklist (Workstations &amp; Windows Server)</h2>
+<ol>
+  <li><strong>Verify Microsoft Authenticode signature first:</strong> Always download Sysmon directly from Microsoft Sysinternals and validate its signature with <code>Get-AuthenticodeSignature</code> (WinVerifyTrust) before installation. WLMM's opt-in Sysmon helper enforces TLS 1.2+/1.3, <code>WinVerifyTrust</code>, and a 20 MB streaming cap.</li>
+  <li><strong>Use a curated, tuned XML config:</strong> Never deploy Sysmon with unfiltered defaults on busy domain controllers or SQL servers. Start from a reputable community baseline (such as <code>sysmon-modular</code> or SwiftOnSecurity) and test exclusions for antivirus, backup, and monitoring agents.</li>
+  <li><strong>Pin SHA-256 hashing &amp; size the channel:</strong> Default Operational log size (64 MB) rolls over quickly on servers. Allocate 256 MB–1 GB circular capacity depending on disk budget.</li>
+  <li><strong>Stage on a pilot group:</strong> Roll out to 2–5 representative machines for 48–72 hours while watching CPU, disk I/O, and events-per-second (EPS) before broad deployment.</li>
+</ol>
+
+<h2>Install, Verify &amp; Update Commands</h2>
+<pre><code># Verify signature before executing
+Get-AuthenticodeSignature .\Sysmon64.exe | Select-Object Status, SignerCertificate
+
+# Install with tuned XML config (Administrator prompt)
+.\Sysmon64.exe -accepteula -i .\sysmonconfig.xml
+
+# Resize Operational log channel to 512 MB
+wevtutil sl "Microsoft-Windows-Sysmon/Operational" /ms:536870912
+
+# Hot-reload an updated XML config without service reinstall
+.\Sysmon64.exe -c .\sysmonconfig-updated.xml</code></pre>
+
+<h2>Detecting Sysmon Tampering &amp; Rollback</h2>
+<p>Attackers with local Administrator privileges frequently attempt to blind endpoint detection by unloading the Sysmon minifilter or altering its rules. Monitor <strong>Sysmon Event ID 4</strong> (service state changed), <strong>Event ID 16</strong> (config changed), <strong>System Event ID 7036 / 7045</strong>, and <strong>Security Event ID 4688</strong> for <code>sysmon64.exe -u</code> or <code>fltmc unload</code>. Restrict write permissions to the Sysmon config folder and alert immediately whenever driver telemetry stops arriving.</p>
+<p>To test uninstall cleanly in a lab, run <code>.\Sysmon64.exe -u force</code> from an elevated prompt. Confirm removal via <code>sc query Sysmon64</code>.</p>
+
+<h2>Tuning High-Volume Events on Servers</h2>
+<p>On busy Windows Servers, Event ID 3 (network), Event ID 7 (image load), and Event ID 10 (process access) account for most log volume. Exclude known-good loopback sockets, verified system DLL loads inside <code>C:\Windows\System32\</code>, and benign EDR/monitoring handle opens targeting non-LSASS processes. Retain full logging for <code>TargetImage</code> ending in <code>lsass.exe</code> and DLL loads originating from writable user directories such as <code>AppData</code>, <code>Temp</code>, and <code>ProgramData</code>.</p>
+
+<h2>Related DFIR Guides</h2>
+<p><a href="windows-event-id-4688-command-line.html">Event ID 4688 Command-Line Auditing</a> · <a href="living-off-the-land-lolbas-detection.html">LOLBAS &amp; DLL Hijacking</a> · <a href="ransomware-early-warning-windows-logs.html">Ransomware Signals</a></p>
+      <div class="notice info" style="margin-top:34px;"><strong>Automate detection offline:</strong> <a href="../download.html">Download WLMM v2.0.0 Free</a> or search <a href="../knowledge-base.html">4,579+ verified threat records</a>.</div>
+    </div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-summary">
+        <strong>All-in-one Windows defense:</strong>
+        <a href="../features.html#scanner">OS-Drive Scanner</a> ·
+        <a href="../features.html#telemetry">Telemetry v5.0</a> ·
+        <a href="../guides/sysmon-windows-deployment-guide.html">Sysmon 4.90</a> ·
+        <a href="../knowledge-base.html">MITRE ATT&amp;CK</a> ·
+        <a href="../features.html#corpus">Sigma / Hayabusa</a> ·
+        <a href="../features.html#geoip">GeoIP Map &amp; 249 Flags</a> ·
+        <a href="../features.html#intel">Welford Anomaly</a> ·
+        <a href="../features.html#dfir">DFIR &amp; FIM</a>
+      </div>
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="../index.html" style="margin-bottom:12px;">
+            <img src="../assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
+            <span class="brand-text"><span class="brand-name">WLMM</span><span class="brand-sub">EventPrism</span></span>
+          </a>
+          <p style="font-size:0.89rem;color:#475569;max-width:34ch;margin:8px 0 16px;">Free, MIT-licensed offline Windows event log manager, SIEM, SOC &amp; DFIR monitor with zero open network ports.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            <a class="btn-sm green" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate via PayPal</a>
+            <a class="btn-sm" href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases" target="_blank" rel="noopener noreferrer">Releases v2.0.0 ↗</a>
+          </div>
+          <p style="font-size:0.83rem;color:#6a6c70;margin-top:12px;">Contact: <a href="mailto:xpert4cyber@gmail.com">xpert4cyber@gmail.com</a></p>
+        </div>
+        <div>
+          <p class="footer-heading">Monitoring &amp; Intel</p>
+          <ul class="footer-links">
+            <li><a href="../features.html">All Features</a></li>
+            <li><a href="../download.html">Download x64 &amp; ARM64</a></li>
+            <li><a href="../knowledge-base.html">Knowledge Base (4,579+)</a></li>
+            <li><a href="../compare.html">Compare Alternatives</a></li>
+            <li><a href="../docs.html">Documentation &amp; CLI</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">DFIR Guides</p>
+          <ul class="footer-links">
+            <li><a href="../guides.html">All 8 Technical Guides</a></li>
+            <li><a href="../guides/windows-event-id-4688-command-line.html">Event ID 4688 Guide</a></li>
+            <li><a href="../guides/sysmon-windows-deployment-guide.html">Sysmon 4.90 Setup</a></li>
+            <li><a href="../guides/powershell-script-block-logging-4104.html">PowerShell 4104</a></li>
+            <li><a href="../guides/ransomware-early-warning-windows-logs.html">Ransomware Signals</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Resources &amp; Legal</p>
+          <ul class="footer-links">
+            <li><a href="../about.html">About &amp; Mission</a></li>
+            <li><a href="../contact.html">Contact Us</a></li>
+            <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="../terms.html">Terms of Service</a></li>
+            <li><a href="../cookies.html">Cookie Policy</a></li>
+            <li><a href="../disclaimer.html">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <a href="../index.html">Home</a> ·
+          <a href="../privacy-policy.html">Privacy Policy</a> ·
+          <a href="../terms.html">Terms</a> ·
+          <a href="../cookies.html">Cookies</a> ·
+          <a href="../disclaimer.html">Disclaimer</a> ·
+          <a href="../sitemap.xml">Sitemap</a> ·
+          <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">Security</a>
+        </div>
+        <div>© 2027 WLMM EventPrism (wlmm.org) · MIT License · Developed by <a href="https://github.com/xpert4cyber" target="_blank" rel="noopener noreferrer" style="font-weight:700;">Xpert4Cyber</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Right-edge sticky action dock (desktop only) -->
+  <div class="side-dock" aria-label="Quick actions">
+    <a class="dock-btn" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate</a>
+    <a class="dock-btn alt" href="../contact.html">Contact</a>
+  </div>
+
+  <!-- Circular SVG Scroll-Progress Go-To-Top Button -->
+  <button type="button" id="goTopBtn" aria-label="Scroll back to top">
+    <svg viewBox="0 0 54 54" aria-hidden="true">
+      <circle class="ring-track" cx="27" cy="27" r="23"/>
+      <circle class="ring-prog" id="goTopRing" cx="27" cy="27" r="23"/>
+    </svg>
+    <span class="gt-center"><span class="gt-arrow">↑</span><span id="goTopPct">0%</span></span>
+  </button>
+
+  <script src="../assets/site.js" defer></script>
+
+</body>
+</html>
