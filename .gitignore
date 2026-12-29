@@ -1,0 +1,22 @@
+# .NET / Visual Studio build outputs
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.tmp
+
+# Optional large offline Tracking DB datasets
+Tracking DB/
+
+# Runtime / user-generated data
+Snapshots/
+Backups/
+Exports/
+audit/
+settings.json
+ioc-watchlist.json
+fim-baseline.json
