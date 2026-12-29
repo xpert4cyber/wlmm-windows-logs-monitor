@@ -1,6 +1,6 @@
-﻿<div align="center">
+<div align="center">
 
-<img src="Assets/wlmm-banner.svg" alt="WLMM EventPrism — Windows Logs Management &amp; Monitoring: free, MIT-licensed offline Windows event log manager, SIEM, SOC &amp; DFIR monitor for Windows 10, 11 &amp; Server (x64/ARM64) with 159 MITRE ATT&amp;CK rules, 14,012 external rules, 1.1M+ threat IOCs, live GeoIP map, Sysmon 4.90, CISA KEV and 16 languages with RTL" width="100%" />
+<a href="https://wlmm.org"><img src="Assets/wlmm-banner.svg" alt="WLMM EventPrism — Windows Logs Management &amp; Monitoring: free, MIT-licensed offline Windows event log manager, SIEM, SOC &amp; DFIR monitor (wlmm.org) for Windows 10, 11 &amp; Server (x64/ARM64) with 159 built-in MITRE ATT&amp;CK rules, 14,012 external Sigma, Hayabusa, Elastic, Splunk &amp; Sentinel rules, 1.1M+ threat IOCs, 638 Windows Event IDs, 5,269 KB records, 278 EVTX attack samples, live GeoIP map with 249 flags, Sysmon 4.90, CISA KEV, 6-framework compliance, 16 languages with RTL and zero open ports" width="100%" /></a>
 
 <h1>WLMM EventPrism — Windows Logs Management &amp; Monitoring</h1>
 
@@ -77,7 +77,7 @@ Windows ships with Event Viewer, which is slow to filter across hundreds of chan
 
 ## All 12 Modules & Capabilities
 
-Every module below maps 1:1 to WLMM's sidebar tabs ([full deep-dive on wlmm.org/features.html](https://wlmm.org/features.html)):
+Every module below maps 1:1 to WLMM's **12 sidebar tabs** (**13 documented capability modules** on [wlmm.org/features.html](https://wlmm.org/features.html), with Telemetry Engine v5.0 broken out separately):
 
 | # | Module | What It Delivers |
 | :---: | --- | --- |
@@ -121,6 +121,7 @@ Explore WLMM's verified defensive intelligence directly in your browser on **[wl
   [Ransomware Early-Warning Signals](https://wlmm.org/guides/ransomware-early-warning-windows-logs.html) ·
   [Offline EVTX Triage Checklist](https://wlmm.org/guides/offline-evtx-dfir-triage-checklist.html) ·
   [LOLBAS & DLL Hijacking Detection](https://wlmm.org/guides/living-off-the-land-lolbas-detection.html)
+- **Platform Pages:** [`docs.html`](https://wlmm.org/docs.html) (Documentation & Architecture) · [`features.html`](https://wlmm.org/features.html) (13 Capability Modules) · [`compare.html`](https://wlmm.org/compare.html) (7-Tool Comparison) · [`about.html`](https://wlmm.org/about.html) (About & Disambiguation)
 - **AI / Discovery Files:** [`llms.txt`](https://wlmm.org/llms.txt) · [`ai-catalog.json`](https://wlmm.org/.well-known/ai-catalog.json) · [`security.txt`](https://wlmm.org/.well-known/security.txt)
 
 ## Global Languages & Non-English Windows Safety
@@ -153,14 +154,14 @@ Explore WLMM's verified defensive intelligence directly in your browser on **[wl
 
 ### Pre-Built Complete Releases (No .NET Install Required)
 
-Download from [GitHub Releases](https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases) (or [wlmm.org/download.html](https://wlmm.org/download.html)), extract to a dedicated folder (keeping `Tracking DB` beside `WLMM.exe`), and launch `WLMM.exe` (UAC prompts automatically).
+Download from [GitHub Releases](https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases) (or [wlmm.org/download.html](https://wlmm.org/download.html)), see [RELEASE_NOTES_v2.0.0.md](RELEASE_NOTES_v2.0.0.md) for the full changelog, extract to a dedicated folder (keeping `Tracking DB` beside `WLMM.exe`), and launch `WLMM.exe` (UAC prompts automatically).
 
 | Package | Architecture | Size | SHA-256 Checksum |
 | --- | :---: | ---: | --- |
 | `WLMM-v2.0.0-win-x64-Complete.zip` | **x64** (Intel / AMD) | `689.59 MB` | `35005f3e94a4b415caa0834cc39eebc6757a156504c8deb442f98367261695f4` |
 | `WLMM-v2.0.0-win-arm64-Complete.zip` | **ARM64** (Windows on ARM) | `684.80 MB` | `af62d9f03fbbbc8835ca4c880d2e1802611f5a57ffedb354663b7ee4b473a6aa` |
 
-Verify integrity in PowerShell before launching:
+Checksums for both ZIP archives and unpacked `WLMM.exe` / `WLMM.dll` binaries are published in [SHA256SUMS.txt](SHA256SUMS.txt). Verify integrity in PowerShell before launching:
 
 ```powershell
 Get-FileHash .\WLMM-v2.0.0-win-x64-Complete.zip -Algorithm SHA256
@@ -170,11 +171,11 @@ Get-FileHash .\WLMM-v2.0.0-win-arm64-Complete.zip -Algorithm SHA256
 # Expected: af62d9f03fbbbc8835ca4c880d2e1802611f5a57ffedb354663b7ee4b473a6aa
 ```
 
-**Windows SmartScreen Notice:** Public v2.0.0 binaries are currently unsigned (no paid OV/EV Authenticode certificate yet). Windows SmartScreen may show *"More info → Run anyway"* on first launch. Verify SHA-256 against `SHA256SUMS.txt` or build directly from source.
+**Windows SmartScreen Notice:** Public v2.0.0 binaries are currently unsigned (no paid OV/EV Authenticode certificate yet). Windows SmartScreen may show *"More info → Run anyway"* on first launch. Verify SHA-256 against [SHA256SUMS.txt](SHA256SUMS.txt) or build directly from source.
 
 ### Build From Source
 
-Requirements: Windows 10/11 or Server 2016–2025 + **.NET 10 SDK**.
+Requirements: Windows 10/11 or Server 2016–2025 + **.NET 10 SDK**. Source builds start in **Lite Mode** (159 built-in MITRE ATT&CK rules); place the `Tracking DB` folder from a Complete Release ZIP beside `WLMM.exe` (or in `%ProgramData%\WLMM\Tracking DB`) to enable Full Offline Intelligence Mode.
 
 ```powershell
 # Framework-dependent build + automated self-test (Lite Mode)
@@ -289,11 +290,11 @@ Released under the **[MIT License](LICENSE)**. Contributions are welcome — see
     </td>
     <td width="26%" valign="middle">
       <strong>Quick Links</strong><br/>
-      <a href="https://wlmm.org">Official Website (wlmm.org)</a><br/>
+      <a href="https://wlmm.org">Official Website (wlmm.org)</a> · <a href="https://wlmm.org/docs.html">Docs</a><br/>
       <a href="https://wlmm.org/knowledge-base.html">Knowledge Base (5,269)</a><br/>
       <a href="https://wlmm.org/guides.html">DFIR Guides (8 Posts)</a><br/>
-      <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases">Releases (v2.0.0)</a><br/>
-      <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/issues">Issues &amp; Feedback</a><br/>
+      <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases">Releases (v2.0.0)</a> · <a href="RELEASE_NOTES_v2.0.0.md">Notes</a><br/>
+      <a href="SHA256SUMS.txt">SHA256SUMS</a> · <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/issues">Issues</a><br/>
       <a href="SECURITY.md">Security Policy</a> · <a href="CONTRIBUTING.md">Contributing</a>
     </td>
   </tr>
