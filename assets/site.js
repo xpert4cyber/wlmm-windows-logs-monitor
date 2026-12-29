@@ -150,4 +150,23 @@
   });
   window.addEventListener("hashchange", () => highlightTarget(location.hash.slice(1)));
   if (location.hash) setTimeout(() => highlightTarget(location.hash.slice(1)), 120);
+
+  // 8. Privacy-Enhanced Click-to-Load YouTube Tutorial Facade (zero cookies until clicked)
+  document.querySelectorAll(".video-frame[data-yt-id]").forEach((frame) => {
+    const btn = frame.querySelector(".video-facade");
+    if (!btn) return;
+    btn.addEventListener("click", () => {
+      const id = frame.getAttribute("data-yt-id") || "";
+      if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
+      const title = frame.getAttribute("data-yt-title") || "Tutorial Video";
+      const iframe = document.createElement("iframe");
+      iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&modestbranding=1`;
+      iframe.title = title;
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
+      iframe.allowFullscreen = true;
+      frame.innerHTML = "";
+      frame.appendChild(iframe);
+    });
+  });
 })();
