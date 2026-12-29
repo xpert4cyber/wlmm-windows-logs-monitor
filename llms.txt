@@ -8,7 +8,7 @@ Disambiguation: WLMM EventPrism is unrelated to Microsoft Windows Live Movie Mak
 - [Home](https://wlmm.org/): Product overview, benchmarks, architecture, FAQ, and downloads.
 - [Features](https://wlmm.org/features.html): OS-drive scanner, Enterprise Telemetry Engine v5.0, 159 built-in MITRE rules, 14,012 external Sigma/Hayabusa/Elastic/Splunk/Sentinel rules, 9 offline GeoIP MMDBs, 249 ISO flags, 16 languages + RTL.
 - [Download v2.0.0](https://wlmm.org/download.html): Windows x64 and ARM64 release links and SHA-256 checksums.
-- [Knowledge Base](https://wlmm.org/knowledge-base.html): Client-side searchable index of 4,579 defensive records plus 52 threat-intelligence sources (JSON datasets under /data/).
+- [Knowledge Base](https://wlmm.org/knowledge-base.html): Client-side searchable index of 5,217 defensive records (incl. 638 Windows Event IDs with OSSEM-DD fields & auditpol GUIDs) plus 52 threat-intelligence sources (JSON datasets under /data/).
 - [Compare Alternatives](https://wlmm.org/compare.html): Comparison with Windows Event Viewer, Hayabusa, Chainsaw, EventHawk, Velociraptor, Wazuh, and Security Onion.
 - [Documentation](https://wlmm.org/docs.html): Quick start, CLI self-test, and rollback snapshots.
 - [About](https://wlmm.org/about.html): Project mission and Xpert4Cyber author profile.

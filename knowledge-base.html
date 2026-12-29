@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Security Knowledge Base: Rules, MITRE, KEV &amp; LOLBAS</title>
-  <meta name="description" content="Search 4,579 verified records: 159 WLMM rules, 706 MITRE techniques, 1,870 CISA KEV CVEs, LOLBAS, LOLRMM, HijackLibs &amp; LOLDrivers." />
+  <meta name="description" content="Search 5,217 records: 638 Windows Event IDs, 159 WLMM rules, 706 MITRE techniques, 1,870 CISA KEV CVEs, LOLBAS, LOLRMM &amp; LOLDrivers." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <link rel="canonical" href="https://wlmm.org/knowledge-base.html" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
@@ -12,14 +12,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="WLMM EventPrism" />
   <meta property="og:title" content="Security Knowledge Base: Rules, MITRE, KEV &amp; LOLBAS" />
-  <meta property="og:description" content="Search 4,579 verified records: 159 WLMM rules, 706 MITRE techniques, 1,870 CISA KEV CVEs, LOLBAS, LOLRMM, HijackLibs &amp; LOLDrivers." />
+  <meta property="og:description" content="Search 5,217 records: 638 Windows Event IDs, 159 WLMM rules, 706 MITRE techniques, 1,870 CISA KEV CVEs, LOLBAS, LOLRMM &amp; LOLDrivers." />
   <meta property="og:url" content="https://wlmm.org/knowledge-base.html" />
   <meta property="og:image" content="https://wlmm.org/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Security Knowledge Base: Rules, MITRE, KEV &amp; LOLBAS" />
-  <meta name="twitter:description" content="Search 4,579 verified records: 159 WLMM rules, 706 MITRE techniques, 1,870 CISA KEV CVEs, LOLBAS, LOLRMM, HijackLibs &amp; LOLDrivers." />
+  <meta name="twitter:description" content="Search 5,217 records: 638 Windows Event IDs, 159 WLMM rules, 706 MITRE techniques, 1,870 CISA KEV CVEs, LOLBAS, LOLRMM &amp; LOLDrivers." />
   <meta name="twitter:image" content="https://wlmm.org/assets/og-image.png" />
   <meta name="theme-color" content="#078399" />
   <link rel="stylesheet" href="assets/styles.css" />
@@ -106,7 +106,7 @@
             <div class="mega-split">
               <div class="mega-rail">
                 <a class="rail-card" href="guides.html"><strong>DFIR Playbooks →</strong><span>8 practical Windows logging &amp; IR guides</span></a>
-                <a class="rail-card" href="knowledge-base.html"><strong>Threat Knowledge Base →</strong><span>Search 4,579+ verified JSON records</span></a>
+                <a class="rail-card" href="knowledge-base.html"><strong>Threat Knowledge Base →</strong><span>Search 5,217+ verified JSON records</span></a>
                 <a class="rail-card" href="docs.html"><strong>Documentation →</strong><span>Quick Start, CLI self-test &amp; rollback</span></a>
               </div>
               <div class="mega-right-grid">
@@ -150,7 +150,7 @@
   <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
     <a href="index.html">Home</a>
     <a href="features.html">Features</a>
-    <a href="knowledge-base.html">Knowledge Base (4,579+)</a>
+    <a href="knowledge-base.html">Knowledge Base (5,217+)</a>
     <a href="guides.html">DFIR Guides</a>
     <a href="compare.html">Compare Alternatives</a>
     <a href="docs.html">Docs &amp; CLI</a>
@@ -164,14 +164,15 @@
     <section class="page-hero"><div class="container">
       <div class="breadcrumb"><a href="index.html">Home</a> / <span>Knowledge Base</span></div>
       <h1>Security <span class="grad-lime">Knowledge Base</span></h1>
-      <p style="color:var(--muted);max-width:72ch;">Search <strong>4,579 verified defensive records</strong> plus <strong>52 integrated open-source threat-intelligence feeds</strong> stored cleanly in structured JSON datasets—sourced directly from WLMM v2.0.0.</p>
+      <p style="color:var(--muted);max-width:72ch;">Search <strong>5,217 verified defensive records</strong> plus <strong>52 integrated open-source threat-intelligence feeds</strong> stored cleanly in structured JSON datasets—sourced directly from WLMM v2.0.0.</p>
     </div></section>
     <section class="section"><div class="container">
       <div id="kbTabs" class="kb-tabs" role="tablist" aria-label="Knowledge base categories"></div>
       <div class="kb-controls">
-        <input type="search" id="kbSearch" class="kb-search" placeholder="Search rules, Event IDs, CVEs, MITRE IDs, LOLBAS binaries, DLLs…" aria-label="Search knowledge base" />
+        <input type="search" id="kbSearch" class="kb-search" placeholder="Search 638 Event IDs, GUIDs, fields, rules, CVEs, MITRE IDs, LOLBAS, DLLs…" aria-label="Search knowledge base" />
+        <select id="kbCat" class="kb-search" style="flex:0 0 210px;display:none;" aria-label="Filter by category"><option value="">All categories</option></select>
         <select id="kbSev" class="kb-search" style="flex:0 0 180px;" aria-label="Filter by severity">
-          <option value="">All severities</option><option value="Critical">Critical</option><option value="High">High</option><option value="Medium">Medium</option><option value="Low">Low</option>
+          <option value="">All severities</option><option value="Critical">Critical</option><option value="High">High</option><option value="Medium">Medium</option><option value="Low">Low</option><option value="Info">Info</option>
         </select>
       </div>
       <p id="kbStatus" style="font-family:var(--mono);font-size:0.84rem;color:var(--muted);margin-bottom:14px;">Loading datasets…</p>
@@ -179,12 +180,13 @@
       <div id="kbPager" class="kb-pager"></div>
       <noscript><div class="notice info">JavaScript is disabled. You can browse the static summary table below or read our full <a href="guides.html">DFIR Guides</a>.</div></noscript>
       <div class="kb-static prose" id="kbStaticIndex">
-        <h2>Static Reference Overview: 8 Datasets, 4,631 Verified Records</h2>
+        <h2>Static Reference Overview: 9 Datasets, 5,269 Verified Records</h2>
         <p>The interactive explorer above loads structured JSON datasets directly from <code>/data/</code> so you can filter instantly in your browser with zero server calls. For quick reference—and for readers without JavaScript enabled—below is a verified overview of the bundled datasets and the first 20 built-in detection rules shipped inside WLMM EventPrism v2.0.0.</p>
         <div class="table-wrap" style="margin:18px 0 28px;">
           <table>
             <thead><tr><th>Dataset</th><th>Records</th><th>File</th><th>Operational Purpose</th></tr></thead>
             <tbody>
+              <tr><td><strong>Windows Event IDs</strong></td><td>638</td><td><code>data/windows-event-ids.json</code></td><td>626 unique IDs across Security, Sysmon, PowerShell, Defender, Firewall, RDP, WMI, AD, MSSQL &amp; more (0 gaps vs WLMM/Sigma corpus)</td></tr>
               <tr><td><strong>WLMM Built-In Rules</strong></td><td>159</td><td><code>data/wlmm-rules.json</code></td><td>In-process real-time MITRE ATT&amp;CK Windows event detections</td></tr>
               <tr><td><strong>MITRE ATT&amp;CK Techniques</strong></td><td>706</td><td><code>data/mitre-techniques.json</code></td><td>Adversary tactics &amp; technique IDs mapped to alert triage</td></tr>
               <tr><td><strong>CISA KEV CVEs</strong></td><td>1,870</td><td><code>data/cisa-kev.json</code></td><td>Known Exploited Vulnerabilities catalog for exposure prioritization</td></tr>
@@ -196,8 +198,17 @@
             </tbody>
           </table>
         </div>
+        
+        <h2 id="event-ids-overview">Essential Windows Event IDs Quick Reference (638 Entries Full DB)</h2>
+        <p>The <strong>Windows Event IDs</strong> tab above covers <strong>638 curated &amp; OSSEM-DD entries (626 unique IDs)</strong> spanning 100% of Event IDs referenced in WLMM's 159 built-in rules, WLMM's C# codebase, and all 14,012 external Sigma, Hayabusa, Elastic, Splunk, and Azure Sentinel rules—plus every Security Auditing subcategory GUID from <em>WELA</em> and <em>Windows-auditing-baseline</em>. <em>Scope note:</em> Windows ships tens of thousands of vendor/hardware ETW trace messages across OS builds; this database intentionally focuses on every security-, auditing-, DFIR-, and SOC-relevant Event ID.</p>
+        <div class="table-wrap" style="margin:14px 0 28px;">
+          <table>
+            <thead><tr><th>ID</th><th>Channel</th><th>Title &amp; Forensic Summary</th><th>Severity</th><th>MITRE</th><th>Rules</th></tr></thead>
+            <tbody><tr><td><code>1102</code></td><td><code>Security</code></td><td><strong>Sec Log Cleared</strong><br><span style='font-size:0.82rem;color:var(--muted);'>Event log cleared.</span></td><td>Critical</td><td><code>T1070.001</code></td><td>6</td></tr><tr><td><code>104</code></td><td><code>System</code></td><td><strong>A Windows Event Log channel (e</strong><br><span style='font-size:0.82rem;color:var(--muted);'>A Windows Event Log channel (e.g., System, Application, PowerShell) was cleared.</span></td><td>High</td><td><code>T1070.001</code></td><td>7</td></tr><tr><td><code>4688</code></td><td><code>Security</code></td><td><strong>Process Creation</strong><br><span style='font-size:0.82rem;color:var(--muted);'>A new process has been created (2). Audit outcome: Success.</span></td><td>Critical</td><td><code>T1218</code></td><td>1427</td></tr><tr><td><code>1</code></td><td><code>Microsoft-Windows-Sysmon/Operational</code></td><td><strong>Process creation</strong><br><span style='font-size:0.82rem;color:var(--muted);'>The process creation event provides extended information about a newly created process. The full command line provides context on the proces</span></td><td>High</td><td><code>T1059</code></td><td>1534</td></tr><tr><td><code>4104</code></td><td><code>Microsoft-Windows-PowerShell/Operational</code></td><td><strong>Script Block Logging</strong><br><span style='font-size:0.82rem;color:var(--muted);'>Script Block Logging — records the deobfuscated PowerShell script body actually executed (Level 3 Warning auto-flags suspicious blocks).</span></td><td>High</td><td><code>T1059.001</code></td><td>314</td></tr><tr><td><code>4624</code></td><td><code>Security</code></td><td><strong>Logon</strong><br><span style='font-size:0.82rem;color:var(--muted);'>An account was successfully logged on. Audit outcome: Success.</span></td><td>High</td><td><code>T1078</code></td><td>56</td></tr><tr><td><code>4625</code></td><td><code>Security</code></td><td><strong>Logon Failed</strong><br><span style='font-size:0.82rem;color:var(--muted);'>An account failed to log on. Audit outcome: Failure.</span></td><td>High</td><td><code>T1110</code></td><td>19</td></tr><tr><td><code>4648</code></td><td><code>Security</code></td><td><strong>Explicit Logon</strong><br><span style='font-size:0.82rem;color:var(--muted);'>A logon was attempted using explicit credentials. Will be logged on the source host.</span></td><td>Medium</td><td><code>T1078, T1134.002</code></td><td>13</td></tr><tr><td><code>4672</code></td><td><code>Security</code></td><td><strong>Admin Logon</strong><br><span style='font-size:0.82rem;color:var(--muted);'>Special privileges assigned to new logon.</span></td><td>Info</td><td><code>T1078</code></td><td>2</td></tr><tr><td><code>4697</code></td><td><code>Security</code></td><td><strong>A service was installed in the system.</strong><br><span style='font-size:0.82rem;color:var(--muted);'>A service was installed in the system. This is the most important event in this sub-category. Requires Win 10/2016+.</span></td><td>High</td><td><code>T1543.003</code></td><td>46</td></tr><tr><td><code>4698</code></td><td><code>Security</code></td><td><strong>Task Created</strong><br><span style='font-size:0.82rem;color:var(--muted);'>A scheduled task was created.</span></td><td>High</td><td><code>T1053.005</code></td><td>18</td></tr><tr><td><code>7045</code></td><td><code>System</code></td><td><strong>A new Windows service or kernel driver was installed (PsExec, Cobalt Strike, BYOVD dr</strong><br><span style='font-size:0.82rem;color:var(--muted);'>A new Windows service or kernel driver was installed (PsExec, Cobalt Strike, BYOVD drivers).</span></td><td>High</td><td><code>T1543.003</code></td><td>112</td></tr><tr><td><code>4719</code></td><td><code>Security</code></td><td><strong>System audit policy was changed.</strong><br><span style='font-size:0.82rem;color:var(--muted);'>System audit policy was changed. Logged regardless of Audit Policy Change settings.</span></td><td>High</td><td><code>T1562.002</code></td><td>6</td></tr><tr><td><code>4720</code></td><td><code>Security</code></td><td><strong>User Account Created</strong><br><span style='font-size:0.82rem;color:var(--muted);'>A user account was created. Audit outcome: Success.</span></td><td>High</td><td><code>T1136, T1136.001</code></td><td>11</td></tr><tr><td><code>4728</code></td><td><code>Security</code></td><td><strong>Member Added To Global Group</strong><br><span style='font-size:0.82rem;color:var(--muted);'>A member was added to a security-enabled Global group.</span></td><td>High</td><td><code>T1098</code></td><td>6</td></tr><tr><td><code>4732</code></td><td><code>Security</code></td><td><strong>Member Added To Local Group</strong><br><span style='font-size:0.82rem;color:var(--muted);'>A member was added to a security-enabled Local group.</span></td><td>High</td><td><code>T1098</code></td><td>7</td></tr><tr><td><code>4768</code></td><td><code>Security</code></td><td><strong>Kerberos TGT Request</strong><br><span style='font-size:0.82rem;color:var(--muted);'>A Kerberos authentication ticket (TGT) was requested. Audit outcome: Failure.</span></td><td>High</td><td><code>T1110, T1558.004</code></td><td>20</td></tr><tr><td><code>4769</code></td><td><code>Security</code></td><td><strong>Kerberos Service Ticket Request</strong><br><span style='font-size:0.82rem;color:var(--muted);'>A Kerberos service ticket was required. Audit outcome: Failure.</span></td><td>High</td><td><code>T1558, T1558.003</code></td><td>14</td></tr><tr><td><code>10</code></td><td><code>Microsoft-Windows-Sysmon/Operational</code></td><td><strong>ProcessAccess</strong><br><span style='font-size:0.82rem;color:var(--muted);'>The process accessed event reports when a process opens another process, an operation that&#x27;s often followed by information queries or readin</span></td><td>Critical</td><td><code>T1003.001</code></td><td>52</td></tr><tr><td><code>22</code></td><td><code>Microsoft-Windows-Sysmon/Operational</code></td><td><strong>DNSEvent (DNS query)</strong><br><span style='font-size:0.82rem;color:var(--muted);'>This event generates when a process executes a DNS query, whether the result is successful or fails, cached or not.</span></td><td>Medium</td><td><code>T1071.004</code></td><td>49</td></tr><tr><td><code>1116</code></td><td><code>Microsoft-Windows-Windows Defender/Operational</code></td><td><strong>Microsoft Defender detected malware or unwanted software (modern primary detection ev</strong><br><span style='font-size:0.82rem;color:var(--muted);'>Microsoft Defender detected malware or unwanted software (modern primary detection event).</span></td><td>Critical</td><td><code>T1204</code></td><td>6</td></tr><tr><td><code>5001</code></td><td><code>Microsoft-Windows-Windows Defender/Operational</code></td><td><strong>Microsoft Defender Real-Time Protection was disabled</strong><br><span style='font-size:0.82rem;color:var(--muted);'>Microsoft Defender Real-Time Protection was disabled.</span></td><td>Critical</td><td><code>T1562.001</code></td><td>2</td></tr><tr><td><code>5861</code></td><td><code>Microsoft-Windows-WMI-Activity/Operational</code></td><td><strong>Permanent WMI Event Filter-to-Consumer binding created!</strong><br><span style='font-size:0.82rem;color:var(--muted);'>Permanent WMI Event Filter-to-Consumer binding created!</span></td><td>Critical</td><td><code>T1546.003</code></td><td>7</td></tr><tr><td><code>5829</code></td><td><code>System</code></td><td><strong>Domain Controller allowed a vulnerable Netlogon secure channel connection (CVE-2020-1</strong><br><span style='font-size:0.82rem;color:var(--muted);'>Domain Controller allowed a vulnerable Netlogon secure channel connection (CVE-2020-1472 / Zerologon risk).</span></td><td>Critical</td><td><code>T1068</code></td><td>2</td></tr></tbody>
+          </table>
+        </div>
         <h2>Featured Built-In Detection Rules (WLMM-001 through WLMM-020)</h2>
-        <p>Each built-in rule runs entirely locally against parsed Windows Event Logs, Sysmon operational channels, PowerShell Script Block logs, and Microsoft Defender events. Enable JavaScript above to search all 159 WLMM rules and the remaining 4,472 external records, or explore our in-depth <a href="guides.html">Windows DFIR guides</a>.</p>
+        <p>Each built-in rule runs entirely locally against parsed Windows Event Logs, Sysmon operational channels, PowerShell Script Block logs, and Microsoft Defender events. Enable JavaScript above to search all 159 WLMM rules and the remaining 5,058 external records, or explore our in-depth <a href="guides.html">Windows DFIR guides</a>.</p>
         <div class="table-wrap">
           <table>
             <thead><tr><th>ID</th><th>Detection Rule &amp; Summary</th><th>Severity</th><th>Tactic / MITRE</th><th>Primary Indicator</th></tr></thead>
@@ -241,7 +252,7 @@
           <ul class="footer-links">
             <li><a href="features.html">All Features</a></li>
             <li><a href="download.html">Download x64 &amp; ARM64</a></li>
-            <li><a href="knowledge-base.html">Knowledge Base (4,579+)</a></li>
+            <li><a href="knowledge-base.html">Knowledge Base (5,217+)</a></li>
             <li><a href="compare.html">Compare Alternatives</a></li>
             <li><a href="docs.html">Documentation &amp; CLI</a></li>
           </ul>
