@@ -1,0 +1,30 @@
+name: Feature Request
+description: Suggest a detection rule, telemetry enhancement, or UI improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Area
+      options:
+        - Threat Detection Rules (MITRE / Sigma / IOC)
+        - Enterprise Telemetry Engine
+        - Network Logs & GeoIP Map
+        - DFIR & Hunt
+        - Localization / RTL
+        - Performance & UI
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Description
+      placeholder: Describe the capability you would like WLMM to add and the use case it solves.
+    validations:
+      required: true
+  - type: textarea
+    id: offline
+    attributes:
+      label: Offline & Security Notes
+      placeholder: Confirm whether this works offline with zero open ports and no loose runtime scripts.
