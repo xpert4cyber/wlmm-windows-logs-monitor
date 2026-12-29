@@ -444,12 +444,12 @@
           <p>Continuously grades your Windows endpoint auditing readiness using locale-independent Win32 checks, verifies critical file integrity, and maintains a tamper-evident record of administrative actions performed inside WLMM.</p>
           <div class="feat-cols">
             <ul>
-              <li><strong>6-Framework Compliance Matrix:</strong> Tracks logging and hardening posture against six major security baselines with clear pass/gap scores.</li>
+              <li><strong>6-Framework Compliance Matrix:</strong> Tracks live auditing and hardening posture across <strong>CIS Windows Benchmark</strong> (<code>v3.0 L1/L2</code>), <strong>NIST SP 800-53</strong> (<code>Rev 5 AU/SI</code>), <strong>PCI-DSS</strong> (<code>v4.0 Req 10</code>), <strong>HIPAA Security Rule</strong> (<code>§164.312(b)</code>), <strong>ISO/IEC 27001</strong> (<code>2022 Annex A.8</code>), and <strong>SOC 2 Trust Criteria</strong> (<code>CC6 / CC7</code>) with clear pass/gap scores.</li>
               <li><strong>SHA-256 File Integrity Monitoring (FIM):</strong> Hashes critical system files and configurations to detect unauthorized changes locally.</li>
               <li><strong>Hash-Chained Audit Ledger:</strong> Every destructive or policy-changing operation appends a SHA-256 chained entry to <code>wlmm-audit.jsonl</code> for tamper-evident accountability.</li>
             </ul>
             <div class="feat-spec-box">
-              <p><strong>Module:</strong> <code>Backend/TelemetryPostureService.cs</code>, <code>Backend/WlmAuditTrail.cs</code></p>
+              <p><strong>Module:</strong> <code>Backend/TelemetryPostureService.cs</code>, <code>Backend/CustomHuntEngine.cs</code>, <code>Backend/WlmAuditTrail.cs</code></p>
               <p><strong>API safety:</strong> Queries native <code>AuditQuerySystemPolicy</code> so results stay accurate across all Windows UI languages.</p>
             </div>
           </div>
