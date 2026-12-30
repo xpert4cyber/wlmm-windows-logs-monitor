@@ -1,3 +1,1 @@
-# Google AdSense ads.txt for wlmm.org
-# Replace pub-XXXXXXXXXXXXXXXX with your real AdSense Publisher ID after approval:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-8588411327340784, DIRECT, f08c47fec0942fa0
