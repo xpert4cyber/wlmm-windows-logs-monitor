@@ -613,3 +613,65 @@ tr:last-child td { border-bottom: none; }
   .video-meta { justify-content: center; text-align: center; }
   .video-meta a { min-height: 44px; }
 }
+
+/* === Custom WLMM-Themed Browser Scrollbar (Cross-Browser) === */
+::-webkit-scrollbar {
+  width: 11px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #edf5f7;
+  border-left: 1px solid #d5e6eb;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #078399 0%, #0ea5c6 55%, #1fb89d 100%);
+  border-radius: 999px;
+  border: 2px solid #edf5f7;
+  min-height: 48px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #065f6f 0%, #078399 55%, #169882 100%);
+  border-width: 1.5px;
+}
+::-webkit-scrollbar-thumb:active {
+  background: linear-gradient(180deg, #054956 0%, #066375 100%);
+}
+::-webkit-scrollbar-corner {
+  background: #edf5f7;
+}
+::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Dark-surface scrollbar for code blocks */
+pre::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+pre::-webkit-scrollbar-track {
+  background: #072230;
+  border-left: none;
+  border-radius: 0 0 10px 10px;
+}
+pre::-webkit-scrollbar-thumb {
+  background: #1d6b7d;
+  border: 2px solid #072230;
+  border-radius: 999px;
+}
+pre::-webkit-scrollbar-thumb:hover {
+  background: #20d0e0;
+}
+
+/* Firefox fallback (kept separate so Chromium keeps ::-webkit-scrollbar styling) */
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: #078399 #edf5f7;
+  }
+  pre {
+    scrollbar-width: thin;
+    scrollbar-color: #1d6b7d #072230;
+  }
+}
