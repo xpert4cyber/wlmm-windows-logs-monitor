@@ -84,7 +84,7 @@
               </div>
               <div class="mega-col">
                 <h5>Detection &amp; Intel</h5>
-                <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
+                <a class="mega-link" href="../rules/"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
                 <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
                 <a class="mega-link" href="../features.html#intel"><span class="mega-ico">∿</span>Welford Intelligence Hub</a>
                 <a class="mega-link" href="../knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
@@ -144,6 +144,12 @@
                 </div>
               </div>
             </div>
+            <div class="mega-footer">
+              <a href="../event-ids/">Event IDs (638) →</a>
+              <a href="../rules/">WLMM Rules (159) →</a>
+              <a href="../lolbas/">LOLBAS (259) →</a>
+              <a href="/#screenshots">UI Screenshots (12) →</a>
+            </div>
           </div>
         </div>
 
@@ -165,6 +171,10 @@
     <a href="/">Home</a>
     <a href="../features.html">Features</a>
     <a href="../knowledge-base.html">Knowledge Base (5,217+)</a>
+    <a href="../event-ids/">Event IDs Reference (638)</a>
+    <a href="../rules/">WLMM Detection Rules (159)</a>
+    <a href="../lolbas/">LOLBAS Reference (259)</a>
+    <a href="/#screenshots">UI Screenshots (12)</a>
     <a href="../guides.html">DFIR Guides</a>
     <a href="../compare.html">Compare Alternatives</a>
     <a href="../docs.html">Docs &amp; CLI</a>
@@ -257,6 +267,9 @@ reg add "HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\Audit" /
 </div>
 <h2>How to Reduce Noise &amp; Tune False Positives</h2>
 <p>Browser updaters, telemetry agents, and software-build pipelines generate frequent 4688 traffic. Instead of disabling auditing, baseline known parent-child pairs (for example, legitimate SCCM/Intune installers signed by Microsoft) and escalate anomalies combining <strong>rare parent process + suspicious path + obfuscated flags</strong>. In WLMM EventPrism, built-in rules correlate Event 4688 with PowerShell 4104, Defender alerts, and 259 LOLBAS patterns offline.</p>
+
+<h2>Related Static Reference Pages</h2>
+<p><a href="../event-ids/security-4688.html">Security Event ID 4688</a> · <a href="../event-ids/security-4689.html">Security Event ID 4689</a> · <a href="../event-ids/sysmon-1.html">Sysmon Event ID 1</a> · <a href="../rules/wlmm-007.html">WLMM-007: LOLBin Abuse</a> · <a href="../rules/wlmm-034.html">WLMM-034: Office Spawning Shell</a> · <a href="../lolbas/certutil-exe.html">LOLBAS: certutil.exe</a> · <a href="../event-ids/">All 638 Event IDs →</a></p>
 
 <h2>Related DFIR Guides</h2>
 <p><a href="sysmon-windows-deployment-guide.html">Sysmon 4.90 Setup &amp; Event IDs</a> · <a href="powershell-script-block-logging-4104.html">PowerShell Event ID 4104</a> · <a href="living-off-the-land-lolbas-detection.html">LOLBAS &amp; DLL Hijacking</a> · <a href="windows-maximum-logging-auditpol.html">GUID-Based Auditpol Baseline</a></p>

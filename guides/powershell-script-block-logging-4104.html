@@ -84,7 +84,7 @@
               </div>
               <div class="mega-col">
                 <h5>Detection &amp; Intel</h5>
-                <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
+                <a class="mega-link" href="../rules/"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
                 <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
                 <a class="mega-link" href="../features.html#intel"><span class="mega-ico">∿</span>Welford Intelligence Hub</a>
                 <a class="mega-link" href="../knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
@@ -144,6 +144,12 @@
                 </div>
               </div>
             </div>
+            <div class="mega-footer">
+              <a href="../event-ids/">Event IDs (638) →</a>
+              <a href="../rules/">WLMM Rules (159) →</a>
+              <a href="../lolbas/">LOLBAS (259) →</a>
+              <a href="/#screenshots">UI Screenshots (12) →</a>
+            </div>
           </div>
         </div>
 
@@ -165,6 +171,10 @@
     <a href="/">Home</a>
     <a href="../features.html">Features</a>
     <a href="../knowledge-base.html">Knowledge Base (5,217+)</a>
+    <a href="../event-ids/">Event IDs Reference (638)</a>
+    <a href="../rules/">WLMM Detection Rules (159)</a>
+    <a href="../lolbas/">LOLBAS Reference (259)</a>
+    <a href="/#screenshots">UI Screenshots (12)</a>
     <a href="../guides.html">DFIR Guides</a>
     <a href="../compare.html">Compare Alternatives</a>
     <a href="../docs.html">Docs &amp; CLI</a>
@@ -234,6 +244,9 @@ wevtutil sl "Microsoft-Windows-PowerShell/Operational" /ms:268435456</code></pre
 
 <h2>Correlating 4104 Inside WLMM EventPrism</h2>
 <p>WLMM's local engine parses <code>ScriptBlockText</code>, performs automatic Base64 UTF-16LE decoding, calculates Shannon entropy to flag packed payloads, and maps hits against built-in MITRE T1059.001 rules and external Sigma/Elastic/Splunk packs—without sending script contents off-host. Always inspect <code>HostApplication</code> alongside Event ID 4688 or Sysmon Event ID 1 to locate the originating process and user account.</p>
+
+<h2>Related Static Reference Pages</h2>
+<p><a href="../event-ids/powershell-4104.html">PowerShell Event ID 4104</a> · <a href="../event-ids/powershell-4103.html">PowerShell Event ID 4103</a> · <a href="../rules/wlmm-003.html">WLMM-003: Encoded PowerShell</a> · <a href="../rules/wlmm-004.html">WLMM-004: ScriptBlock / Cradle</a> · <a href="../lolbas/mshta-exe.html">LOLBAS: mshta.exe</a> · <a href="../rules/">All 159 WLMM Rules →</a></p>
 
 <h2>Related DFIR Guides</h2>
 <p><a href="windows-event-id-4688-command-line.html">Event ID 4688 Auditing</a> · <a href="detecting-kerberoasting-event-4769.html">Kerberoasting Event 4769</a> · <a href="living-off-the-land-lolbas-detection.html">LOLBAS Guide</a></p>

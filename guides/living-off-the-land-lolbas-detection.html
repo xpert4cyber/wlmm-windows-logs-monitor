@@ -84,7 +84,7 @@
               </div>
               <div class="mega-col">
                 <h5>Detection &amp; Intel</h5>
-                <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
+                <a class="mega-link" href="../rules/"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
                 <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
                 <a class="mega-link" href="../features.html#intel"><span class="mega-ico">∿</span>Welford Intelligence Hub</a>
                 <a class="mega-link" href="../knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
@@ -144,6 +144,12 @@
                 </div>
               </div>
             </div>
+            <div class="mega-footer">
+              <a href="../event-ids/">Event IDs (638) →</a>
+              <a href="../rules/">WLMM Rules (159) →</a>
+              <a href="../lolbas/">LOLBAS (259) →</a>
+              <a href="/#screenshots">UI Screenshots (12) →</a>
+            </div>
           </div>
         </div>
 
@@ -165,6 +171,10 @@
     <a href="/">Home</a>
     <a href="../features.html">Features</a>
     <a href="../knowledge-base.html">Knowledge Base (5,217+)</a>
+    <a href="../event-ids/">Event IDs Reference (638)</a>
+    <a href="../rules/">WLMM Detection Rules (159)</a>
+    <a href="../lolbas/">LOLBAS Reference (259)</a>
+    <a href="/#screenshots">UI Screenshots (12)</a>
     <a href="../guides.html">DFIR Guides</a>
     <a href="../compare.html">Compare Alternatives</a>
     <a href="../docs.html">Docs &amp; CLI</a>
@@ -231,6 +241,9 @@
   <li><strong>Correlate with network telemetry:</strong> Legitimate <code>certutil</code> or <code>bitsadmin</code> usage rarely talks to newly registered external IPs or Tor exit nodes—WLMM flags those intersections automatically using 9 offline GeoIP/proxy MMDBs.</li>
   <li><strong>Baseline developer &amp; IT tools:</strong> Allowlist legitimate <code>msbuild.exe</code> or approved RMM agents scoped to specific machines and signed parent processes rather than globally suppressing rules.</li>
 </ol>
+
+<h2>Related Static Reference Pages</h2>
+<p><a href="../lolbas/certutil-exe.html">certutil.exe</a> · <a href="../lolbas/mshta-exe.html">mshta.exe</a> · <a href="../lolbas/rundll32-exe.html">rundll32.exe</a> · <a href="../lolbas/regsvr32-exe.html">regsvr32.exe</a> · <a href="../lolbas/bitsadmin-exe.html">bitsadmin.exe</a> · <a href="../lolbas/wmic-exe.html">wmic.exe</a> · <a href="../lolbas/msbuild-exe.html">msbuild.exe</a> · <a href="../rules/wlmm-007.html">WLMM-007: LOLBin Abuse</a> · <a href="../rules/wlmm-059.html">WLMM-059: Unsigned DLL Load</a> · <a href="../rules/wlmm-157.html">WLMM-157: HijackLibs Sideloading</a> · <a href="../lolbas/">All 259 LOLBAS Binaries →</a></p>
 
 <h2>Related DFIR Guides</h2>
 <p><a href="windows-event-id-4688-command-line.html">Event ID 4688 Auditing</a> · <a href="sysmon-windows-deployment-guide.html">Sysmon 4.90 Setup</a> · <a href="powershell-script-block-logging-4104.html">PowerShell 4104</a></p>

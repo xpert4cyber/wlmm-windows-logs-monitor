@@ -84,7 +84,7 @@
               </div>
               <div class="mega-col">
                 <h5>Detection &amp; Intel</h5>
-                <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
+                <a class="mega-link" href="../rules/"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
                 <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
                 <a class="mega-link" href="../features.html#intel"><span class="mega-ico">∿</span>Welford Intelligence Hub</a>
                 <a class="mega-link" href="../knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
@@ -144,6 +144,12 @@
                 </div>
               </div>
             </div>
+            <div class="mega-footer">
+              <a href="../event-ids/">Event IDs (638) →</a>
+              <a href="../rules/">WLMM Rules (159) →</a>
+              <a href="../lolbas/">LOLBAS (259) →</a>
+              <a href="/#screenshots">UI Screenshots (12) →</a>
+            </div>
           </div>
         </div>
 
@@ -165,6 +171,10 @@
     <a href="/">Home</a>
     <a href="../features.html">Features</a>
     <a href="../knowledge-base.html">Knowledge Base (5,217+)</a>
+    <a href="../event-ids/">Event IDs Reference (638)</a>
+    <a href="../rules/">WLMM Detection Rules (159)</a>
+    <a href="../lolbas/">LOLBAS Reference (259)</a>
+    <a href="/#screenshots">UI Screenshots (12)</a>
     <a href="../guides.html">DFIR Guides</a>
     <a href="../compare.html">Compare Alternatives</a>
     <a href="../docs.html">Docs &amp; CLI</a>
@@ -229,6 +239,9 @@
 </div>
 <h2>Phase 5: Reporting &amp; CWE-1236 Spreadsheet Safety</h2>
 <p>When exporting untrusted log fields (like <code>CommandLine</code>, usernames, or DNS names) to CSV for Excel review, malicious strings starting with <code>=</code>, <code>+</code>, <code>-</code>, or <code>@</code> can trigger spreadsheet formula injection (<strong>CWE-1236</strong>). Always sanitize exported cells before sharing reports with executives, legal counsel, or third-party reviewers, and document every conclusion in UTC ISO-8601 format paired with exact Event Record IDs and SHA-256 hashes.</p>
+
+<h2>Related Static Reference Pages</h2>
+<p><a href="../event-ids/security-1102.html">Security Event ID 1102</a> · <a href="../event-ids/security-4624.html">Security Event ID 4624</a> · <a href="../event-ids/security-4625.html">Security Event ID 4625</a> · <a href="../event-ids/security-4720.html">Security Event ID 4720</a> · <a href="../event-ids/system-7045.html">System Event ID 7045</a> · <a href="../rules/wlmm-001.html">WLMM-001: Audit Log Cleared</a> · <a href="../rules/wlmm-005.html">WLMM-005: Credential Dumping</a> · <a href="../rules/wlmm-049.html">WLMM-049: Run / RunOnce Persistence</a></p>
 
 <h2>Related DFIR Guides</h2>
 <p><a href="ransomware-early-warning-windows-logs.html">Ransomware Signals</a> · <a href="windows-event-id-4688-command-line.html">Event ID 4688 Auditing</a> · <a href="../compare.html">Compare Offline DFIR Tools</a></p>

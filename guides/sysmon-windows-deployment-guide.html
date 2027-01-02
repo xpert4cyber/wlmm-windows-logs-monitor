@@ -84,7 +84,7 @@
               </div>
               <div class="mega-col">
                 <h5>Detection &amp; Intel</h5>
-                <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
+                <a class="mega-link" href="../rules/"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
                 <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
                 <a class="mega-link" href="../features.html#intel"><span class="mega-ico">∿</span>Welford Intelligence Hub</a>
                 <a class="mega-link" href="../knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
@@ -144,6 +144,12 @@
                 </div>
               </div>
             </div>
+            <div class="mega-footer">
+              <a href="../event-ids/">Event IDs (638) →</a>
+              <a href="../rules/">WLMM Rules (159) →</a>
+              <a href="../lolbas/">LOLBAS (259) →</a>
+              <a href="/#screenshots">UI Screenshots (12) →</a>
+            </div>
           </div>
         </div>
 
@@ -165,6 +171,10 @@
     <a href="/">Home</a>
     <a href="../features.html">Features</a>
     <a href="../knowledge-base.html">Knowledge Base (5,217+)</a>
+    <a href="../event-ids/">Event IDs Reference (638)</a>
+    <a href="../rules/">WLMM Detection Rules (159)</a>
+    <a href="../lolbas/">LOLBAS Reference (259)</a>
+    <a href="/#screenshots">UI Screenshots (12)</a>
     <a href="../guides.html">DFIR Guides</a>
     <a href="../compare.html">Compare Alternatives</a>
     <a href="../docs.html">Docs &amp; CLI</a>
@@ -244,6 +254,9 @@ wevtutil sl "Microsoft-Windows-Sysmon/Operational" /ms:536870912
 
 <h2>Tuning High-Volume Events on Servers</h2>
 <p>On busy Windows Servers, Event ID 3 (network), Event ID 7 (image load), and Event ID 10 (process access) account for most log volume. Exclude known-good loopback sockets, verified system DLL loads inside <code>C:\Windows\System32\</code>, and benign EDR/monitoring handle opens targeting non-LSASS processes. Retain full logging for <code>TargetImage</code> ending in <code>lsass.exe</code> and DLL loads originating from writable user directories such as <code>AppData</code>, <code>Temp</code>, and <code>ProgramData</code>.</p>
+
+<h2>Related Static Reference Pages</h2>
+<p><a href="../event-ids/sysmon-1.html">Sysmon Event ID 1</a> · <a href="../event-ids/sysmon-3.html">Sysmon Event ID 3</a> · <a href="../event-ids/sysmon-7.html">Sysmon Event ID 7</a> · <a href="../event-ids/sysmon-8.html">Sysmon Event ID 8</a> · <a href="../event-ids/sysmon-10.html">Sysmon Event ID 10</a> · <a href="../event-ids/sysmon-11.html">Sysmon Event ID 11</a> · <a href="../event-ids/sysmon-13.html">Sysmon Event ID 13</a> · <a href="../event-ids/sysmon-22.html">Sysmon Event ID 22</a> · <a href="../rules/wlmm-016.html">WLMM-016: Sysmon Stopped</a> · <a href="../rules/wlmm-085.html">WLMM-085: LSASS Handle</a></p>
 
 <h2>Related DFIR Guides</h2>
 <p><a href="windows-event-id-4688-command-line.html">Event ID 4688 Command-Line Auditing</a> · <a href="living-off-the-land-lolbas-detection.html">LOLBAS &amp; DLL Hijacking</a> · <a href="ransomware-early-warning-windows-logs.html">Ransomware Signals</a></p>

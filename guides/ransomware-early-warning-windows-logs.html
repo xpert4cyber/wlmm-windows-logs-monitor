@@ -84,7 +84,7 @@
               </div>
               <div class="mega-col">
                 <h5>Detection &amp; Intel</h5>
-                <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
+                <a class="mega-link" href="../rules/"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
                 <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
                 <a class="mega-link" href="../features.html#intel"><span class="mega-ico">∿</span>Welford Intelligence Hub</a>
                 <a class="mega-link" href="../knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
@@ -144,6 +144,12 @@
                 </div>
               </div>
             </div>
+            <div class="mega-footer">
+              <a href="../event-ids/">Event IDs (638) →</a>
+              <a href="../rules/">WLMM Rules (159) →</a>
+              <a href="../lolbas/">LOLBAS (259) →</a>
+              <a href="/#screenshots">UI Screenshots (12) →</a>
+            </div>
           </div>
         </div>
 
@@ -165,6 +171,10 @@
     <a href="/">Home</a>
     <a href="../features.html">Features</a>
     <a href="../knowledge-base.html">Knowledge Base (5,217+)</a>
+    <a href="../event-ids/">Event IDs Reference (638)</a>
+    <a href="../rules/">WLMM Detection Rules (159)</a>
+    <a href="../lolbas/">LOLBAS Reference (259)</a>
+    <a href="/#screenshots">UI Screenshots (12)</a>
     <a href="../guides.html">DFIR Guides</a>
     <a href="../compare.html">Compare Alternatives</a>
     <a href="../docs.html">Docs &amp; CLI</a>
@@ -231,6 +241,9 @@ bcdedit /set {default} recoveryenabled no</code></pre>
 <pre><code>Get-WinEvent -FilterHashtable @{LogName='Security'; Id=1102,4719,4720,4732} -MaxEvents 30 |
   Select-Object TimeCreated, Id, LevelDisplayName, @{N='Msg';E={$_.Message.Split("`n")[0]}} |
   Format-Table -AutoSize</code></pre>
+
+<h2>Related Static Reference Pages</h2>
+<p><a href="../event-ids/security-1102.html">Security Event ID 1102</a> · <a href="../event-ids/system-104.html">System Event ID 104</a> · <a href="../event-ids/system-7045.html">System Event ID 7045</a> · <a href="../event-ids/security-4698.html">Security Event ID 4698</a> · <a href="../rules/wlmm-006.html">WLMM-006: Shadow Copy Destruction</a> · <a href="../rules/wlmm-116.html">WLMM-116: Ransom Note / Extension</a> · <a href="../rules/wlmm-117.html">WLMM-117: Disk / Backup Wiping</a> · <a href="../rules/wlmm-118.html">WLMM-118: Backup / AV Stopped</a></p>
 
 <h2>Related DFIR Guides</h2>
 <p><a href="offline-evtx-dfir-triage-checklist.html">Offline EVTX Triage Checklist</a> · <a href="powershell-script-block-logging-4104.html">PowerShell 4104</a> · <a href="living-off-the-land-lolbas-detection.html">LOLBAS &amp; HijackLibs</a></p>

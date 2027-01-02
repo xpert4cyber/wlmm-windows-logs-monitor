@@ -82,7 +82,7 @@
               </div>
               <div class="mega-col">
                 <h5>Detection &amp; Intel</h5>
-                <a class="mega-link" href="features.html#corpus"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
+                <a class="mega-link" href="rules/"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
                 <a class="mega-link" href="features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
                 <a class="mega-link" href="features.html#intel"><span class="mega-ico">∿</span>Welford Intelligence Hub</a>
                 <a class="mega-link" href="knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
@@ -142,6 +142,12 @@
                 </div>
               </div>
             </div>
+            <div class="mega-footer">
+              <a href="event-ids/">Event IDs (638) →</a>
+              <a href="rules/">WLMM Rules (159) →</a>
+              <a href="lolbas/">LOLBAS (259) →</a>
+              <a href="/#screenshots">UI Screenshots (12) →</a>
+            </div>
           </div>
         </div>
 
@@ -163,6 +169,10 @@
     <a href="/">Home</a>
     <a href="features.html">Features</a>
     <a href="knowledge-base.html">Knowledge Base (5,217+)</a>
+    <a href="event-ids/">Event IDs Reference (638)</a>
+    <a href="rules/">WLMM Detection Rules (159)</a>
+    <a href="lolbas/">LOLBAS Reference (259)</a>
+    <a href="/#screenshots">UI Screenshots (12)</a>
     <a href="guides.html">DFIR Guides</a>
     <a href="compare.html">Compare Alternatives</a>
     <a href="docs.html">Docs &amp; CLI</a>
@@ -285,6 +295,7 @@
           </div>
         
           <figure class="shot-card feat-shot"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-audit-posture.webp" data-caption="Audit & Telemetry Posture — Read-only pre-change checks flagging missing Event 4688 CmdLine, 4104 SBL, 4103 & Transcription." aria-label="View full-size screenshot: Audit & Telemetry Posture"><img src="assets/screenshots/wlmm-audit-posture.webp" alt="WLMM EventPrism Audit & Telemetry Posture screen flagging missing Event ID 4688 command-line logging, PowerShell 4104 Script Block Logging, Module Logging, and Transcription gaps." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Audit & Telemetry Posture</strong><span>Read-only pre-change checks flagging missing Event 4688 CmdLine, 4104 SBL, 4103 & Transcription.</span></figcaption></figure>
+          <p style="margin:12px 0 0;font-size:0.86rem;"><strong>Reference:</strong> <a href="event-ids/">Browse all 638 Windows Event IDs &amp; auditpol GUIDs →</a></p>
         </article>
 
         <article class="feat-detail" id="events">
@@ -314,6 +325,7 @@
           </div>
         
           <figure class="shot-card feat-shot"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-live-events.webp" data-caption="Live Events Explorer — Real-time unified event stream with Event ID filtering, CSV/JSON/JSONL/HTML export & XML inspector." aria-label="View full-size screenshot: Live Events Explorer"><img src="assets/screenshots/wlmm-live-events.webp" alt="WLMM EventPrism Live Events Explorer showing 4,631 unified events, Event ID 4673 AuditFailure rows, quick export buttons, and live auto-update filtering." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Live Events Explorer</strong><span>Real-time unified event stream with Event ID filtering, CSV/JSON/JSONL/HTML export & XML inspector.</span></figcaption></figure>
+          <p style="margin:12px 0 0;font-size:0.86rem;"><strong>Reference:</strong> <a href="event-ids/security-4688.html">Event 4688</a> · <a href="event-ids/powershell-4104.html">Event 4104</a> · <a href="event-ids/">All 638 Event IDs →</a></p>
         </article>
 
         <article class="feat-detail" id="geoip">
@@ -400,6 +412,7 @@
           </div>
         
           <figure class="shot-card feat-shot"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-threat-detection.webp" data-caption="Threat & Anomaly Detection — Triggered SOC/DFIR alerts with triage dropdowns and all 159 built-in MITRE ATT&CK rules." aria-label="View full-size screenshot: Threat & Anomaly Detection"><img src="assets/screenshots/wlmm-threat-detection.webp" alt="WLMM EventPrism Threat & Anomaly Detection screen displaying triggered Critical and Medium alerts above the armed catalog of 159 built-in MITRE ATT&CK rules (WLMM-001 through WLMM-008 visible)." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Threat & Anomaly Detection</strong><span>Triggered SOC/DFIR alerts with triage dropdowns and all 159 built-in MITRE ATT&CK rules.</span></figcaption></figure>
+          <p style="margin:12px 0 0;font-size:0.86rem;"><strong>Reference:</strong> <a href="rules/">Browse WLMM-001–WLMM-159 (159 rules) →</a> · <a href="lolbas/">Browse 259 LOLBAS binaries →</a></p>
         </article>
 
         <article class="feat-detail" id="intel">
@@ -457,6 +470,7 @@
           </div>
         
           <figure class="shot-card feat-shot"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-dfir-hunt.webp" data-caption="DFIR, Forensics & Hunt — 7-tab workbench: Autoruns, Processes, Prefetch/Amcache/SRUM, Offline EVTX, Corpus, Compliance & FIM." aria-label="View full-size screenshot: DFIR, Forensics & Hunt"><img src="assets/screenshots/wlmm-dfir-hunt.webp" alt="WLMM EventPrism DFIR, Forensics & Hunt tab listing Registry Autoruns, IFEO hijack findings, and service persistence entries alongside 7 forensic sub-tabs." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>DFIR, Forensics & Hunt</strong><span>7-tab workbench: Autoruns, Processes, Prefetch/Amcache/SRUM, Offline EVTX, Corpus, Compliance & FIM.</span></figcaption></figure>
+          <p style="margin:12px 0 0;font-size:0.86rem;"><strong>Reference:</strong> <a href="lolbas/">LOLBAS Reference (259) →</a> · <a href="rules/wlmm-001.html">WLMM-001</a> · <a href="event-ids/security-1102.html">Event 1102</a></p>
         </article>
 
         <article class="feat-detail" id="posture">

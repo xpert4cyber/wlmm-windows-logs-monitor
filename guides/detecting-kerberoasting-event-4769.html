@@ -84,7 +84,7 @@
               </div>
               <div class="mega-col">
                 <h5>Detection &amp; Intel</h5>
-                <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
+                <a class="mega-link" href="../rules/"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
                 <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
                 <a class="mega-link" href="../features.html#intel"><span class="mega-ico">∿</span>Welford Intelligence Hub</a>
                 <a class="mega-link" href="../knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
@@ -144,6 +144,12 @@
                 </div>
               </div>
             </div>
+            <div class="mega-footer">
+              <a href="../event-ids/">Event IDs (638) →</a>
+              <a href="../rules/">WLMM Rules (159) →</a>
+              <a href="../lolbas/">LOLBAS (259) →</a>
+              <a href="/#screenshots">UI Screenshots (12) →</a>
+            </div>
           </div>
         </div>
 
@@ -165,6 +171,10 @@
     <a href="/">Home</a>
     <a href="../features.html">Features</a>
     <a href="../knowledge-base.html">Knowledge Base (5,217+)</a>
+    <a href="../event-ids/">Event IDs Reference (638)</a>
+    <a href="../rules/">WLMM Detection Rules (159)</a>
+    <a href="../lolbas/">LOLBAS Reference (259)</a>
+    <a href="/#screenshots">UI Screenshots (12)</a>
     <a href="../guides.html">DFIR Guides</a>
     <a href="../compare.html">Compare Alternatives</a>
     <a href="../docs.html">Docs &amp; CLI</a>
@@ -233,6 +243,9 @@
   <li><strong>Rotate immediately after an alert:</strong> If a confirmed Kerberoasting spike hits an SPN account, rotate its password twice (or move to gMSA) and review subsequent <strong>Event ID 4624</strong> logons from that account.</li>
 </ol>
 <div class="guide-callout"><strong>Note on WLMM Server Testing:</strong> WLMM includes Event 4769 correlation rules inside its built-in MITRE T1558.003 rule pack and can analyze exported Domain Controller <code>Security.evtx</code> files completely offline in DFIR Hunt mode.</div>
+
+<h2>Related Static Reference Pages</h2>
+<p><a href="../event-ids/security-4769.html">Security Event ID 4769</a> · <a href="../event-ids/security-4768.html">Security Event ID 4768</a> · <a href="../event-ids/security-4624.html">Security Event ID 4624</a> · <a href="../event-ids/security-4672.html">Security Event ID 4672</a> · <a href="../rules/wlmm-086.html">WLMM-086: Kerberoasting RC4 (4769)</a> · <a href="../event-ids/">All 638 Event IDs →</a></p>
 
 <h2>Related DFIR Guides</h2>
 <p><a href="windows-maximum-logging-auditpol.html">GUID-Based Auditpol Baseline</a> · <a href="ransomware-early-warning-windows-logs.html">Ransomware Early-Warning Signals</a> · <a href="offline-evtx-dfir-triage-checklist.html">Offline EVTX Triage Checklist</a></p>
