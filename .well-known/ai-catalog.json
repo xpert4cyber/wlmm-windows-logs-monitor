@@ -53,6 +53,36 @@
       ]
     },
     {
+      "identifier": "urn:air:wlmm-org:windows-event-ids-reference",
+      "displayName": "Windows Event IDs Reference (638 IDs)",
+      "type": "text/html",
+      "url": "https://wlmm.org/event-ids/",
+      "representativeQueries": [
+        "Windows Security Event ID 4688 fields and auditpol GUID",
+        "PowerShell Event ID 4104 and Kerberoasting Event ID 4769 detection"
+      ]
+    },
+    {
+      "identifier": "urn:air:wlmm-org:detection-rules-reference",
+      "displayName": "WLMM Detection Rules (159 Built-In Rules)",
+      "type": "text/html",
+      "url": "https://wlmm.org/rules/",
+      "representativeQueries": [
+        "List WLMM-001 through WLMM-159 MITRE ATT&CK detection rules",
+        "Offline Windows SIEM rules for credential dumping and ransomware"
+      ]
+    },
+    {
+      "identifier": "urn:air:wlmm-org:lolbas-detection-reference",
+      "displayName": "LOLBAS Binary Detection Reference (259 Entries)",
+      "type": "text/html",
+      "url": "https://wlmm.org/lolbas/",
+      "representativeQueries": [
+        "How to detect certutil.exe, mshta.exe, and regsvr32.exe abuse",
+        "Defensive PowerShell hunts and Sigma skeletons for Windows LOLBins"
+      ]
+    },
+    {
       "identifier": "urn:air:wlmm-org:llms-index",
       "displayName": "LLMs Index",
       "type": "text/plain",
