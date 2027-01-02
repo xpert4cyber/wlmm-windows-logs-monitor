@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Windows Event ID 4799: Local Group Membership Enumerated…</title>
+  <meta name="description" content="Event ID 4799 (Security) — Local Group Membership Enumerated. Severity: High. MITRE T1069.002. 2 Sigma/corpus rules mapped. 9 fields, audit GUID &amp;…" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://wlmm.org/event-ids/security-4799.html" />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="WLMM EventPrism" />
+  <meta property="og:title" content="Windows Event ID 4799: Local Group Membership Enumerated…" />
+  <meta property="og:description" content="Event ID 4799 (Security) — Local Group Membership Enumerated. Severity: High. MITRE T1069.002. 2 Sigma/corpus rules mapped. 9 fields, audit GUID &amp;…" />
+  <meta property="og:url" content="https://wlmm.org/event-ids/security-4799.html" />
+  <meta property="og:image" content="https://wlmm.org/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Windows Event ID 4799: Local Group Membership Enumerated…" />
+  <meta name="twitter:description" content="Event ID 4799 (Security) — Local Group Membership Enumerated. Severity: High. MITRE T1069.002. 2 Sigma/corpus rules mapped. 9 fields, audit GUID &amp;…" />
+  <meta name="twitter:image" content="https://wlmm.org/assets/og-image.png" />
+  <meta name="theme-color" content="#078399" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://wlmm.org/#org",
+      "name": "WLMM EventPrism — Windows Logs Management & Monitoring",
+      "url": "https://wlmm.org/",
+      "logo": "https://wlmm.org/assets/wlmm-logo.png",
+      "email": "xpert4cyber@gmail.com",
+      "sameAs": [
+        "https://github.com/xpert4cyber",
+        "https://github.com/xpert4cyber/wlmm-windows-logs-monitor"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://wlmm.org/#author",
+      "name": "Xpert4Cyber",
+      "url": "https://github.com/xpert4cyber",
+      "sameAs": [
+        "https://github.com/xpert4cyber"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://wlmm.org/#website",
+      "url": "https://wlmm.org/",
+      "name": "WLMM EventPrism",
+      "publisher": {
+        "@id": "https://wlmm.org/#org"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://wlmm.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Windows Event IDs",
+          "item": "https://wlmm.org/event-ids/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Event ID 4799 (Security)",
+          "item": "https://wlmm.org/event-ids/security-4799.html"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "Windows Event ID 4799: Local Group Membership Enumerated…",
+      "description": "Event ID 4799 (Security) — Local Group Membership Enumerated. Severity: High. MITRE T1069.002. 2 Sigma/corpus rules mapped. 9 fields, audit GUID &…",
+      "url": "https://wlmm.org/event-ids/security-4799.html",
+      "inLanguage": "en",
+      "dateModified": "2027-01-02",
+      "author": {
+        "@id": "https://wlmm.org/#author"
+      },
+      "publisher": {
+        "@id": "https://wlmm.org/#org"
+      },
+      "keywords": "Event ID 4799, Security, Account Management, Security Group Management, T1069.002, Windows Event Log, DFIR"
+    }
+  ]
+}
+  </script>
+  <meta name="google-site-verification" content="t3SU60Z0aMiJub_z6gBcLGqLvlsQD_yeI6eU9Dji0dE" />
+  <meta name="msvalidate.01" content="E39E13B6B0AD0D65862EA58093B3AB7E" />
+  <meta name="yandex-verification" content="42d0aeb6a0b45c16" />
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "100tm9zedpm");
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8588411327340784"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases" target="_blank" rel="noopener noreferrer">Release v2.0.0</a>
+        <a href="../guides.html">DFIR Guides</a>
+        <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor" target="_blank" rel="noopener noreferrer">GitHub Source</a>
+        <span class="utility-sep"></span>
+        <a href="../knowledge-base.html" aria-label="Search Threat Knowledge Base">⌕ Search KB</a>
+      </div>
+    </div>
+    <div class="container primary-inner">
+      <a class="brand" href="/" aria-label="WLMM EventPrism Home">
+        <img src="../assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
+        <span class="brand-text">
+          <span class="brand-name">WLMM</span>
+          <span class="brand-sub">EventPrism</span>
+        </span>
+      </a>
+
+      <nav class="nav-wrap" aria-label="Primary navigation">
+        <div class="nav-item" data-mega>
+          <button type="button" class="nav-trigger" aria-expanded="false">Features <span class="chev">▾</span></button>
+          <div class="mega-panel" role="region" aria-label="Features menu">
+            <div class="mega-grid-4">
+              <div class="mega-col">
+                <h5>Monitoring &amp; Telemetry</h5>
+                <a class="mega-link" href="../features.html#dashboard"><span class="mega-ico">◉</span>Live SOC Dashboard</a>
+                <a class="mega-link" href="../features.html#scanner"><span class="mega-ico">⊞</span>OS-Drive Scanner <span class="pill-tag">WIN</span></a>
+                <a class="mega-link" href="../features.html#telemetry"><span class="mega-ico">🛡</span>Telemetry Engine v5.0</a>
+                <a class="mega-link" href="../features.html#events"><span class="mega-ico">≡</span>Live Events &amp; Inspector</a>
+              </div>
+              <div class="mega-col">
+                <h5>Detection &amp; Intel</h5>
+                <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
+                <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
+                <a class="mega-link" href="../features.html#intel"><span class="mega-ico">∿</span>Welford Intelligence Hub</a>
+                <a class="mega-link" href="../knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
+              </div>
+              <div class="mega-col">
+                <h5>Network &amp; Global</h5>
+                <a class="mega-link" href="../features.html#geoip"><span class="mega-ico">◎</span>Live GeoIP World Map <span class="pill-tag">OFFLINE</span></a>
+                <a class="mega-link" href="../features.html#artifacts"><span class="mega-ico">▤</span>Third-Party Artifacts</a>
+                <a class="mega-link" href="../features.html#global"><span class="mega-ico">文</span>16 Languages + RTL</a>
+                <a class="mega-link" href="../features.html#analytics"><span class="mega-ico">▮</span>Analytics &amp; Governor</a>
+              </div>
+              <div class="mega-col">
+                <h5>DFIR &amp; Governance</h5>
+                <a class="mega-link" href="../features.html#dfir"><span class="mega-ico">⌕</span>Offline EVTX Hunt</a>
+                <a class="mega-link" href="../features.html#posture"><span class="mega-ico">✓</span>6-Framework Compliance</a>
+                <a class="mega-link" href="../features.html#posture"><span class="mega-ico">⌑</span>SHA-256 FIM &amp; Audit</a>
+                <a class="mega-link" href="../features.html#retention"><span class="mega-ico">◫</span>Retention &amp; Case ZIP</a>
+              </div>
+            </div>
+            <div class="mega-footer">
+              <a href="../features.html">All Features →</a>
+              <a href="../download.html">Download v2.0.0 →</a>
+              <a href="../compare.html">Compare Alternatives →</a>
+            </div>
+          </div>
+        </div>
+
+        <a class="nav-link" href="../knowledge-base.html">Knowledge Base</a>
+
+        <div class="nav-item" data-mega>
+          <button type="button" class="nav-trigger" aria-expanded="false">Resources <span class="chev">▾</span></button>
+          <div class="mega-panel" role="region" aria-label="Resources menu">
+            <div class="mega-split">
+              <div class="mega-rail">
+                <a class="rail-card" href="../guides.html"><strong>DFIR Playbooks →</strong><span>8 practical Windows logging &amp; IR guides</span></a>
+                <a class="rail-card" href="../knowledge-base.html"><strong>Threat Knowledge Base →</strong><span>Search 5,217+ verified JSON records</span></a>
+                <a class="rail-card" href="../docs.html"><strong>Documentation →</strong><span>Quick Start, CLI self-test &amp; rollback</span></a>
+              </div>
+              <div class="mega-right-grid">
+                <div class="mega-col">
+                  <h5>Core Windows Logs</h5>
+                  <a class="mega-link" href="../guides/windows-event-id-4688-command-line.html">Event ID 4688 CmdLine</a>
+                  <a class="mega-link" href="../guides/powershell-script-block-logging-4104.html">PowerShell Event 4104</a>
+                  <a class="mega-link" href="../guides/detecting-kerberoasting-event-4769.html">Kerberoasting 4769</a>
+                </div>
+                <div class="mega-col">
+                  <h5>Hardening &amp; Defense</h5>
+                  <a class="mega-link" href="../guides/windows-maximum-logging-auditpol.html">GUID Auditpol Guide</a>
+                  <a class="mega-link" href="../guides/sysmon-windows-deployment-guide.html">Sysmon 4.90 Setup</a>
+                  <a class="mega-link" href="../guides/ransomware-early-warning-windows-logs.html">Ransomware Signals</a>
+                </div>
+                <div class="mega-col">
+                  <h5>Triage &amp; Trust</h5>
+                  <a class="mega-link" href="../guides/offline-evtx-dfir-triage-checklist.html">Offline EVTX Checklist</a>
+                  <a class="mega-link" href="../guides/living-off-the-land-lolbas-detection.html">LOLBAS &amp; HijackLibs</a>
+                  <a class="mega-link" href="../about.html">About Xpert4Cyber</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a class="nav-link" href="../compare.html">Compare</a>
+        <a class="nav-link" href="../docs.html">Docs</a>
+        <a class="nav-link" href="../about.html">About</a>
+        <a class="nav-link" href="../contact.html">Contact</a>
+      </nav>
+
+      <div class="header-ctas">
+        <a class="hdr-donate" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate</a>
+        <a class="hdr-cta" href="../download.html">Download Free</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+<div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
+    <a href="/">Home</a>
+    <a href="../features.html">Features</a>
+    <a href="../knowledge-base.html">Knowledge Base (5,217+)</a>
+    <a href="../guides.html">DFIR Guides</a>
+    <a href="../compare.html">Compare Alternatives</a>
+    <a href="../docs.html">Docs &amp; CLI</a>
+    <a href="../about.html">About Xpert4Cyber</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../download.html" style="color:var(--green);font-weight:800;">⬇ Download v2.0.0 Free</a>
+    <a href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer" style="color:var(--green-dark);font-weight:800;">♥ Donate via PayPal</a>
+  </div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="/">Home</a> / <a href="./">Windows Event IDs</a> / <span>Security:4799</span></div>
+        <h1>Event ID 4799: Local Group Membership Enumerated</h1>
+        <p style="color:var(--muted);max-width:74ch;">Channel: <code>Security</code> · Account Management / Security Group Management</p>
+        <div class="ref-kpi-row">
+          <span class="ref-pill sev-High">High Severity</span>
+          <span class="ref-pill">Security</span>
+          <span class="ref-pill">MITRE T1069.002</span>
+          <span class="ref-pill">2 Rules</span>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container ref-layout">
+        <article class="prose">
+          <div class="ref-answer"><strong>Windows Event ID 4799</strong> on the <code>Security</code> channel records <em>Local Group Membership Enumerated</em> under <strong>Account Management</strong> (Security Group Management). Classified as <strong>High</strong> severity for DFIR triage, it follows the recommended auditing scope (DC: Yes · SRV: Yes · WS: Yes). It maps to MITRE ATT&amp;CK <strong>T1069.002 (Domain Groups)</strong>.</div>
+          <p>A security-enabled Local group membership was enumerated. This is a pretty noisy event that is generated almost as often as `4672` Admin Logon events that will probably generate many false positives.</p>
+          <div class="guide-callout"><strong>Defender Guidance:</strong> Enable subcategory &#x27;Security Group Management&#x27; (GUID 0CCE9237-69AE-11D9-BED3-505054503030).</div>
+          <h2>Technical Specifications</h2>
+          <div class="table-wrap"><table><thead><tr><th>Attribute</th><th>Value</th></tr></thead><tbody>
+            <tr><td><strong>Event Key</strong></td><td><code>Security:4799</code></td></tr><tr><td><strong>Numeric Event ID</strong></td><td><strong>4799</strong></td></tr><tr><td><strong>Windows Channel</strong></td><td><code>Security</code></td></tr><tr><td><strong>Category / Subcategory</strong></td><td>Account Management · Security Group Management</td></tr><tr><td><strong>DFIR Severity</strong></td><td><span class="ref-pill sev-High">High</span></td></tr><tr><td><strong>Canonical auditpol GUID</strong></td><td><code>0CCE9237-69AE-11D9-BED3-505054503030</code></td></tr><tr><td><strong>Audit Prerequisite</strong></td><td>DC: Yes · SRV: Yes · WS: Yes</td></tr><tr><td><strong>MITRE ATT&amp;CK</strong></td><td>T1069.002 — Domain Groups</td></tr><tr><td><strong>External Rules Indexed</strong></td><td><strong>2</strong> (Sigma / Hayabusa / Elastic / Splunk / Sentinel)</td></tr>
+          </tbody></table></div>
+          <h2>Event ID 4799 Data Fields (9 Parsed Attributes)</h2><p>Inspect these exact XML/JSON schema fields inside <code>Security</code> when filtering or writing detections (sourced from OSSEM-DD &amp; Windows telemetry schemas):</p><div class="table-wrap"><table><thead><tr><th>Field Name</th><th>Forensic Role</th></tr></thead><tbody><tr><td><code>TargetUserName</code></td><td>Account name targeted by the logon, privilege change, or modification.</td></tr><tr><td><code>TargetDomainName</code></td><td>Domain or machine name owning the target account.</td></tr><tr><td><code>TargetSid</code></td><td>Structured event-payload attribute emitted by Security for Event ID 4799.</td></tr><tr><td><code>SubjectUserSid</code></td><td>SID of the account that initiated or requested the action.</td></tr><tr><td><code>SubjectUserName</code></td><td>Account name of the actor/initiator performing the event.</td></tr><tr><td><code>SubjectDomainName</code></td><td>Domain or local computer name of the initiating account.</td></tr><tr><td><code>SubjectLogonId</code></td><td>Hex logon session ID linking the actor to their logon event (4624).</td></tr><tr><td><code>CallerProcessId</code></td><td>Structured event-payload attribute emitted by Security for Event ID 4799.</td></tr><tr><td><code>CallerProcessName</code></td><td>Structured event-payload attribute emitted by Security for Event ID 4799.</td></tr></tbody></table></div>
+          <h2>Query Event ID 4799 Locally (PowerShell &amp; wevtutil)</h2><pre><code># PowerShell (last 20 matching records)
+Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4799} -MaxEvents 20 |
+  Select-Object TimeCreated, Id, LevelDisplayName, Message
+
+# Built-in wevtutil XML check
+wevtutil qe "Security" /q:"*[System[(EventID=4799)]]" /c:10 /f:text /rd:true</code></pre>
+          <h2>MITRE ATT&amp;CK Context: T1069.002 — Domain Groups</h2><p><strong>Tactic:</strong> <code>discovery</code></p><p>Adversaries may attempt to find domain-level groups and permission settings. The knowledge of domain-level permission groups can help adversaries determine which groups exist and which users belong to a particular group. Adversaries may use this information to determine which users have elevated permissions, such as domain administrators. Commands such as net group /domain of the Net utility, dscacheutil -q group ...</p>
+          <h2>Monitoring Event ID 4799 in WLMM EventPrism</h2><p>Filter <code>EventID=4799</code> live in WLMM's <strong>Live Events</strong> tab, pin it inside custom Sigma-YAML hunts, or inspect archived captures offline in <strong>DFIR &amp; Hunt</strong> with zero open network ports. WLMM's optional offline <code>Tracking DB</code> also indexes <strong>2</strong> external Sigma/Hayabusa/Elastic/Splunk/Sentinel rules referencing this event.</p>
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-list" style="margin:0;">
+            <details class="faq-item"><summary>What channel logs Windows Event ID 4799?</summary><div class="faq-body">Event ID 4799 (Local Group Membership Enumerated) is recorded in the <code>Security</code> Windows Event Log channel. Ensure its maximum log size and circular retention are sized properly so high-volume bursts do not overwrite evidence.</div></details>
+            <details class="faq-item"><summary>How do I enable Event ID 4799 reliably on non-English Windows?</summary><div class="faq-body">Use its canonical GUID (<code>0CCE9237-69AE-11D9-BED3-505054503030</code>) via <code>auditpol /set /subcategory:"..."</code> or Win32 <code>AuditQuerySystemPolicy</code> inside WLMM EventPrism so localized OS strings never break auditing.</div></details>
+            <details class="faq-item"><summary>Can WLMM EventPrism monitor Event ID 4799 completely offline?</summary><div class="faq-body">Yes. WLMM runs 100% locally and in-process on Windows 10, 11, and Server (x64 &amp; ARM64) with zero open network ports and zero cloud uploads.</div></details>
+          </div>
+        </article>
+        <aside class="ref-side">
+          <div class="ref-cta">
+            <h3>Monitor Event 4799 Offline</h3>
+            <p>Inspect <code>Security</code> in real time with 159 built-in MITRE rules, 14,012 optional Sigma rules, and 0 open ports.</p>
+            <a href="../download.html">Download WLMM Free →</a>
+          </div>
+          <div class="ref-box">
+            <h3>Related Event IDs</h3>
+            <ul class="ref-list">
+              <li><a href="security-4751.html">Security:4751 — A member was added to a…</a></li><li><a href="security-4752.html">Security:4752 — A member was removed to a…</a></li><li><a href="security-4753.html">Security:4753 — A security-disabled (distribution)…</a></li><li><a href="security-4754.html">Security:4754 — Universal Group Created</a></li><li><a href="security-4755.html">Security:4755 — A security-enabled Universal group was…</a></li><li><a href="security-4756.html">Security:4756 — Member Added To Universal Group</a></li>
+            </ul>
+          </div>
+          
+          <div class="ref-box">
+            <h3>Deep-Dive Guides</h3>
+            <ul class="ref-list">
+              <li><a href="../guides/offline-evtx-dfir-triage-checklist.html">Offline EVTX DFIR Triage Checklist</a></li>
+              <li><a href="../knowledge-base.html?tab=eids&amp;q=4799">Search Event 4799 in KB</a></li>
+              <li><a href="./">All 638 Windows Event IDs</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-summary">
+        <strong>All-in-one Windows defense:</strong>
+        <a href="../features.html#scanner">OS-Drive Scanner</a> ·
+        <a href="../features.html#telemetry">Telemetry v5.0</a> ·
+        <a href="../guides/sysmon-windows-deployment-guide.html">Sysmon 4.90</a> ·
+        <a href="../knowledge-base.html">MITRE ATT&amp;CK</a> ·
+        <a href="../features.html#corpus">Sigma / Hayabusa</a> ·
+        <a href="../features.html#geoip">GeoIP Map &amp; 249 Flags</a> ·
+        <a href="../features.html#intel">Welford Anomaly</a> ·
+        <a href="../features.html#dfir">DFIR &amp; FIM</a> · <a href="../event-ids/">Event IDs (638)</a> · <a href="../rules/">WLMM Rules (159)</a> · <a href="../lolbas/">LOLBAS (259)</a> · <a href="../event-ids/">Event IDs (638)</a> · <a href="../rules/">WLMM Rules (159)</a> · <a href="../lolbas/">LOLBAS (259)</a>
+      </div>
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/" style="margin-bottom:12px;">
+            <img src="../assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
+            <span class="brand-text"><span class="brand-name">WLMM</span><span class="brand-sub">EventPrism</span></span>
+          </a>
+          <p style="font-size:0.89rem;color:#475569;max-width:34ch;margin:8px 0 16px;">Free, MIT-licensed offline Windows event log manager, SIEM, SOC &amp; DFIR monitor with zero open network ports.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            <a class="btn-sm green" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate via PayPal</a>
+            <a class="btn-sm" href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases" target="_blank" rel="noopener noreferrer">Releases v2.0.0 ↗</a>
+          </div>
+          <p style="font-size:0.83rem;color:#6a6c70;margin-top:12px;">Contact: <a href="mailto:xpert4cyber@gmail.com">xpert4cyber@gmail.com</a></p>
+        </div>
+        <div>
+          <p class="footer-heading">Monitoring &amp; Intel</p>
+          <ul class="footer-links">
+            <li><a href="../features.html">All Features</a></li>
+            <li><a href="../download.html">Download x64 &amp; ARM64</a></li>
+            <li><a href="../knowledge-base.html">Knowledge Base (5,217+)</a></li>
+            <li><a href="../compare.html">Compare Alternatives</a></li>
+            <li><a href="../docs.html">Documentation &amp; CLI</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">DFIR Guides</p>
+          <ul class="footer-links">
+            <li><a href="../guides.html">All 8 Technical Guides</a></li>
+            <li><a href="../guides/windows-event-id-4688-command-line.html">Event ID 4688 Guide</a></li>
+            <li><a href="../guides/sysmon-windows-deployment-guide.html">Sysmon 4.90 Setup</a></li>
+            <li><a href="../guides/powershell-script-block-logging-4104.html">PowerShell 4104</a></li>
+            <li><a href="../guides/ransomware-early-warning-windows-logs.html">Ransomware Signals</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Resources &amp; Legal</p>
+          <ul class="footer-links">
+            <li><a href="../about.html">About &amp; Mission</a></li>
+            <li><a href="../contact.html">Contact Us</a></li>
+            <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="../terms.html">Terms of Service</a></li>
+            <li><a href="../cookies.html">Cookie Policy</a></li>
+            <li><a href="../disclaimer.html">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <a href="/">Home</a> ·
+          <a href="../privacy-policy.html">Privacy Policy</a> ·
+          <a href="../terms.html">Terms</a> ·
+          <a href="../cookies.html">Cookies</a> ·
+          <a href="../disclaimer.html">Disclaimer</a> ·
+          <a href="../sitemap.xml">Sitemap</a> ·
+          <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">Security</a>
+        </div>
+        <div>© 2027 WLMM EventPrism (wlmm.org) · MIT License · Developed by <a href="https://github.com/xpert4cyber" target="_blank" rel="noopener noreferrer" style="font-weight:700;">Xpert4Cyber</a></div>
+      </div>
+    </div>
+  </footer>
+<!-- Right-edge sticky action dock (desktop only) -->
+  <div class="side-dock" aria-label="Quick actions">
+    <a class="dock-btn" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate</a>
+    <a class="dock-btn alt" href="../contact.html">Contact</a>
+  </div>
+
+  <!-- Circular SVG Scroll-Progress Go-To-Top Button -->
+  <button type="button" id="goTopBtn" aria-label="Scroll back to top">
+    <svg viewBox="0 0 54 54" aria-hidden="true">
+      <circle class="ring-track" cx="27" cy="27" r="23"/>
+      <circle class="ring-prog" id="goTopRing" cx="27" cy="27" r="23"/>
+    </svg>
+    <span class="gt-center"><span class="gt-arrow">↑</span><span id="goTopPct">0%</span></span>
+  </button>
+
+  <script src="../assets/site.js" defer></script>
+</body>
+</html>
