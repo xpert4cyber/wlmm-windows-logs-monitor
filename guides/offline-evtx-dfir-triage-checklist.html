@@ -62,7 +62,7 @@
       </div>
     </div>
     <div class="container primary-inner">
-      <a class="brand" href="../index.html" aria-label="WLMM EventPrism Home">
+      <a class="brand" href="/" aria-label="WLMM EventPrism Home">
         <img src="../assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
         <span class="brand-text">
           <span class="brand-name">WLMM</span>
@@ -162,7 +162,7 @@
   </header>
 
   <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
-    <a href="../index.html">Home</a>
+    <a href="/">Home</a>
     <a href="../features.html">Features</a>
     <a href="../knowledge-base.html">Knowledge Base (5,217+)</a>
     <a href="../guides.html">DFIR Guides</a>
@@ -176,7 +176,7 @@
 
   <main id="main">
     <section class="page-hero"><div class="container">
-      <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../guides.html">Guides</a> / <span>DFIR PLAYBOOK</span></div>
+      <div class="breadcrumb"><a href="/">Home</a> / <a href="../guides.html">Guides</a> / <span>DFIR PLAYBOOK</span></div>
       <h1>Offline EVTX Forensic Triage Checklist for Incident Responders</h1>
       <p style="color:var(--muted);max-width:72ch;">Step-by-step offline Windows EVTX DFIR triage checklist covering evidence preservation, SHA-256 chain of custody, Sigma hunting, and CWE-1236 reporting.</p>
       <p style="font-family:var(--mono);font-size:0.79rem;color:var(--muted);margin:10px 0 0;">By Xpert4Cyber · Updated 2026-12-29 · Defensive Security Reference</p>
@@ -222,6 +222,11 @@
 </table>
 </div>
 
+<h2>Inspecting This Inside WLMM EventPrism</h2>
+<div class="shot-grid-2">
+  <figure class="shot-card"><button type="button" class="shot-btn" data-full="../assets/screenshots/wlmm-dfir-hunt.webp" data-caption="DFIR, Forensics & Hunt — 7-tab workbench: Autoruns, Processes, Prefetch/Amcache/SRUM, Offline EVTX, Corpus, Compliance & FIM." aria-label="View full-size screenshot: DFIR, Forensics & Hunt"><img src="../assets/screenshots/wlmm-dfir-hunt.webp" alt="WLMM EventPrism DFIR, Forensics & Hunt tab listing Registry Autoruns, IFEO hijack findings, and service persistence entries alongside 7 forensic sub-tabs." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>DFIR, Forensics & Hunt</strong><span>7-tab workbench: Autoruns, Processes, Prefetch/Amcache/SRUM, Offline EVTX, Corpus, Compliance & FIM.</span></figcaption></figure>
+  <figure class="shot-card"><button type="button" class="shot-btn" data-full="../assets/screenshots/wlmm-retention-exports.webp" data-caption="Retention, Backups & Exports — SHA-256 exports, Forensic Case Bundle (.zip), Storage Analyzer & 685 hash-chained audit records." aria-label="View full-size screenshot: Retention, Backups & Exports"><img src="../assets/screenshots/wlmm-retention-exports.webp" alt="WLMM EventPrism Retention, Backups & Exports screen showing verified 685 hash-chained audit records, SHA-256 backup manifest, storage analyzer, and Forensic Case (.zip) export controls." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Retention, Backups & Exports</strong><span>SHA-256 exports, Forensic Case Bundle (.zip), Storage Analyzer & 685 hash-chained audit records.</span></figcaption></figure>
+</div>
 <h2>Phase 5: Reporting &amp; CWE-1236 Spreadsheet Safety</h2>
 <p>When exporting untrusted log fields (like <code>CommandLine</code>, usernames, or DNS names) to CSV for Excel review, malicious strings starting with <code>=</code>, <code>+</code>, <code>-</code>, or <code>@</code> can trigger spreadsheet formula injection (<strong>CWE-1236</strong>). Always sanitize exported cells before sharing reports with executives, legal counsel, or third-party reviewers, and document every conclusion in UTC ISO-8601 format paired with exact Event Record IDs and SHA-256 hashes.</p>
 
@@ -242,11 +247,11 @@
         <a href="../features.html#corpus">Sigma / Hayabusa</a> ·
         <a href="../features.html#geoip">GeoIP Map &amp; 249 Flags</a> ·
         <a href="../features.html#intel">Welford Anomaly</a> ·
-        <a href="../features.html#dfir">DFIR &amp; FIM</a>
+        <a href="../features.html#dfir">DFIR &amp; FIM</a> · <a href="../event-ids/">Event IDs (638)</a> · <a href="../rules/">WLMM Rules (159)</a> · <a href="../lolbas/">LOLBAS (259)</a>
       </div>
       <div class="footer-grid">
         <div>
-          <a class="brand" href="../index.html" style="margin-bottom:12px;">
+          <a class="brand" href="/" style="margin-bottom:12px;">
             <img src="../assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
             <span class="brand-text"><span class="brand-name">WLMM</span><span class="brand-sub">EventPrism</span></span>
           </a>
@@ -291,7 +296,7 @@
       </div>
       <div class="footer-bottom">
         <div class="footer-legal">
-          <a href="../index.html">Home</a> ·
+          <a href="/">Home</a> ·
           <a href="../privacy-policy.html">Privacy Policy</a> ·
           <a href="../terms.html">Terms</a> ·
           <a href="../cookies.html">Cookies</a> ·

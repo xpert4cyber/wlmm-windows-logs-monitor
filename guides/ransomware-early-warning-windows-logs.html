@@ -62,7 +62,7 @@
       </div>
     </div>
     <div class="container primary-inner">
-      <a class="brand" href="../index.html" aria-label="WLMM EventPrism Home">
+      <a class="brand" href="/" aria-label="WLMM EventPrism Home">
         <img src="../assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
         <span class="brand-text">
           <span class="brand-name">WLMM</span>
@@ -162,7 +162,7 @@
   </header>
 
   <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
-    <a href="../index.html">Home</a>
+    <a href="/">Home</a>
     <a href="../features.html">Features</a>
     <a href="../knowledge-base.html">Knowledge Base (5,217+)</a>
     <a href="../guides.html">DFIR Guides</a>
@@ -176,7 +176,7 @@
 
   <main id="main">
     <section class="page-hero"><div class="container">
-      <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../guides.html">Guides</a> / <span>RANSOMWARE</span></div>
+      <div class="breadcrumb"><a href="/">Home</a> / <a href="../guides.html">Guides</a> / <span>RANSOMWARE</span></div>
       <h1>Ransomware Early-Warning Indicators in Windows Event Logs</h1>
       <p style="color:var(--muted);max-width:72ch;">Recognize pre-encryption ransomware behaviors in Windows logs: Event 1102 log clearing, vssadmin shadow deletion, Defender tampering, BYOVD drivers, and LOLRMM abuse.</p>
       <p style="font-family:var(--mono);font-size:0.79rem;color:var(--muted);margin:10px 0 0;">By Xpert4Cyber · Updated 2026-12-29 · Defensive Security Reference</p>
@@ -222,6 +222,11 @@ bcdedit /set {default} recoveryenabled no</code></pre>
   <li><strong>Rotate privileged credentials</strong> if LSASS access (Sysmon 10) or Kerberoasting (<a href="detecting-kerberoasting-event-4769.html">Event 4769</a>) occurred.</li>
 </ol>
 
+<h2>Inspecting This Inside WLMM EventPrism</h2>
+<div class="shot-grid-2">
+  <figure class="shot-card"><button type="button" class="shot-btn" data-full="../assets/screenshots/wlmm-intelligence-hub.webp" data-caption="Intelligence Hub — Composite 0–100 risk score, 15m correlated attack chains, anomalies, decoded payloads & SNR." aria-label="View full-size screenshot: Intelligence Hub"><img src="../assets/screenshots/wlmm-intelligence-hub.webp" alt="WLMM EventPrism Intelligence Hub showing risk score, correlated 15-minute multi-stage MITRE attack chain, prioritized recommendations, anomalies, and decoded obfuscated payloads." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Intelligence Hub</strong><span>Composite 0–100 risk score, 15m correlated attack chains, anomalies, decoded payloads & SNR.</span></figcaption></figure>
+  <figure class="shot-card"><button type="button" class="shot-btn" data-full="../assets/screenshots/wlmm-threat-detection.webp" data-caption="Threat & Anomaly Detection — Triggered SOC/DFIR alerts with triage dropdowns and all 159 built-in MITRE ATT&CK rules." aria-label="View full-size screenshot: Threat & Anomaly Detection"><img src="../assets/screenshots/wlmm-threat-detection.webp" alt="WLMM EventPrism Threat & Anomaly Detection screen displaying triggered Critical and Medium alerts above the armed catalog of 159 built-in MITRE ATT&CK rules (WLMM-001 through WLMM-008 visible)." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Threat & Anomaly Detection</strong><span>Triggered SOC/DFIR alerts with triage dropdowns and all 159 built-in MITRE ATT&CK rules.</span></figcaption></figure>
+</div>
 <h2>Quick PowerShell Triage Check</h2>
 <pre><code>Get-WinEvent -FilterHashtable @{LogName='Security'; Id=1102,4719,4720,4732} -MaxEvents 30 |
   Select-Object TimeCreated, Id, LevelDisplayName, @{N='Msg';E={$_.Message.Split("`n")[0]}} |
@@ -244,11 +249,11 @@ bcdedit /set {default} recoveryenabled no</code></pre>
         <a href="../features.html#corpus">Sigma / Hayabusa</a> ·
         <a href="../features.html#geoip">GeoIP Map &amp; 249 Flags</a> ·
         <a href="../features.html#intel">Welford Anomaly</a> ·
-        <a href="../features.html#dfir">DFIR &amp; FIM</a>
+        <a href="../features.html#dfir">DFIR &amp; FIM</a> · <a href="../event-ids/">Event IDs (638)</a> · <a href="../rules/">WLMM Rules (159)</a> · <a href="../lolbas/">LOLBAS (259)</a>
       </div>
       <div class="footer-grid">
         <div>
-          <a class="brand" href="../index.html" style="margin-bottom:12px;">
+          <a class="brand" href="/" style="margin-bottom:12px;">
             <img src="../assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
             <span class="brand-text"><span class="brand-name">WLMM</span><span class="brand-sub">EventPrism</span></span>
           </a>
@@ -293,7 +298,7 @@ bcdedit /set {default} recoveryenabled no</code></pre>
       </div>
       <div class="footer-bottom">
         <div class="footer-legal">
-          <a href="../index.html">Home</a> ·
+          <a href="/">Home</a> ·
           <a href="../privacy-policy.html">Privacy Policy</a> ·
           <a href="../terms.html">Terms</a> ·
           <a href="../cookies.html">Cookies</a> ·
