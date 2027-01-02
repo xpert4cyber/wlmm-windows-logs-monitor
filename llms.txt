@@ -5,7 +5,7 @@
 Disambiguation: WLMM EventPrism is unrelated to Microsoft Windows Live Movie Maker and unrelated to event management companies or mobile apps named EventPrism.
 
 ## Core Pages
-- [Home](https://wlmm.org/): Product overview, benchmarks, architecture, FAQ, and downloads.
+- [Home](https://wlmm.org/): Product overview, tutorial walkthrough, 12 real v2.0.0 UI screenshots (`/#screenshots`), benchmarks, architecture, FAQ, and downloads.
 - [Features](https://wlmm.org/features.html): OS-drive scanner, Enterprise Telemetry Engine v5.0, 159 built-in MITRE rules, 14,012 external Sigma/Hayabusa/Elastic/Splunk/Sentinel rules, 9 offline GeoIP MMDBs, 249 ISO flags, 16 languages + RTL.
 - [Download v2.0.0](https://wlmm.org/download.html): Windows x64 and ARM64 release links and SHA-256 checksums.
 - [Knowledge Base](https://wlmm.org/knowledge-base.html): Client-side searchable index of 5,217 defensive records (incl. 638 Windows Event IDs with OSSEM-DD fields & auditpol GUIDs) plus 52 threat-intelligence sources (JSON datasets under /data/).
@@ -29,3 +29,13 @@ Disambiguation: WLMM EventPrism is unrelated to Microsoft Windows Live Movie Mak
 - Releases (v2.0.0): https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases
 - Security Policy: https://github.com/xpert4cyber/wlmm-windows-logs-monitor/blob/main/SECURITY.md
 - License: MIT
+
+## Static Reference Encyclopedias (1,056 Individual Pages)
+- [Windows Event IDs Reference (638 IDs)](https://wlmm.org/event-ids/): OSSEM-DD field tables, canonical locale-safe auditpol GUIDs, PowerShell queries, MITRE ATT&CK mappings & WLMM rules.
+- [WLMM Detection Rules (159 Built-In Rules)](https://wlmm.org/rules/): WLMM-001 through WLMM-159 native offline MITRE ATT&CK rules with indicators, Event IDs & remediation playbooks.
+- [LOLBAS Binary Detection Reference (259 Entries)](https://wlmm.org/lolbas/): Defensive detection reference with PowerShell hunts, Sigma rule skeletons & tuning notes.
+
+## XML Sitemap & AI Discovery
+- Sitemap Index (1,080 indexable URLs): https://wlmm.org/sitemap.xml (`sitemap-core.xml`, `sitemap-event-ids.xml`, `sitemap-rules.xml`, `sitemap-lolbas.xml`)
+- AI Resource Catalog: https://wlmm.org/.well-known/ai-catalog.json
+- Live UI Screenshots Gallery (12 1600x900 WebP captures): https://wlmm.org/#screenshots

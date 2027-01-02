@@ -169,4 +169,64 @@
       frame.appendChild(iframe);
     });
   });
+
+  // 9. Full-Resolution Screenshot Lightbox (Esc, Click-Outside, Arrow Keys)
+  const shotBtns = Array.from(document.querySelectorAll(".shot-btn[data-full]"));
+  if (shotBtns.length) {
+    const overlay = document.createElement("div");
+    overlay.className = "lb-overlay";
+    overlay.setAttribute("role", "dialog");
+    overlay.setAttribute("aria-modal", "true");
+    overlay.setAttribute("aria-label", "Screenshot preview");
+    overlay.innerHTML = `
+      <div class="lb-bar">
+        <div><span class="lb-title"></span><span class="lb-count"></span></div>
+        <button type="button" class="lb-close" aria-label="Close preview">✕</button>
+      </div>
+      <div class="lb-stage">
+        <button type="button" class="lb-nav lb-prev" aria-label="Previous screenshot">‹</button>
+        <img class="lb-img" alt="" />
+        <button type="button" class="lb-nav lb-next" aria-label="Next screenshot">›</button>
+      </div>`;
+    document.body.appendChild(overlay);
+    const lbImg = overlay.querySelector(".lb-img");
+    const lbTitle = overlay.querySelector(".lb-title");
+    const lbCount = overlay.querySelector(".lb-count");
+    const lbPrev = overlay.querySelector(".lb-prev");
+    const lbNext = overlay.querySelector(".lb-next");
+    const lbClose = overlay.querySelector(".lb-close");
+    let idx = 0;
+
+    function show(i) {
+      idx = (i + shotBtns.length) % shotBtns.length;
+      const b = shotBtns[idx];
+      lbImg.src = b.getAttribute("data-full") || "";
+      lbImg.alt = b.querySelector("img")?.alt || "WLMM EventPrism screenshot";
+      lbTitle.textContent = b.getAttribute("data-caption") || "";
+      lbCount.textContent = `${idx + 1} / ${shotBtns.length}`;
+      lbPrev.style.display = shotBtns.length > 1 ? "" : "none";
+      lbNext.style.display = shotBtns.length > 1 ? "" : "none";
+    }
+    function open(i) {
+      show(i);
+      overlay.classList.add("open");
+      document.body.style.overflow = "hidden";
+      lbClose.focus();
+    }
+    function close() {
+      overlay.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+    shotBtns.forEach((b, i) => b.addEventListener("click", () => open(i)));
+    lbClose.addEventListener("click", close);
+    lbPrev.addEventListener("click", () => show(idx - 1));
+    lbNext.addEventListener("click", () => show(idx + 1));
+    overlay.addEventListener("click", (e) => { if (e.target === overlay || e.target.classList.contains("lb-stage")) close(); });
+    document.addEventListener("keydown", (e) => {
+      if (!overlay.classList.contains("open")) return;
+      if (e.key === "Escape") close();
+      else if (e.key === "ArrowLeft") show(idx - 1);
+      else if (e.key === "ArrowRight") show(idx + 1);
+    });
+  }
 })();

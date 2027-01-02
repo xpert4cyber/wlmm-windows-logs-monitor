@@ -73,6 +73,92 @@
       "license": "https://opensource.org/licenses/MIT",
       "url": "https://wlmm.org/",
       "image": "https://wlmm.org/assets/og-image.png",
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "url": "https://wlmm.org/assets/screenshots/wlmm-live-dashboard.webp",
+          "caption": "Live Dashboard — LIVE monitoring orb, 6 KPI tiles, EPS sparkline and severity donut across 3,648 sources.",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://wlmm.org/assets/screenshots/wlmm-geoip-map.webp",
+          "caption": "Network Logs & Live GeoIP Map — 9 offline MMDBs, 1.1M+ threat IOCs, Natural Earth map, country flags, Full Screen and IP lookup.",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://wlmm.org/assets/screenshots/wlmm-threat-detection.webp",
+          "caption": "Threat & Anomaly Detection — Triggered SOC/DFIR alerts with triage dropdowns and all 159 built-in MITRE ATT&CK rules.",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://wlmm.org/assets/screenshots/wlmm-intelligence-hub.webp",
+          "caption": "Intelligence Hub — Composite 0-100 risk score, 15m correlated attack chains, anomalies, decoded payloads and SNR.",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://wlmm.org/assets/screenshots/wlmm-configure-telemetry.webp",
+          "caption": "Configure & Telemetry v5.0 — DEEP SCAN orb (OS drive C:\\ only) and one-click Enterprise Telemetry Profile v5.0 with rollback.",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://wlmm.org/assets/screenshots/wlmm-dfir-hunt.webp",
+          "caption": "DFIR, Forensics & Hunt — 7-tab workbench: Autoruns, Processes, Prefetch/Amcache/SRUM, Offline EVTX, Corpus, Compliance and FIM.",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://wlmm.org/assets/screenshots/wlmm-live-events.webp",
+          "caption": "Live Events Explorer — Real-time unified event stream with Event ID filtering, CSV/JSON/JSONL/HTML export and XML inspector.",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://wlmm.org/assets/screenshots/wlmm-audit-posture.webp",
+          "caption": "Audit & Telemetry Posture — Read-only pre-change checks flagging missing Event 4688 CmdLine, 4104 SBL, 4103 and Transcription.",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://wlmm.org/assets/screenshots/wlmm-third-party-artifacts.webp",
+          "caption": "Third-Party Artifacts — OS-drive discovery across 2,432 files by category and format (EVTX, Plaintext, JSONL, ETL, W3C).",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://wlmm.org/assets/screenshots/wlmm-analytics-forensics.webp",
+          "caption": "Analytics & Forensics — EPS timeline with alert markers, Top Event IDs, Top Log Sources, Accounts and MITRE Tactics.",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://wlmm.org/assets/screenshots/wlmm-retention-exports.webp",
+          "caption": "Retention, Backups & Exports — SHA-256 exports, Forensic Case Bundle (.zip), Storage Analyzer and 685 hash-chained audit records.",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://wlmm.org/assets/screenshots/wlmm-settings-health.webp",
+          "caption": "Settings & System Health — 0.3% CPU live health, Dark/Light Glass mode, 16 languages + RTL, OS-drive scope and security checklist.",
+          "width": 1600,
+          "height": 900
+        }
+      ],
       "downloadUrl": "https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases",
       "author": {
         "@id": "https://wlmm.org/#author"
@@ -196,7 +282,7 @@
       </div>
     </div>
     <div class="container primary-inner">
-      <a class="brand" href="index.html" aria-label="WLMM EventPrism Home">
+      <a class="brand" href="/" aria-label="WLMM EventPrism Home">
         <img src="assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
         <span class="brand-text">
           <span class="brand-name">WLMM</span>
@@ -296,7 +382,7 @@
   </header>
 
   <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
-    <a href="index.html">Home</a>
+    <a href="/">Home</a>
     <a href="features.html">Features</a>
     <a href="knowledge-base.html">Knowledge Base (5,217+)</a>
     <a href="guides.html">DFIR Guides</a>
@@ -425,6 +511,33 @@
       </div>
     </section>
 
+    <!-- BAND 4.5: REAL APPLICATION SCREENSHOTS GALLERY (ALL 12 MODULES) -->
+    <section class="shot-band" id="screenshots" aria-labelledby="shots-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="shots-heading">Real Interface — Inside WLMM EventPrism v2.0.0</h2>
+          <p>Twelve unedited, high-resolution captures from the native Windows <code>.NET 10</code> desktop console. Click any screen to inspect full size.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-live-dashboard.webp" data-caption="Live Dashboard — LIVE monitoring orb, 6 KPI tiles, EPS sparkline & severity donut across 3,648 sources." aria-label="View full-size screenshot: Live Dashboard"><img src="assets/screenshots/wlmm-live-dashboard.webp" alt="WLMM EventPrism v2.0.0 Live Dashboard showing active monitoring orb, 3,648 discovered log sources, 1,216 event channels, 2,432 third-party files, live EPS rate graph, and severity donut." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Live Dashboard</strong><span>LIVE monitoring orb, 6 KPI tiles, EPS sparkline & severity donut across 3,648 sources.</span></figcaption></figure>
+          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-geoip-map.webp" data-caption="Network Logs & Live GeoIP Map — 9 offline MMDBs, 1.1M+ threat IOCs, Natural Earth map, country flags, Full Screen & IP lookup." aria-label="View full-size screenshot: Network Logs & Live GeoIP Map"><img src="assets/screenshots/wlmm-geoip-map.webp" alt="WLMM EventPrism Network Logs and Live Global Geo-Location Map displaying 803 network logs, 38 public IPs, 8 countries, 11,13,491 loaded threat IOCs, flag pins, and instant 9-DB IP lookup." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Network Logs & Live GeoIP Map</strong><span>9 offline MMDBs, 1.1M+ threat IOCs, Natural Earth map, country flags, Full Screen & IP lookup.</span></figcaption></figure>
+          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-threat-detection.webp" data-caption="Threat & Anomaly Detection — Triggered SOC/DFIR alerts with triage dropdowns and all 159 built-in MITRE ATT&CK rules." aria-label="View full-size screenshot: Threat & Anomaly Detection"><img src="assets/screenshots/wlmm-threat-detection.webp" alt="WLMM EventPrism Threat & Anomaly Detection screen displaying triggered Critical and Medium alerts above the armed catalog of 159 built-in MITRE ATT&CK rules (WLMM-001 through WLMM-008 visible)." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Threat & Anomaly Detection</strong><span>Triggered SOC/DFIR alerts with triage dropdowns and all 159 built-in MITRE ATT&CK rules.</span></figcaption></figure>
+          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-intelligence-hub.webp" data-caption="Intelligence Hub — Composite 0–100 risk score, 15m correlated attack chains, anomalies, decoded payloads & SNR." aria-label="View full-size screenshot: Intelligence Hub"><img src="assets/screenshots/wlmm-intelligence-hub.webp" alt="WLMM EventPrism Intelligence Hub showing risk score, correlated 15-minute multi-stage MITRE attack chain, prioritized recommendations, anomalies, and decoded obfuscated payloads." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Intelligence Hub</strong><span>Composite 0–100 risk score, 15m correlated attack chains, anomalies, decoded payloads & SNR.</span></figcaption></figure>
+          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-configure-telemetry.webp" data-caption="Configure & Telemetry v5.0 — DEEP SCAN orb (OS drive C:\ only) and one-click Enterprise Telemetry Profile v5.0 with rollback." aria-label="View full-size screenshot: Configure & Telemetry v5.0"><img src="assets/screenshots/wlmm-configure-telemetry.webp" alt="WLMM EventPrism Configure tab displaying OS-drive-only deep scan completion, 120 DFIR/Server channels, 50 GUID auditpol subcategories, 19 Defender ASR rules, and Sysmon 4.90 options." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Configure & Telemetry v5.0</strong><span>DEEP SCAN orb (OS drive C:\ only) and one-click Enterprise Telemetry Profile v5.0 with rollback.</span></figcaption></figure>
+          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-dfir-hunt.webp" data-caption="DFIR, Forensics & Hunt — 7-tab workbench: Autoruns, Processes, Prefetch/Amcache/SRUM, Offline EVTX, Corpus, Compliance & FIM." aria-label="View full-size screenshot: DFIR, Forensics & Hunt"><img src="assets/screenshots/wlmm-dfir-hunt.webp" alt="WLMM EventPrism DFIR, Forensics & Hunt tab listing Registry Autoruns, IFEO hijack findings, and service persistence entries alongside 7 forensic sub-tabs." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>DFIR, Forensics & Hunt</strong><span>7-tab workbench: Autoruns, Processes, Prefetch/Amcache/SRUM, Offline EVTX, Corpus, Compliance & FIM.</span></figcaption></figure>
+          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-live-events.webp" data-caption="Live Events Explorer — Real-time unified event stream with Event ID filtering, CSV/JSON/JSONL/HTML export & XML inspector." aria-label="View full-size screenshot: Live Events Explorer"><img src="assets/screenshots/wlmm-live-events.webp" alt="WLMM EventPrism Live Events Explorer showing 4,631 unified events, Event ID 4673 AuditFailure rows, quick export buttons, and live auto-update filtering." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Live Events Explorer</strong><span>Real-time unified event stream with Event ID filtering, CSV/JSON/JSONL/HTML export & XML inspector.</span></figcaption></figure>
+          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-audit-posture.webp" data-caption="Audit & Telemetry Posture — Read-only pre-change checks flagging missing Event 4688 CmdLine, 4104 SBL, 4103 & Transcription." aria-label="View full-size screenshot: Audit & Telemetry Posture"><img src="assets/screenshots/wlmm-audit-posture.webp" alt="WLMM EventPrism Audit & Telemetry Posture screen flagging missing Event ID 4688 command-line logging, PowerShell 4104 Script Block Logging, Module Logging, and Transcription gaps." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Audit & Telemetry Posture</strong><span>Read-only pre-change checks flagging missing Event 4688 CmdLine, 4104 SBL, 4103 & Transcription.</span></figcaption></figure>
+          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-third-party-artifacts.webp" data-caption="Third-Party Artifacts — OS-drive discovery across 2,432 files by category and format (EVTX, Plaintext, JSONL, ETL, W3C)." aria-label="View full-size screenshot: Third-Party Artifacts"><img src="assets/screenshots/wlmm-third-party-artifacts.webp" alt="WLMM EventPrism Third-Party Artifacts view categorizing 2,432 log files across Third-Party Apps, Core Windows, Browsers, Drivers & GPU, and Defender with EVTX/JSONL/ETL format bars." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Third-Party Artifacts</strong><span>OS-drive discovery across 2,432 files by category and format (EVTX, Plaintext, JSONL, ETL, W3C).</span></figcaption></figure>
+          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-analytics-forensics.webp" data-caption="Analytics & Forensics — EPS timeline with alert markers, Top Event IDs, Top Log Sources, Accounts & MITRE Tactics." aria-label="View full-size screenshot: Analytics & Forensics"><img src="assets/screenshots/wlmm-analytics-forensics.webp" alt="WLMM EventPrism Analytics & Forensics tab showing real-time throughput timeline, top Windows Event IDs (5156, 5158, 4673, 4688), active log sources, accounts, and MITRE ATT&CK tactic counts." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Analytics & Forensics</strong><span>EPS timeline with alert markers, Top Event IDs, Top Log Sources, Accounts & MITRE Tactics.</span></figcaption></figure>
+          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-retention-exports.webp" data-caption="Retention, Backups & Exports — SHA-256 exports, Forensic Case Bundle (.zip), Storage Analyzer & 685 hash-chained audit records." aria-label="View full-size screenshot: Retention, Backups & Exports"><img src="assets/screenshots/wlmm-retention-exports.webp" alt="WLMM EventPrism Retention, Backups & Exports screen showing verified 685 hash-chained audit records, SHA-256 backup manifest, storage analyzer, and Forensic Case (.zip) export controls." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Retention, Backups & Exports</strong><span>SHA-256 exports, Forensic Case Bundle (.zip), Storage Analyzer & 685 hash-chained audit records.</span></figcaption></figure>
+          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-settings-health.webp" data-caption="Settings & System Health — 0.3% CPU live health, Dark/Light Glass mode, 16 languages + RTL, OS-drive scope & security checklist." aria-label="View full-size screenshot: Settings & System Health"><img src="assets/screenshots/wlmm-settings-health.webp" alt="WLMM EventPrism Settings & System Health tab showing 0.3% CPU usage, 159 active watchers, Dark/Light Glass toggle, Auto/16-language selector, OS-drive-only scan notice, and architecture checklist." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Settings & System Health</strong><span>0.3% CPU live health, Dark/Light Glass mode, 16 languages + RTL, OS-drive scope & security checklist.</span></figcaption></figure>
+        </div>
+        <div style="text-align:center;margin-top:28px;">
+          <a class="btn-pill btn-pill-outline" href="features.html">Explore All Module Deep-Dives →</a>
+        </div>
+      </div>
+    </section>
+
     <!-- BAND 5: DARK FOREST-BLACK CONTRAST SECTION (#0a1816) -->
     <section class="dark-band">
       <div class="container">
@@ -520,11 +633,11 @@
         <a href="features.html#corpus">Sigma / Hayabusa</a> ·
         <a href="features.html#geoip">GeoIP Map &amp; 249 Flags</a> ·
         <a href="features.html#intel">Welford Anomaly</a> ·
-        <a href="features.html#dfir">DFIR &amp; FIM</a>
+        <a href="features.html#dfir">DFIR &amp; FIM</a> · <a href="event-ids/">Event IDs (638)</a> · <a href="rules/">WLMM Rules (159)</a> · <a href="lolbas/">LOLBAS (259)</a>
       </div>
       <div class="footer-grid">
         <div>
-          <a class="brand" href="index.html" style="margin-bottom:12px;">
+          <a class="brand" href="/" style="margin-bottom:12px;">
             <img src="assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
             <span class="brand-text"><span class="brand-name">WLMM</span><span class="brand-sub">EventPrism</span></span>
           </a>
@@ -569,7 +682,7 @@
       </div>
       <div class="footer-bottom">
         <div class="footer-legal">
-          <a href="index.html">Home</a> ·
+          <a href="/">Home</a> ·
           <a href="privacy-policy.html">Privacy Policy</a> ·
           <a href="terms.html">Terms</a> ·
           <a href="cookies.html">Cookies</a> ·
