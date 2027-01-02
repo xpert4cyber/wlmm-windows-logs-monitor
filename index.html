@@ -3,26 +3,26 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>WLMM EventPrism: Offline Windows Log Monitor &amp; DFIR</title>
-  <meta name="description" content="Free MIT-licensed offline Windows event log monitor, SIEM &amp; DFIR tool with 159 MITRE rules, 14K+ Sigma rules, GeoIP map &amp; 0 open ports." />
+  <title>WLMM Detection Rules (159 Built-In MITRE ATT&amp;CK Rules)</title>
+  <meta name="description" content="Explore all 159 native offline MITRE ATT&amp;CK rules inside WLMM EventPrism v2.0.0 (WLMM-001 to WLMM-159) with indicators, Event IDs &amp; remediation." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-  <link rel="canonical" href="https://wlmm.org/" />
-  <link rel="icon" type="image/png" href="assets/favicon.png" />
-  <link rel="shortcut icon" href="assets/favicon.ico" />
-  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://wlmm.org/rules/" />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <meta property="og:type" content="article" />
   <meta property="og:site_name" content="WLMM EventPrism" />
-  <meta property="og:title" content="WLMM EventPrism: Offline Windows Log Monitor &amp; DFIR" />
-  <meta property="og:description" content="Free MIT-licensed offline Windows event log monitor, SIEM &amp; DFIR tool with 159 MITRE rules, 14K+ Sigma rules, GeoIP map &amp; 0 open ports." />
-  <meta property="og:url" content="https://wlmm.org/" />
+  <meta property="og:title" content="WLMM Detection Rules (159 Built-In MITRE ATT&amp;CK Rules)" />
+  <meta property="og:description" content="Explore all 159 native offline MITRE ATT&amp;CK rules inside WLMM EventPrism v2.0.0 (WLMM-001 to WLMM-159) with indicators, Event IDs &amp; remediation." />
+  <meta property="og:url" content="https://wlmm.org/rules/" />
   <meta property="og:image" content="https://wlmm.org/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="WLMM EventPrism: Offline Windows Log Monitor &amp; DFIR" />
-  <meta name="twitter:description" content="Free MIT-licensed offline Windows event log monitor, SIEM &amp; DFIR tool with 159 MITRE rules, 14K+ Sigma rules, GeoIP map &amp; 0 open ports." />
+  <meta name="twitter:title" content="WLMM Detection Rules (159 Built-In MITRE ATT&amp;CK Rules)" />
+  <meta name="twitter:description" content="Explore all 159 native offline MITRE ATT&amp;CK rules inside WLMM EventPrism v2.0.0 (WLMM-001 to WLMM-159) with indicators, Event IDs &amp; remediation." />
   <meta name="twitter:image" content="https://wlmm.org/assets/og-image.png" />
   <meta name="theme-color" content="#078399" />
-  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="stylesheet" href="../assets/styles.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -31,10 +31,6 @@
       "@type": "Organization",
       "@id": "https://wlmm.org/#org",
       "name": "WLMM EventPrism — Windows Logs Management & Monitoring",
-      "alternateName": [
-        "WLMM",
-        "Windows Logs Management & Monitoring"
-      ],
       "url": "https://wlmm.org/",
       "logo": "https://wlmm.org/assets/wlmm-logo.png",
       "email": "xpert4cyber@gmail.com",
@@ -63,192 +59,19 @@
       "inLanguage": "en"
     },
     {
-      "@type": "SoftwareApplication",
-      "@id": "https://wlmm.org/#app",
-      "name": "WLMM EventPrism — Windows Logs Management & Monitoring",
-      "applicationCategory": "SecurityApplication",
-      "operatingSystem": "Windows 10, Windows 11, Windows Server 2016, Windows Server 2019, Windows Server 2022, Windows Server 2025",
-      "processorRequirements": "x64, ARM64",
-      "softwareVersion": "2.0.0",
-      "license": "https://opensource.org/licenses/MIT",
-      "url": "https://wlmm.org/",
-      "image": "https://wlmm.org/assets/og-image.png",
-      "screenshot": [
+      "@type": "BreadcrumbList",
+      "itemListElement": [
         {
-          "@type": "ImageObject",
-          "url": "https://wlmm.org/assets/screenshots/wlmm-live-dashboard.webp",
-          "caption": "Live Dashboard — LIVE monitoring orb, 6 KPI tiles, EPS sparkline and severity donut across 3,648 sources.",
-          "width": 1600,
-          "height": 900
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://wlmm.org/"
         },
         {
-          "@type": "ImageObject",
-          "url": "https://wlmm.org/assets/screenshots/wlmm-geoip-map.webp",
-          "caption": "Network Logs & Live GeoIP Map — 9 offline MMDBs, 1.1M+ threat IOCs, Natural Earth map, country flags, Full Screen and IP lookup.",
-          "width": 1600,
-          "height": 900
-        },
-        {
-          "@type": "ImageObject",
-          "url": "https://wlmm.org/assets/screenshots/wlmm-threat-detection.webp",
-          "caption": "Threat & Anomaly Detection — Triggered SOC/DFIR alerts with triage dropdowns and all 159 built-in MITRE ATT&CK rules.",
-          "width": 1600,
-          "height": 900
-        },
-        {
-          "@type": "ImageObject",
-          "url": "https://wlmm.org/assets/screenshots/wlmm-intelligence-hub.webp",
-          "caption": "Intelligence Hub — Composite 0-100 risk score, 15m correlated attack chains, anomalies, decoded payloads and SNR.",
-          "width": 1600,
-          "height": 900
-        },
-        {
-          "@type": "ImageObject",
-          "url": "https://wlmm.org/assets/screenshots/wlmm-configure-telemetry.webp",
-          "caption": "Configure & Telemetry v5.0 — DEEP SCAN orb (OS drive C:\\ only) and one-click Enterprise Telemetry Profile v5.0 with rollback.",
-          "width": 1600,
-          "height": 900
-        },
-        {
-          "@type": "ImageObject",
-          "url": "https://wlmm.org/assets/screenshots/wlmm-dfir-hunt.webp",
-          "caption": "DFIR, Forensics & Hunt — 7-tab workbench: Autoruns, Processes, Prefetch/Amcache/SRUM, Offline EVTX, Corpus, Compliance and FIM.",
-          "width": 1600,
-          "height": 900
-        },
-        {
-          "@type": "ImageObject",
-          "url": "https://wlmm.org/assets/screenshots/wlmm-live-events.webp",
-          "caption": "Live Events Explorer — Real-time unified event stream with Event ID filtering, CSV/JSON/JSONL/HTML export and XML inspector.",
-          "width": 1600,
-          "height": 900
-        },
-        {
-          "@type": "ImageObject",
-          "url": "https://wlmm.org/assets/screenshots/wlmm-audit-posture.webp",
-          "caption": "Audit & Telemetry Posture — Read-only pre-change checks flagging missing Event 4688 CmdLine, 4104 SBL, 4103 and Transcription.",
-          "width": 1600,
-          "height": 900
-        },
-        {
-          "@type": "ImageObject",
-          "url": "https://wlmm.org/assets/screenshots/wlmm-third-party-artifacts.webp",
-          "caption": "Third-Party Artifacts — OS-drive discovery across 2,432 files by category and format (EVTX, Plaintext, JSONL, ETL, W3C).",
-          "width": 1600,
-          "height": 900
-        },
-        {
-          "@type": "ImageObject",
-          "url": "https://wlmm.org/assets/screenshots/wlmm-analytics-forensics.webp",
-          "caption": "Analytics & Forensics — EPS timeline with alert markers, Top Event IDs, Top Log Sources, Accounts and MITRE Tactics.",
-          "width": 1600,
-          "height": 900
-        },
-        {
-          "@type": "ImageObject",
-          "url": "https://wlmm.org/assets/screenshots/wlmm-retention-exports.webp",
-          "caption": "Retention, Backups & Exports — SHA-256 exports, Forensic Case Bundle (.zip), Storage Analyzer and 685 hash-chained audit records.",
-          "width": 1600,
-          "height": 900
-        },
-        {
-          "@type": "ImageObject",
-          "url": "https://wlmm.org/assets/screenshots/wlmm-settings-health.webp",
-          "caption": "Settings & System Health — 0.3% CPU live health, Dark/Light Glass mode, 16 languages + RTL, OS-drive scope and security checklist.",
-          "width": 1600,
-          "height": 900
-        }
-      ],
-      "downloadUrl": "https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases",
-      "author": {
-        "@id": "https://wlmm.org/#author"
-      },
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "featureList": [
-        "OS-drive Windows event log scanning",
-        "159 built-in MITRE ATT&CK rules",
-        "14,012 external Sigma, Hayabusa, Elastic, Splunk, and Sentinel rules",
-        "Offline GeoIP mapping with 9 MMDBs and 249 ISO 3166-1 flags",
-        "16 UI languages with automatic RTL mirroring",
-        "Zero open network ports"
-      ],
-      "description": "Free, MIT-licensed offline Windows event log manager, SIEM, SOC & DFIR monitor with zero open ports."
-    },
-    {
-      "@type": "VideoObject",
-      "@id": "https://wlmm.org/#tutorial-video",
-      "name": "WLMM: Free Offline Windows SIEM & DFIR Log Monitor (No Open Ports)",
-      "description": "Features walkthrough of WLMM EventPrism (Windows Logs Management & Monitoring), a free, MIT-licensed offline Windows event log manager, SIEM, SOC & DFIR monitor with zero open ports.",
-      "thumbnailUrl": [
-        "https://wlmm.org/assets/wlmm-tutorial-thumb.webp",
-        "https://i.ytimg.com/vi/cAGxWKvksA8/maxresdefault.jpg"
-      ],
-      "uploadDate": "2026-12-29T12:14:29-08:00",
-      "duration": "PT13M29S",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/cAGxWKvksA8",
-      "contentUrl": "https://youtu.be/cAGxWKvksA8",
-      "publisher": {
-        "@type": "Organization",
-        "name": "Tutorials4Cyber",
-        "url": "https://www.youtube.com/@Tutorials4Cyber"
-      },
-      "isAccessibleForFree": true
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://wlmm.org/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is WLMM EventPrism and how is it different from Event Viewer?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "WLMM (Windows Logs Management & Monitoring) is a free, MIT-licensed native desktop monitor that replaces slow Event Viewer filtering with parallel OS-drive discovery, 159 built-in MITRE ATT&CK rules, 14,012 external Sigma/Hayabusa/Elastic/Splunk/Sentinel rules, 1.1M+ threat IOCs, live GeoIP mapping, and 1-click Forensic Case Bundles."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does WLMM require internet access or open any network ports?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. It runs 100% locally and in-process with zero open TCP or localhost ports and zero telemetry uploads. Optional outbound HTTPS is used only if you trigger the opt-in Microsoft-signed Sysmon download (TLS 1.2+/1.3, WinVerifyTrust, 20 MB streaming cap)."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which Windows versions and architectures are supported?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Windows 10, Windows 11, and Windows Server 2016, 2019, 2022, and 2025 on both x64 and ARM64. Self-contained ZIPs bundle the .NET 10 runtime."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does Windows SmartScreen warn on first launch?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Public v2.0.0 binaries are currently unsigned (no paid OV/EV Authenticode certificate yet). Verify published SHA-256 checksums on our Download page or build directly from source."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is WLMM EventPrism related to Windows Live Movie Maker or EventPrism apps?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. WLMM EventPrism (wlmm.org) stands for Windows Logs Management & Monitoring—a free, MIT-licensed cybersecurity, SIEM, and DFIR desktop tool built by Xpert4Cyber. It has no affiliation with Microsoft Windows Live Movie Maker or event-planning services and mobile apps named EventPrism."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is WLMM free for personal and commercial SOC use?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — released under the permissive MIT License for free personal, educational, DFIR, and commercial use."
-          }
+          "@type": "ListItem",
+          "position": 2,
+          "name": "WLMM Rules",
+          "item": "https://wlmm.org/rules/"
         }
       ]
     }
@@ -270,20 +93,19 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
+<header class="site-header">
     <div class="utility-bar">
       <div class="container utility-inner">
         <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases" target="_blank" rel="noopener noreferrer">Release v2.0.0</a>
-        <a href="guides.html">DFIR Guides</a>
+        <a href="../guides.html">DFIR Guides</a>
         <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor" target="_blank" rel="noopener noreferrer">GitHub Source</a>
         <span class="utility-sep"></span>
-        <a href="knowledge-base.html" aria-label="Search Threat Knowledge Base">⌕ Search KB</a>
+        <a href="../knowledge-base.html" aria-label="Search Threat Knowledge Base">⌕ Search KB</a>
       </div>
     </div>
     <div class="container primary-inner">
       <a class="brand" href="/" aria-label="WLMM EventPrism Home">
-        <img src="assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
+        <img src="../assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
         <span class="brand-text">
           <span class="brand-name">WLMM</span>
           <span class="brand-sub">EventPrism</span>
@@ -297,348 +119,144 @@
             <div class="mega-grid-4">
               <div class="mega-col">
                 <h5>Monitoring &amp; Telemetry</h5>
-                <a class="mega-link" href="features.html#dashboard"><span class="mega-ico">◉</span>Live SOC Dashboard</a>
-                <a class="mega-link" href="features.html#scanner"><span class="mega-ico">⊞</span>OS-Drive Scanner <span class="pill-tag">WIN</span></a>
-                <a class="mega-link" href="features.html#telemetry"><span class="mega-ico">🛡</span>Telemetry Engine v5.0</a>
-                <a class="mega-link" href="features.html#events"><span class="mega-ico">≡</span>Live Events &amp; Inspector</a>
+                <a class="mega-link" href="../features.html#dashboard"><span class="mega-ico">◉</span>Live SOC Dashboard</a>
+                <a class="mega-link" href="../features.html#scanner"><span class="mega-ico">⊞</span>OS-Drive Scanner <span class="pill-tag">WIN</span></a>
+                <a class="mega-link" href="../features.html#telemetry"><span class="mega-ico">🛡</span>Telemetry Engine v5.0</a>
+                <a class="mega-link" href="../features.html#events"><span class="mega-ico">≡</span>Live Events &amp; Inspector</a>
               </div>
               <div class="mega-col">
                 <h5>Detection &amp; Intel</h5>
-                <a class="mega-link" href="features.html#corpus"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
-                <a class="mega-link" href="features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
-                <a class="mega-link" href="features.html#intel"><span class="mega-ico">∿</span>Welford Intelligence Hub</a>
-                <a class="mega-link" href="knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
+                <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">⌘</span>159 MITRE Rules</a>
+                <a class="mega-link" href="../features.html#corpus"><span class="mega-ico">✦</span>14,012 Sigma / Hayabusa</a>
+                <a class="mega-link" href="../features.html#intel"><span class="mega-ico">∿</span>Welford Intelligence Hub</a>
+                <a class="mega-link" href="../knowledge-base.html"><span class="mega-ico">!</span>1,870 CISA KEV CVEs</a>
               </div>
               <div class="mega-col">
                 <h5>Network &amp; Global</h5>
-                <a class="mega-link" href="features.html#geoip"><span class="mega-ico">◎</span>Live GeoIP World Map <span class="pill-tag">OFFLINE</span></a>
-                <a class="mega-link" href="features.html#artifacts"><span class="mega-ico">▤</span>Third-Party Artifacts</a>
-                <a class="mega-link" href="features.html#global"><span class="mega-ico">文</span>16 Languages + RTL</a>
-                <a class="mega-link" href="features.html#analytics"><span class="mega-ico">▮</span>Analytics &amp; Governor</a>
+                <a class="mega-link" href="../features.html#geoip"><span class="mega-ico">◎</span>Live GeoIP World Map <span class="pill-tag">OFFLINE</span></a>
+                <a class="mega-link" href="../features.html#artifacts"><span class="mega-ico">▤</span>Third-Party Artifacts</a>
+                <a class="mega-link" href="../features.html#global"><span class="mega-ico">文</span>16 Languages + RTL</a>
+                <a class="mega-link" href="../features.html#analytics"><span class="mega-ico">▮</span>Analytics &amp; Governor</a>
               </div>
               <div class="mega-col">
                 <h5>DFIR &amp; Governance</h5>
-                <a class="mega-link" href="features.html#dfir"><span class="mega-ico">⌕</span>Offline EVTX Hunt</a>
-                <a class="mega-link" href="features.html#posture"><span class="mega-ico">✓</span>6-Framework Compliance</a>
-                <a class="mega-link" href="features.html#posture"><span class="mega-ico">⌑</span>SHA-256 FIM &amp; Audit</a>
-                <a class="mega-link" href="features.html#retention"><span class="mega-ico">◫</span>Retention &amp; Case ZIP</a>
+                <a class="mega-link" href="../features.html#dfir"><span class="mega-ico">⌕</span>Offline EVTX Hunt</a>
+                <a class="mega-link" href="../features.html#posture"><span class="mega-ico">✓</span>6-Framework Compliance</a>
+                <a class="mega-link" href="../features.html#posture"><span class="mega-ico">⌑</span>SHA-256 FIM &amp; Audit</a>
+                <a class="mega-link" href="../features.html#retention"><span class="mega-ico">◫</span>Retention &amp; Case ZIP</a>
               </div>
             </div>
             <div class="mega-footer">
-              <a href="features.html">All Features →</a>
-              <a href="download.html">Download v2.0.0 →</a>
-              <a href="compare.html">Compare Alternatives →</a>
+              <a href="../features.html">All Features →</a>
+              <a href="../download.html">Download v2.0.0 →</a>
+              <a href="../compare.html">Compare Alternatives →</a>
             </div>
           </div>
         </div>
 
-        <a class="nav-link" href="knowledge-base.html">Knowledge Base</a>
+        <a class="nav-link" href="../knowledge-base.html">Knowledge Base</a>
 
         <div class="nav-item" data-mega>
           <button type="button" class="nav-trigger" aria-expanded="false">Resources <span class="chev">▾</span></button>
           <div class="mega-panel" role="region" aria-label="Resources menu">
             <div class="mega-split">
               <div class="mega-rail">
-                <a class="rail-card" href="guides.html"><strong>DFIR Playbooks →</strong><span>8 practical Windows logging &amp; IR guides</span></a>
-                <a class="rail-card" href="knowledge-base.html"><strong>Threat Knowledge Base →</strong><span>Search 5,217+ verified JSON records</span></a>
-                <a class="rail-card" href="docs.html"><strong>Documentation →</strong><span>Quick Start, CLI self-test &amp; rollback</span></a>
+                <a class="rail-card" href="../guides.html"><strong>DFIR Playbooks →</strong><span>8 practical Windows logging &amp; IR guides</span></a>
+                <a class="rail-card" href="../knowledge-base.html"><strong>Threat Knowledge Base →</strong><span>Search 5,217+ verified JSON records</span></a>
+                <a class="rail-card" href="../docs.html"><strong>Documentation →</strong><span>Quick Start, CLI self-test &amp; rollback</span></a>
               </div>
               <div class="mega-right-grid">
                 <div class="mega-col">
                   <h5>Core Windows Logs</h5>
-                  <a class="mega-link" href="guides/windows-event-id-4688-command-line.html">Event ID 4688 CmdLine</a>
-                  <a class="mega-link" href="guides/powershell-script-block-logging-4104.html">PowerShell Event 4104</a>
-                  <a class="mega-link" href="guides/detecting-kerberoasting-event-4769.html">Kerberoasting 4769</a>
+                  <a class="mega-link" href="../guides/windows-event-id-4688-command-line.html">Event ID 4688 CmdLine</a>
+                  <a class="mega-link" href="../guides/powershell-script-block-logging-4104.html">PowerShell Event 4104</a>
+                  <a class="mega-link" href="../guides/detecting-kerberoasting-event-4769.html">Kerberoasting 4769</a>
                 </div>
                 <div class="mega-col">
                   <h5>Hardening &amp; Defense</h5>
-                  <a class="mega-link" href="guides/windows-maximum-logging-auditpol.html">GUID Auditpol Guide</a>
-                  <a class="mega-link" href="guides/sysmon-windows-deployment-guide.html">Sysmon 4.90 Setup</a>
-                  <a class="mega-link" href="guides/ransomware-early-warning-windows-logs.html">Ransomware Signals</a>
+                  <a class="mega-link" href="../guides/windows-maximum-logging-auditpol.html">GUID Auditpol Guide</a>
+                  <a class="mega-link" href="../guides/sysmon-windows-deployment-guide.html">Sysmon 4.90 Setup</a>
+                  <a class="mega-link" href="../guides/ransomware-early-warning-windows-logs.html">Ransomware Signals</a>
                 </div>
                 <div class="mega-col">
                   <h5>Triage &amp; Trust</h5>
-                  <a class="mega-link" href="guides/offline-evtx-dfir-triage-checklist.html">Offline EVTX Checklist</a>
-                  <a class="mega-link" href="guides/living-off-the-land-lolbas-detection.html">LOLBAS &amp; HijackLibs</a>
-                  <a class="mega-link" href="about.html">About Xpert4Cyber</a>
+                  <a class="mega-link" href="../guides/offline-evtx-dfir-triage-checklist.html">Offline EVTX Checklist</a>
+                  <a class="mega-link" href="../guides/living-off-the-land-lolbas-detection.html">LOLBAS &amp; HijackLibs</a>
+                  <a class="mega-link" href="../about.html">About Xpert4Cyber</a>
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        <a class="nav-link" href="compare.html">Compare</a>
-        <a class="nav-link" href="docs.html">Docs</a>
-        <a class="nav-link" href="about.html">About</a>
-        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link" href="../compare.html">Compare</a>
+        <a class="nav-link" href="../docs.html">Docs</a>
+        <a class="nav-link" href="../about.html">About</a>
+        <a class="nav-link" href="../contact.html">Contact</a>
       </nav>
 
       <div class="header-ctas">
         <a class="hdr-donate" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate</a>
-        <a class="hdr-cta" href="download.html">Download Free</a>
+        <a class="hdr-cta" href="../download.html">Download Free</a>
         <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
       </div>
     </div>
   </header>
-
-  <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
+<div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
     <a href="/">Home</a>
-    <a href="features.html">Features</a>
-    <a href="knowledge-base.html">Knowledge Base (5,217+)</a>
-    <a href="guides.html">DFIR Guides</a>
-    <a href="compare.html">Compare Alternatives</a>
-    <a href="docs.html">Docs &amp; CLI</a>
-    <a href="about.html">About Xpert4Cyber</a>
-    <a href="contact.html">Contact</a>
-    <a href="download.html" style="color:var(--green);font-weight:800;">⬇ Download v2.0.0 Free</a>
+    <a href="../features.html">Features</a>
+    <a href="../knowledge-base.html">Knowledge Base (5,217+)</a>
+    <a href="../guides.html">DFIR Guides</a>
+    <a href="../compare.html">Compare Alternatives</a>
+    <a href="../docs.html">Docs &amp; CLI</a>
+    <a href="../about.html">About Xpert4Cyber</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../download.html" style="color:var(--green);font-weight:800;">⬇ Download v2.0.0 Free</a>
     <a href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer" style="color:var(--green-dark);font-weight:800;">♥ Donate via PayPal</a>
   </div>
-
   <main id="main">
-    <!-- BAND 1: PASTEL MESH HERO + FLOATING DASHBOARD MOCKUP + ECOSYSTEM MARQUEE -->
-    <section class="hero-mesh">
+    <section class="page-hero">
       <div class="container">
-        <div class="hero-grid">
-          <div class="hero">
-            <div class="hero-eyebrow"><span class="dot-pulse"></span> FREE · MIT OPEN SOURCE · v2.0.0 · ZERO OPEN PORTS</div>
-            <h1><span class="grad-lime">Offline-first</span> Windows log monitoring &amp; DFIR</h1>
-            <p class="hero-sub"><strong>WLMM EventPrism</strong> (Windows Logs Management &amp; Monitoring) unifies OS-drive event log scanning, 159 built-in MITRE ATT&amp;CK rules, 14,012 external Sigma/Hayabusa rules, 1.1M+ threat IOCs, and live GeoIP mapping in one native Windows app—with zero cloud uploads.</p>
-            <div class="hero-ctas">
-              <a class="btn-pill btn-pill-green" href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases" target="_blank" rel="noopener noreferrer">Download WLMM v2.0.0 — Free</a>
-              <a class="btn-pill btn-pill-outline" href="knowledge-base.html">Explore 5,217+ Records →</a>
-            </div>
-            <div class="hero-meta">
-              <span>✓ Windows 10 / 11 &amp; Server</span>
-              <span>✓ x64 &amp; ARM64</span>
-              <span>✓ 16 Languages + RTL</span>
-              <span>✓ 282/282 Verified Checks</span>
-            </div>
-          </div>
-          <div>
-            <img src="assets/hero-visual.svg" alt="WLMM EventPrism live monitoring console with offline status, EPS chart, telemetry tile grid and CISA KEV tracking" width="660" height="470"  fetchpriority="high" />
-          </div>
-        </div>
-      </div>
-      <div class="trust-strip">
-        <div class="trust-label">Powered Offline by Trusted Open-Source Security Intelligence</div>
-        <div class="marquee" aria-label="Integrated open-source security projects">
-          <div class="marquee-track"><span class="mq-item">MITRE ATT&CK</span><span class="mq-item">SigmaHQ</span><span class="mq-item">Hayabusa</span><span class="mq-item">Elastic Rules</span><span class="mq-item">Splunk Content</span><span class="mq-item">Azure Sentinel</span><span class="mq-item">Sysmon 4.90</span><span class="mq-item">CISA KEV</span><span class="mq-item">LOLBAS</span><span class="mq-item">LOLDrivers</span><span class="mq-item">LOLRMM</span><span class="mq-item">HijackLibs</span><span class="mq-item">Spamhaus DROP</span><span class="mq-item">Abuse.ch Feodo</span><span class="mq-item">FireHOL L1</span><span class="mq-item">Hagezi TIF</span><span class="mq-item">MaxMind GeoLite2</span><span class="mq-item">Natural Earth</span><span class="mq-item">MITRE ATT&CK</span><span class="mq-item">SigmaHQ</span><span class="mq-item">Hayabusa</span><span class="mq-item">Elastic Rules</span><span class="mq-item">Splunk Content</span><span class="mq-item">Azure Sentinel</span><span class="mq-item">Sysmon 4.90</span><span class="mq-item">CISA KEV</span><span class="mq-item">LOLBAS</span><span class="mq-item">LOLDrivers</span><span class="mq-item">LOLRMM</span><span class="mq-item">HijackLibs</span><span class="mq-item">Spamhaus DROP</span><span class="mq-item">Abuse.ch Feodo</span><span class="mq-item">FireHOL L1</span><span class="mq-item">Hagezi TIF</span><span class="mq-item">MaxMind GeoLite2</span><span class="mq-item">Natural Earth</span></div>
-        </div>
+        <div class="breadcrumb"><a href="/">Home</a> / <span>WLMM Detection Rules</span></div>
+        <h1>WLMM Built-In MITRE ATT&amp;CK Rules (159 Rules)</h1>
+        <p style="color:var(--muted);max-width:74ch;">Every native offline rule shipped inside <strong>WLMM EventPrism v2.0.0</strong> (<code>WLMM-001</code>–<code>WLMM-159</code>), grouped by MITRE ATT&amp;CK tactic with exact indicators, linked Event IDs, and remediation playbooks.</p>
       </div>
     </section>
-
-    <!-- BAND 1.5: TUTORIAL VIDEO WALKTHROUGH (Privacy-Enhanced Click-to-Load Facade) -->
-    <section class="video-band" id="tutorial" aria-labelledby="tutorial-heading">
-      <div class="container">
-        <div class="section-head">
-          <h2 id="tutorial-heading">Watch WLMM EventPrism in Action</h2>
-          <p>Explore WLMM EventPrism's features end to end—from OS-drive scanning and offline threat detection to GeoIP tracking, DFIR hunting, and compliance with zero open ports.</p>
-        </div>
-        <div class="video-shell">
-          <div class="video-frame" data-yt-id="cAGxWKvksA8" data-yt-title="WLMM: Free Offline Windows SIEM &amp; DFIR Log Monitor (No Open Ports)">
-            <button type="button" class="video-facade" aria-label="Play tutorial video: WLMM: Free Offline Windows SIEM &amp; DFIR Log Monitor (No Open Ports)">
-              <img src="assets/wlmm-tutorial-thumb.webp" alt="WLMM EventPrism tutorial video thumbnail: Free Offline Windows SIEM and DFIR Log Monitor with no open ports" width="1280" height="720" loading="lazy" decoding="async" />
-              <span class="video-scrim" aria-hidden="true"></span>
-              <span class="video-play" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="30" height="30"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.8-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>
-              </span>
-            </button>
-          </div>
-          <div class="video-meta">
-            <span>Privacy-enhanced embed (<code>youtube-nocookie.com</code>) — loads only when you click play.</span>
-            <a href="https://youtu.be/cAGxWKvksA8" target="_blank" rel="noopener noreferrer">Watch on YouTube (@Tutorials4Cyber) ↗</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- BAND 2: 5x2 HAIRLINE BENTO PILLAR GRID -->
     <section class="section">
       <div class="container">
-        <div class="section-head">
-          <h2>All-in-One Windows Security Monitoring</h2>
-          <p>Ten core defense modules inside a single self-contained <code>.NET 10</code> desktop console—no servers, no agents, no browser tabs.</p>
+        <div class="ref-filter-bar">
+          <input id="hubFilter" type="search" placeholder="Filter 159 WLMM rules by ID, tactic, Event ID, or MITRE technique (e.g. WLMM-001, 4769, LSASS)…" aria-label="Filter WLMM rules" />
+          <a class="btn-sm green" href="../knowledge-base.html?tab=rules">Interactive KB Search ↗</a>
         </div>
-        <div class="bento-10">
-          <a class="bento-tile featured" href="features.html#scanner"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6M8 9h2"/></svg><h3>OS-Drive Event Log Monitoring</h3><span class="bento-arr">→</span></a>
-          <a class="bento-tile" href="guides/sysmon-windows-deployment-guide.html"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><h3>Sysmon 4.90 Telemetry</h3><span class="bento-arr">→</span></a>
-          <a class="bento-tile" href="features.html#telemetry"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg><h3>Enterprise Auditpol v5.0</h3><span class="bento-arr">→</span></a>
-          <a class="bento-tile" href="knowledge-base.html"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg><h3>159 MITRE ATT&amp;CK Rules</h3><span class="bento-arr">→</span></a>
-          <a class="bento-tile" href="features.html#corpus"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><h3>Sigma &amp; Hayabusa Hunt</h3><span class="bento-arr">→</span></a>
-          <a class="bento-tile" href="features.html#geoip"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><h3>Live Global GeoIP Map</h3><span class="bento-arr">→</span></a>
-          <a class="bento-tile" href="features.html#corpus"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 12 19 5"/><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg><h3>1.1M+ Threat IOC Engine</h3><span class="bento-arr">→</span></a>
-          <a class="bento-tile" href="features.html#intel"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><h3>Welford Anomaly Hub</h3><span class="bento-arr">→</span></a>
-          <a class="bento-tile" href="features.html#dfir"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg><h3>DFIR &amp; Case Bundles</h3><span class="bento-arr">→</span></a>
-          <a class="bento-tile" href="features.html#dfir"><svg class="bento-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m8 12 3 3 5-6"/></svg><h3>SHA-256 FIM &amp; Compliance</h3><span class="bento-arr">→</span></a>
-        </div>
+        <section style="margin-top:34px;"><h2>Defense Evasion (31)</h2><div class="ref-hub-grid"><a class="ref-hub-card" data-q="wlmm-001 audit log cleared (security) defense evasion t1070.001 event id 1102" href="wlmm-001.html"><strong>WLMM-001 · Critical</strong><span>Audit Log Cleared (Security)</span><small>T1070.001 · Event ID 1102</small></a><a class="ref-hub-card" data-q="wlmm-002 system/channel event log cleared defense evasion t1070.001 event id 104" href="wlmm-002.html"><strong>WLMM-002 · High</strong><span>System/Channel Event Log Cleared</span><small>T1070.001 · Event ID 104</small></a><a class="ref-hub-card" data-q="wlmm-007 lolbin abuse (certutil / mshta / regsvr32 / rundll32) defense evasion t1218 event 4688 / sysmon 1" href="wlmm-007.html"><strong>WLMM-007 · High</strong><span>LOLBin Abuse (Certutil / Mshta / Regsvr32 / Rundll32)</span><small>T1218 · Event 4688 / Sysmon 1</small></a><a class="ref-hub-card" data-q="wlmm-013 audit policy changed defense evasion t1562.002 event id 4719" href="wlmm-013.html"><strong>WLMM-013 · High</strong><span>Audit Policy Changed</span><small>T1562.002 · Event ID 4719</small></a><a class="ref-hub-card" data-q="wlmm-014 microsoft defender real-time disabled / tampered defense evasion t1562.001 event id 5001 / 5010 / 5012" href="wlmm-014.html"><strong>WLMM-014 · Critical</strong><span>Microsoft Defender Real-Time Disabled / Tampered</span><small>T1562.001 · Event ID 5001 / 5010 / 5012</small></a><a class="ref-hub-card" data-q="wlmm-016 sysmon driver / service unloaded or stopped defense evasion t1562.001 sysmon event 4 / 16" href="wlmm-016.html"><strong>WLMM-016 · Critical</strong><span>Sysmon Driver / Service Unloaded or Stopped</span><small>T1562.001 · Sysmon Event 4 / 16</small></a><a class="ref-hub-card" data-q="wlmm-018 firewall rule changed or dropped spike defense evasion t1562.004 firewall event 2004-2006/2033" href="wlmm-018.html"><strong>WLMM-018 · Medium</strong><span>Firewall Rule Changed or Dropped Spike</span><small>T1562.004 · Firewall Event 2004-2006/2033</small></a><a class="ref-hub-card" data-q="wlmm-023 obfuscated / decoded hidden script payload defense evasion t1027 decoder + shannon entropy" href="wlmm-023.html"><strong>WLMM-023 · Critical</strong><span>Obfuscated / Decoded Hidden Script Payload</span><small>T1027 · Decoder + Shannon Entropy</small></a><a class="ref-hub-card" data-q="wlmm-037 amsi bypass technique detected defense evasion t1562.001 regex: amsiscanbuffer / amsiutils" href="wlmm-037.html"><strong>WLMM-037 · Critical</strong><span>AMSI Bypass Technique Detected</span><small>T1562.001 · Regex: AmsiScanBuffer / AmsiUtils</small></a><a class="ref-hub-card" data-q="wlmm-038 etw patching / constrained language bypass defense evasion t1562.001 regex: etweventwrite / fulllanguage" href="wlmm-038.html"><strong>WLMM-038 · High</strong><span>ETW Patching / Constrained Language Bypass</span><small>T1562.001 · Regex: EtwEventWrite / FullLanguage</small></a><a class="ref-hub-card" data-q="wlmm-040 suspicious mshta proxy execution defense evasion t1218.005 regex: mshta http/script/.hta" href="wlmm-040.html"><strong>WLMM-040 · High</strong><span>Suspicious Mshta Proxy Execution</span><small>T1218.005 · Regex: mshta http/script/.hta</small></a><a class="ref-hub-card" data-q="wlmm-041 msiexec remote package installation defense evasion t1218.007 regex: msiexec /i http or \\\\" href="wlmm-041.html"><strong>WLMM-041 · High</strong><span>Msiexec Remote Package Installation</span><small>T1218.007 · Regex: msiexec /i http or \\\\</small></a><a class="ref-hub-card" data-q="wlmm-042 .net lolbin proxy (installutil/msbuild/regasm) defense evasion t1218.004 regex: msbuild/installutil/regasm" href="wlmm-042.html"><strong>WLMM-042 · High</strong><span>.NET LOLBin Proxy (InstallUtil/MSBuild/Regasm)</span><small>T1218.004 · Regex: msbuild/installutil/regasm</small></a><a class="ref-hub-card" data-q="wlmm-043 signed proxy execution lolbin (forfiles/hh/cmstp) defense evasion t1218 regex: proxy lolbins" href="wlmm-043.html"><strong>WLMM-043 · Medium</strong><span>Signed Proxy Execution LOLBin (Forfiles/HH/CMSTP)</span><small>T1218 · Regex: proxy LOLBins</small></a><a class="ref-hub-card" data-q="wlmm-048 wsl / bash subsystem command execution defense evasion t1202 regex: wsl/bash -c curl/nc" href="wlmm-048.html"><strong>WLMM-048 · Medium</strong><span>WSL / Bash Subsystem Command Execution</span><small>T1202 · Regex: wsl/bash -c curl/nc</small></a><a class="ref-hub-card" data-q="wlmm-065 security/telemetry service start type altered defense evasion t1562.001 event 7040 + security svc" href="wlmm-065.html"><strong>WLMM-065 · High</strong><span>Security/Telemetry Service Start Type Altered</span><small>T1562.001 · Event 7040 + security svc</small></a><a class="ref-hub-card" data-q="wlmm-069 event log clearing command invoked defense evasion t1070.001 regex: wevtutil cl / clear-eventlog" href="wlmm-069.html"><strong>WLMM-069 · Critical</strong><span>Event Log Clearing Command Invoked</span><small>T1070.001 · Regex: wevtutil cl / Clear-EventLog</small></a><a class="ref-hub-card" data-q="wlmm-070 event log service shut down defense evasion t1562.002 event id 1100" href="wlmm-070.html"><strong>WLMM-070 · Critical</strong><span>Event Log Service Shut Down</span><small>T1562.002 · Event ID 1100</small></a><a class="ref-hub-card" data-q="wlmm-071 microsoft defender exclusion added / altered defense evasion t1562.001 defender 5007 + exclusion / cmd" href="wlmm-071.html"><strong>WLMM-071 · Critical</strong><span>Microsoft Defender Exclusion Added / Altered</span><small>T1562.001 · Defender 5007 + Exclusion / cmd</small></a><a class="ref-hub-card" data-q="wlmm-072 defender engine / behavior protection tampered defense evasion t1562.001 defender 5004/5008/5013 or regex" href="wlmm-072.html"><strong>WLMM-072 · Critical</strong><span>Defender Engine / Behavior Protection Tampered</span><small>T1562.001 · Defender 5004/5008/5013 or regex</small></a><a class="ref-hub-card" data-q="wlmm-073 windows firewall profile disabled defense evasion t1562.004 firewall 2003 or state off regex" href="wlmm-073.html"><strong>WLMM-073 · High</strong><span>Windows Firewall Profile Disabled</span><small>T1562.004 · Firewall 2003 or state off regex</small></a><a class="ref-hub-card" data-q="wlmm-074 applocker / wdac / codeintegrity block defense evasion t1562 applocker 8004/8007 or ci 3004/3033" href="wlmm-074.html"><strong>WLMM-074 · High</strong><span>AppLocker / WDAC / CodeIntegrity Block</span><small>T1562 · AppLocker 8004/8007 or CI 3004/3033</small></a><a class="ref-hub-card" data-q="wlmm-076 process tampering / hollowing (sysmon 25) defense evasion t1055.012 sysmon event id 25" href="wlmm-076.html"><strong>WLMM-076 · Critical</strong><span>Process Tampering / Hollowing (Sysmon 25)</span><small>T1055.012 · Sysmon Event ID 25</small></a><a class="ref-hub-card" data-q="wlmm-077 alternate data stream (ads) created defense evasion t1564.004 sysmon event id 15" href="wlmm-077.html"><strong>WLMM-077 · Medium</strong><span>Alternate Data Stream (ADS) Created</span><small>T1564.004 · Sysmon Event ID 15</small></a><a class="ref-hub-card" data-q="wlmm-078 file creation timestomping (sysmon 2) defense evasion t1070.006 sysmon event id 2" href="wlmm-078.html"><strong>WLMM-078 · High</strong><span>File Creation Timestomping (Sysmon 2)</span><small>T1070.006 · Sysmon Event ID 2</small></a><a class="ref-hub-card" data-q="wlmm-079 hidden attribute / safeboot tampering defense evasion t1564.001 regex: attrib +h/+s / safeboot" href="wlmm-079.html"><strong>WLMM-079 · High</strong><span>Hidden Attribute / SafeBoot Tampering</span><small>T1564.001 · Regex: attrib +h/+s / safeboot</small></a><a class="ref-hub-card" data-q="wlmm-080 anti-forensics (usn journal / prefetch wipe) defense evasion t1070.004 regex: fsutil usn deletejournal" href="wlmm-080.html"><strong>WLMM-080 · Critical</strong><span>Anti-Forensics (USN Journal / Prefetch Wipe)</span><small>T1070.004 · Regex: fsutil usn deletejournal</small></a><a class="ref-hub-card" data-q="wlmm-081 system clock / time altered defense evasion t1070.006 event id 4616" href="wlmm-081.html"><strong>WLMM-081 · Medium</strong><span>System Clock / Time Altered</span><small>T1070.006 · Event ID 4616</small></a><a class="ref-hub-card" data-q="wlmm-083 critical os process access (csrss/winlogon) defense evasion t1562.001 sysmon 10 -&gt; csrss/winlogon" href="wlmm-083.html"><strong>WLMM-083 · High</strong><span>Critical OS Process Access (csrss/winlogon)</span><small>T1562.001 · Sysmon 10 -&gt; csrss/winlogon</small></a><a class="ref-hub-card" data-q="wlmm-084 powershell history disabled or deleted defense evasion t1070.003 regex: historysavestyle savenothing" href="wlmm-084.html"><strong>WLMM-084 · Medium</strong><span>PowerShell History Disabled or Deleted</span><small>T1070.003 · Regex: HistorySaveStyle SaveNothing</small></a><a class="ref-hub-card" data-q="wlmm-130 anonymous vpn / public / web proxy hit defense evasion t1090.002 tracking db: ip2proxy px10" href="wlmm-130.html"><strong>WLMM-130 · Medium</strong><span>Anonymous VPN / Public / Web Proxy Hit</span><small>T1090.002 · Tracking DB: IP2Proxy PX10</small></a></div></section><section style="margin-top:34px;"><h2>Command and Control (23)</h2><div class="ref-hub-grid"><a class="ref-hub-card" data-q="wlmm-044 cli ingress file download (curl/wget/bits) command and control t1105 regex: curl/wget/start-bitstransfer" href="wlmm-044.html"><strong>WLMM-044 · Medium</strong><span>CLI Ingress File Download (Curl/Wget/BITS)</span><small>T1105 · Regex: curl/wget/Start-BitsTransfer</small></a><a class="ref-hub-card" data-q="wlmm-099 suspicious c2 / lateral named pipe (sysmon 17/18) command and control t1021.002 sysmon 17/18 + c2 pipe regex" href="wlmm-099.html"><strong>WLMM-099 · Critical</strong><span>Suspicious C2 / Lateral Named Pipe (Sysmon 17/18)</span><small>T1021.002 · Sysmon 17/18 + C2 pipe regex</small></a><a class="ref-hub-card" data-q="wlmm-106 suspicious dns query (tunnel / webhook / .onion) command and control t1071.004 sysmon 22 / dns regex" href="wlmm-106.html"><strong>WLMM-106 · High</strong><span>Suspicious DNS Query (Tunnel / Webhook / .onion)</span><small>T1071.004 · Sysmon 22 / DNS regex</small></a><a class="ref-hub-card" data-q="wlmm-107 reverse shell / c2 tunnel binary command and control t1059 regex: nc/chisel/ligolo/sliver" href="wlmm-107.html"><strong>WLMM-107 · Critical</strong><span>Reverse Shell / C2 Tunnel Binary</span><small>T1059 · Regex: nc/chisel/ligolo/sliver</small></a><a class="ref-hub-card" data-q="wlmm-108 unauthorized rmm / remote access tool command and control t1219 regex: rmm tool list" href="wlmm-108.html"><strong>WLMM-108 · Medium</strong><span>Unauthorized RMM / Remote Access Tool</span><small>T1219 · Regex: RMM tool list</small></a><a class="ref-hub-card" data-q="wlmm-110 outbound network connection from lolbin/script command and control t1071.001 sysmon 3 + script/lolbin image" href="wlmm-110.html"><strong>WLMM-110 · High</strong><span>Outbound Network Connection From LOLBin/Script</span><small>T1071.001 · Sysmon 3 + script/LOLBin image</small></a><a class="ref-hub-card" data-q="wlmm-111 tor / socks proxy / ssh reverse tunnel command and control t1090 regex: tor / plink -r / ssh -d" href="wlmm-111.html"><strong>WLMM-111 · High</strong><span>Tor / SOCKS Proxy / SSH Reverse Tunnel</span><small>T1090 · Regex: tor / plink -R / ssh -D</small></a><a class="ref-hub-card" data-q="wlmm-115 connection to common c2 / beacon port command and control t1571 sysmon 3 + c2 port list" href="wlmm-115.html"><strong>WLMM-115 · High</strong><span>Connection to Common C2 / Beacon Port</span><small>T1571 · Sysmon 3 + C2 port list</small></a><a class="ref-hub-card" data-q="wlmm-126 spamhaus drop cybercrime netblock hit command and control t1071 tracking db: spamhaus drop" href="wlmm-126.html"><strong>WLMM-126 · Critical</strong><span>Spamhaus DROP Cybercrime Netblock Hit</span><small>T1071 · Tracking DB: Spamhaus DROP</small></a><a class="ref-hub-card" data-q="wlmm-127 ipsum high-confidence malicious ip (4+ feeds) command and control t1071.001 tracking db: ipsum score &gt;= 4" href="wlmm-127.html"><strong>WLMM-127 · Critical</strong><span>IPsum High-Confidence Malicious IP (4+ Feeds)</span><small>T1071.001 · Tracking DB: IPsum score &gt;= 4</small></a><a class="ref-hub-card" data-q="wlmm-128 ipsum suspicious threat ip (2–3 feeds) command and control t1071 tracking db: ipsum score 2–3" href="wlmm-128.html"><strong>WLMM-128 · High</strong><span>IPsum Suspicious Threat IP (2–3 Feeds)</span><small>T1071 · Tracking DB: IPsum score 2–3</small></a><a class="ref-hub-card" data-q="wlmm-129 live tor exit node network / auth activity command and control t1090.003 tracking db: torexit / px10" href="wlmm-129.html"><strong>WLMM-129 · High</strong><span>Live Tor Exit Node Network / Auth Activity</span><small>T1090.003 · Tracking DB: TorExit / PX10</small></a><a class="ref-hub-card" data-q="wlmm-132 c2 periodic beaconing callback detected command and control t1071.001 tracking db: beacon cv &lt; 0.22" href="wlmm-132.html"><strong>WLMM-132 · Critical</strong><span>C2 Periodic Beaconing Callback Detected</span><small>T1071.001 · Tracking DB: Beacon CV &lt; 0.22</small></a><a class="ref-hub-card" data-q="wlmm-134 dns tunneling / high-entropy subdomain command and control t1071.004 sysmon 22 / dns entropy &gt;= 3.8" href="wlmm-134.html"><strong>WLMM-134 · High</strong><span>DNS Tunneling / High-Entropy Subdomain</span><small>T1071.004 · Sysmon 22 / DNS entropy &gt;= 3.8</small></a><a class="ref-hub-card" data-q="wlmm-135 non-standard outbound port from system binary command and control t1571 sysmon 3 + non-standard port" href="wlmm-135.html"><strong>WLMM-135 · High</strong><span>Non-Standard Outbound Port From System Binary</span><small>T1571 · Sysmon 3 + non-standard port</small></a><a class="ref-hub-card" data-q="wlmm-145 lolbin communicating with threat / proxy ip command and control t1105 lolbin + ip risk &gt;= 45" href="wlmm-145.html"><strong>WLMM-145 · Critical</strong><span>LOLBin Communicating With Threat / Proxy IP</span><small>T1105 · LOLBin + IP Risk &gt;= 45</small></a><a class="ref-hub-card" data-q="wlmm-146 c2intelfeeds active c2 ip communication command and control t1071.001 tracking db: c2intelfeeds 30-day" href="wlmm-146.html"><strong>WLMM-146 · Critical</strong><span>C2IntelFeeds Active C2 IP Communication</span><small>T1071.001 · Tracking DB: C2IntelFeeds 30-day</small></a><a class="ref-hub-card" data-q="wlmm-147 firehol level 1 blocklisted ip hit command and control t1071 tracking db: firehol level 1" href="wlmm-147.html"><strong>WLMM-147 · High</strong><span>FireHOL Level 1 Blocklisted IP Hit</span><small>T1071 · Tracking DB: FireHOL Level 1</small></a><a class="ref-hub-card" data-q="wlmm-148 malicious domain hit (hagezi tif / maltrail / sigbase) command and control t1071.004 sysmon 22 / dns + tif/maltrail" href="wlmm-148.html"><strong>WLMM-148 · Critical</strong><span>Malicious Domain Hit (Hagezi TIF / Maltrail / SigBase)</span><small>T1071.004 · Sysmon 22 / DNS + TIF/Maltrail</small></a><a class="ref-hub-card" data-q="wlmm-152 abuse.ch feodo botnet c2 ip hit command and control t1071.001 tracking db: abuse.ch feodo c2" href="wlmm-152.html"><strong>WLMM-152 · Critical</strong><span>Abuse.ch Feodo Botnet C2 IP Hit</span><small>T1071.001 · Tracking DB: Abuse.ch Feodo C2</small></a><a class="ref-hub-card" data-q="wlmm-154 spamhaus asn-drop bulletproof/hijacked asn command and control t1583.003 tracking db: spamhaus asn-drop" href="wlmm-154.html"><strong>WLMM-154 · High</strong><span>Spamhaus ASN-DROP Bulletproof/Hijacked ASN</span><small>T1583.003 · Tracking DB: Spamhaus ASN-DROP</small></a><a class="ref-hub-card" data-q="wlmm-156 lolrmm remote monitoring &amp; management tool activity command and control t1219 process / commandline + lolrmm" href="wlmm-156.html"><strong>WLMM-156 · Medium</strong><span>LOLRMM Remote Monitoring &amp; Management Tool Activity</span><small>T1219 · Process / CommandLine + LOLRMM</small></a><a class="ref-hub-card" data-q="wlmm-158 abuse.ch sslbl malicious ja3 tls fingerprint command and control t1573.002 suricata/zeek/tls ja3 + sslbl" href="wlmm-158.html"><strong>WLMM-158 · Critical</strong><span>Abuse.ch SSLBL Malicious JA3 TLS Fingerprint</span><small>T1573.002 · Suricata/Zeek/TLS ja3 + SSLBL</small></a></div></section><section style="margin-top:34px;"><h2>Persistence (20)</h2><div class="ref-hub-grid"><a class="ref-hub-card" data-q="wlmm-009 new windows service installed persistence t1543.003 event id 7045 / 4697" href="wlmm-009.html"><strong>WLMM-009 · Medium</strong><span>New Windows Service Installed</span><small>T1543.003 · Event ID 7045 / 4697</small></a><a class="ref-hub-card" data-q="wlmm-010 scheduled task created or modified persistence t1053.005 event id 4698 / 4702" href="wlmm-010.html"><strong>WLMM-010 · Medium</strong><span>Scheduled Task Created or Modified</span><small>T1053.005 · Event ID 4698 / 4702</small></a><a class="ref-hub-card" data-q="wlmm-011 local account created persistence t1136.001 event id 4720" href="wlmm-011.html"><strong>WLMM-011 · Medium</strong><span>Local Account Created</span><small>T1136.001 · Event ID 4720</small></a><a class="ref-hub-card" data-q="wlmm-019 wmi permanent event subscription persistence t1546.003 event 5861 / sysmon 19-21" href="wlmm-019.html"><strong>WLMM-019 · High</strong><span>WMI Permanent Event Subscription</span><small>T1546.003 · Event 5861 / Sysmon 19-21</small></a><a class="ref-hub-card" data-q="wlmm-049 registry run / runonce persistence modified persistence t1547.001 sysmon 12-14 / 4657 + run key" href="wlmm-049.html"><strong>WLMM-049 · High</strong><span>Registry Run / RunOnce Persistence Modified</span><small>T1547.001 · Sysmon 12-14 / 4657 + Run key</small></a><a class="ref-hub-card" data-q="wlmm-050 winlogon shell / userinit / notify hijack persistence t1547.004 regex: winlogon\\shell|userinit" href="wlmm-050.html"><strong>WLMM-050 · Critical</strong><span>Winlogon Shell / Userinit / Notify Hijack</span><small>T1547.004 · Regex: Winlogon\\Shell|Userinit</small></a><a class="ref-hub-card" data-q="wlmm-051 ifeo debugger / silentprocessexit hijack persistence t1546.012 regex: ifeo debugger" href="wlmm-051.html"><strong>WLMM-051 · High</strong><span>IFEO Debugger / SilentProcessExit Hijack</span><small>T1546.012 · Regex: IFEO Debugger</small></a><a class="ref-hub-card" data-q="wlmm-052 appinit_dlls or hkcu com hijack persistence t1546.010 regex: appinit_dlls / hkcu clsid" href="wlmm-052.html"><strong>WLMM-052 · High</strong><span>AppInit_DLLs or HKCU COM Hijack</span><small>T1546.010 · Regex: AppInit_DLLs / HKCU CLSID</small></a><a class="ref-hub-card" data-q="wlmm-053 startup folder artifact dropped persistence t1547.001 regex: start menu\\programs\\startup" href="wlmm-053.html"><strong>WLMM-053 · High</strong><span>Startup Folder Artifact Dropped</span><small>T1547.001 · Regex: Start Menu\\Programs\\Startup</small></a><a class="ref-hub-card" data-q="wlmm-054 accessibility feature backdoor (sticky keys) persistence t1546.008 regex: sethc/utilman + cmd" href="wlmm-054.html"><strong>WLMM-054 · Critical</strong><span>Accessibility Feature Backdoor (Sticky Keys)</span><small>T1546.008 · Regex: sethc/utilman + cmd</small></a><a class="ref-hub-card" data-q="wlmm-055 bits background transfer job created persistence t1197 bits-client event 3 / 59 / 60" href="wlmm-055.html"><strong>WLMM-055 · Medium</strong><span>BITS Background Transfer Job Created</span><small>T1197 · BITS-Client Event 3 / 59 / 60</small></a><a class="ref-hub-card" data-q="wlmm-056 scheduled task created via cli (schtasks) persistence t1053.005 regex: schtasks /create" href="wlmm-056.html"><strong>WLMM-056 · High</strong><span>Scheduled Task Created via CLI (schtasks)</span><small>T1053.005 · Regex: schtasks /create</small></a><a class="ref-hub-card" data-q="wlmm-057 windows service binary path reconfigured persistence t1543.003 regex: sc config binpath=" href="wlmm-057.html"><strong>WLMM-057 · High</strong><span>Windows Service Binary Path Reconfigured</span><small>T1543.003 · Regex: sc config binpath=</small></a><a class="ref-hub-card" data-q="wlmm-058 netsh helper dll registered persistence t1546.007 regex: netsh add helper" href="wlmm-058.html"><strong>WLMM-058 · High</strong><span>Netsh Helper DLL Registered</span><small>T1546.007 · Regex: netsh add helper</small></a><a class="ref-hub-card" data-q="wlmm-059 unsigned/writable-path dll load (sysmon 7) persistence t1574.001 sysmon 7 + writable path" href="wlmm-059.html"><strong>WLMM-059 · High</strong><span>Unsigned/Writable-Path DLL Load (Sysmon 7)</span><small>T1574.001 · Sysmon 7 + writable path</small></a><a class="ref-hub-card" data-q="wlmm-060 powershell profile file modified persistence t1546.013 regex: powershell_profile.ps1" href="wlmm-060.html"><strong>WLMM-060 · Medium</strong><span>PowerShell Profile File Modified</span><small>T1546.013 · Regex: PowerShell_profile.ps1</small></a><a class="ref-hub-card" data-q="wlmm-061 print monitor dll persistence persistence t1547.010 regex: control\\print\\monitors" href="wlmm-061.html"><strong>WLMM-061 · High</strong><span>Print Monitor DLL Persistence</span><small>T1547.010 · Regex: Control\\Print\\Monitors</small></a><a class="ref-hub-card" data-q="wlmm-067 account enabled or password reset persistence t1098 event id 4722 / 4724 / 4738" href="wlmm-067.html"><strong>WLMM-067 · Medium</strong><span>Account Enabled or Password Reset</span><small>T1098 · Event ID 4722 / 4724 / 4738</small></a><a class="ref-hub-card" data-q="wlmm-119 ad computer account / ds object tampering persistence t1484 event id 4741 / 4742 / 4743" href="wlmm-119.html"><strong>WLMM-119 · Medium</strong><span>AD Computer Account / DS Object Tampering</span><small>T1484 · Event ID 4741 / 4742 / 4743</small></a><a class="ref-hub-card" data-q="wlmm-157 hijacklibs dll sideloading / search-order hijack persistence t1574.002 sysmon 7 + hijacklibs" href="wlmm-157.html"><strong>WLMM-157 · High</strong><span>HijackLibs DLL Sideloading / Search-Order Hijack</span><small>T1574.002 · Sysmon 7 + HijackLibs</small></a></div></section><section style="margin-top:34px;"><h2>Credential Access (18)</h2><div class="ref-hub-grid"><a class="ref-hub-card" data-q="wlmm-005 credential dumping / lsass access attempt credential access t1003.001 sysmon 10 / cmdline / reg save" href="wlmm-005.html"><strong>WLMM-005 · Critical</strong><span>Credential Dumping / LSASS Access Attempt</span><small>T1003.001 · Sysmon 10 / CmdLine / Reg save</small></a><a class="ref-hub-card" data-q="wlmm-008 brute-force authentication spike credential access t1110 event 4625 &gt;= 5 / 2m" href="wlmm-008.html"><strong>WLMM-008 · High</strong><span>Brute-Force Authentication Spike</span><small>T1110 · Event 4625 &gt;= 5 / 2m</small></a><a class="ref-hub-card" data-q="wlmm-022 account lockout detected credential access t1110 event id 4740" href="wlmm-022.html"><strong>WLMM-022 · Medium</strong><span>Account Lockout Detected</span><small>T1110 · Event ID 4740</small></a><a class="ref-hub-card" data-q="wlmm-085 lsass suspicious process handle (sysmon 10) credential access t1003.001 sysmon 10 -&gt; lsass + mask" href="wlmm-085.html"><strong>WLMM-085 · Critical</strong><span>LSASS Suspicious Process Handle (Sysmon 10)</span><small>T1003.001 · Sysmon 10 -&gt; lsass + mask</small></a><a class="ref-hub-card" data-q="wlmm-086 kerberoasting rc4 tgs request (4769) credential access t1558.003 event 4769 + 0x17" href="wlmm-086.html"><strong>WLMM-086 · High</strong><span>Kerberoasting RC4 TGS Request (4769)</span><small>T1558.003 · Event 4769 + 0x17</small></a><a class="ref-hub-card" data-q="wlmm-087 as-rep roasting pre-auth disabled (4768) credential access t1558.004 event 4768 + preauthtype 0" href="wlmm-087.html"><strong>WLMM-087 · High</strong><span>AS-REP Roasting Pre-Auth Disabled (4768)</span><small>T1558.004 · Event 4768 + PreAuthType 0</small></a><a class="ref-hub-card" data-q="wlmm-088 kerberos ticket forgery tooling (golden/silver) credential access t1558.001 regex: rubeus / kerberos::golden" href="wlmm-088.html"><strong>WLMM-088 · Critical</strong><span>Kerberos Ticket Forgery Tooling (Golden/Silver)</span><small>T1558.001 · Regex: Rubeus / kerberos::golden</small></a><a class="ref-hub-card" data-q="wlmm-089 credential vault / dpapi secret access credential access t1555.004 regex: vaultcmd / cmdkey / dpapi" href="wlmm-089.html"><strong>WLMM-089 · High</strong><span>Credential Vault / DPAPI Secret Access</span><small>T1555.004 · Regex: vaultcmd / cmdkey / dpapi</small></a><a class="ref-hub-card" data-q="wlmm-090 browser saved passwords / cookies access credential access t1555.003 regex: login data / key4.db" href="wlmm-090.html"><strong>WLMM-090 · High</strong><span>Browser Saved Passwords / Cookies Access</span><small>T1555.003 · Regex: Login Data / key4.db</small></a><a class="ref-hub-card" data-q="wlmm-091 password / unattend / gpp file hunting credential access t1552.001 regex: unattend.xml / cpassword" href="wlmm-091.html"><strong>WLMM-091 · High</strong><span>Password / Unattend / GPP File Hunting</span><small>T1552.001 · Regex: unattend.xml / cpassword</small></a><a class="ref-hub-card" data-q="wlmm-092 dcsync directory replication abuse credential access t1003.006 event 4662 ds-replication guid" href="wlmm-092.html"><strong>WLMM-092 · Critical</strong><span>DCSync Directory Replication Abuse</span><small>T1003.006 · Event 4662 DS-Replication GUID</small></a><a class="ref-hub-card" data-q="wlmm-093 ntlm relay / coercion / responder tooling credential access t1557.001 regex: responder/ntlmrelayx" href="wlmm-093.html"><strong>WLMM-093 · Critical</strong><span>NTLM Relay / Coercion / Responder Tooling</span><small>T1557.001 · Regex: Responder/ntlmrelayx</small></a><a class="ref-hub-card" data-q="wlmm-095 password spraying across multiple accounts credential access t1110.003 4625 &gt;= 5 distinct users / 3m" href="wlmm-095.html"><strong>WLMM-095 · High</strong><span>Password Spraying Across Multiple Accounts</span><small>T1110.003 · 4625 &gt;= 5 distinct users / 3m</small></a><a class="ref-hub-card" data-q="wlmm-120 adcs certificate request / esc abuse credential access t1649 adcs 4886/4887/4898 or certipy" href="wlmm-120.html"><strong>WLMM-120 · High</strong><span>ADCS Certificate Request / ESC Abuse</span><small>T1649 · ADCS 4886/4887/4898 or Certipy</small></a><a class="ref-hub-card" data-q="wlmm-123 dns / dhcp server rogue / zone tampering credential access t1557 dns 541-544 / dhcp 10-15/1046" href="wlmm-123.html"><strong>WLMM-123 · High</strong><span>DNS / DHCP Server Rogue / Zone Tampering</span><small>T1557 · DNS 541-544 / DHCP 10-15/1046</small></a><a class="ref-hub-card" data-q="wlmm-141 mfa fatigue / push bombing pattern credential access t1621 regex: mfa denied / 500121" href="wlmm-141.html"><strong>WLMM-141 · High</strong><span>MFA Fatigue / Push Bombing Pattern</span><small>T1621 · Regex: MFA denied / 500121</small></a><a class="ref-hub-card" data-q="wlmm-143 distributed credential stuffing across ips credential access t1110.004 tracking db: 4+ ips -&gt; 1 user" href="wlmm-143.html"><strong>WLMM-143 · Critical</strong><span>Distributed Credential Stuffing Across IPs</span><small>T1110.004 · Tracking DB: 4+ IPs -&gt; 1 user</small></a><a class="ref-hub-card" data-q="wlmm-144 cloud metadata ssrf probe (169.254.169.254) credential access t1552.005 regex: 169.254.169.254" href="wlmm-144.html"><strong>WLMM-144 · Critical</strong><span>Cloud Metadata SSRF Probe (169.254.169.254)</span><small>T1552.005 · Regex: 169.254.169.254</small></a></div></section><section style="margin-top:34px;"><h2>Execution (14)</h2><div class="ref-hub-grid"><a class="ref-hub-card" data-q="wlmm-003 encoded powershell execution execution t1059.001 regex: -encodedcommand / -enc" href="wlmm-003.html"><strong>WLMM-003 · High</strong><span>Encoded PowerShell Execution</span><small>T1059.001 · Regex: -EncodedCommand / -enc</small></a><a class="ref-hub-card" data-q="wlmm-004 suspicious powershell scriptblock / cradle execution t1059.001 event 4104 / cmdline patterns" href="wlmm-004.html"><strong>WLMM-004 · High</strong><span>Suspicious PowerShell ScriptBlock / Cradle</span><small>T1059.001 · Event 4104 / CmdLine patterns</small></a><a class="ref-hub-card" data-q="wlmm-015 malware / threat detected by defender execution t1204 event id 1116 / 1117" href="wlmm-015.html"><strong>WLMM-015 · Critical</strong><span>Malware / Threat Detected by Defender</span><small>T1204 · Event ID 1116 / 1117</small></a><a class="ref-hub-card" data-q="wlmm-025 execution from user-writable path execution t1204.002 writable path heuristic" href="wlmm-025.html"><strong>WLMM-025 · High</strong><span>Execution From User-Writable Path</span><small>T1204.002 · Writable path heuristic</small></a><a class="ref-hub-card" data-q="wlmm-035 browser / pdf / archive spawning script host execution t1204.002 browser/pdf/7z -&gt; shell regex" href="wlmm-035.html"><strong>WLMM-035 · High</strong><span>Browser / PDF / Archive Spawning Script Host</span><small>T1204.002 · Browser/PDF/7z -&gt; shell regex</small></a><a class="ref-hub-card" data-q="wlmm-036 powershell downgrade attack (v2.0 engine) execution t1059.001 regex: -version 2" href="wlmm-036.html"><strong>WLMM-036 · High</strong><span>PowerShell Downgrade Attack (v2.0 Engine)</span><small>T1059.001 · Regex: -version 2</small></a><a class="ref-hub-card" data-q="wlmm-039 wscript / cscript active script execution execution t1059.005 regex: wscript/cscript script" href="wlmm-039.html"><strong>WLMM-039 · Medium</strong><span>WScript / CScript Active Script Execution</span><small>T1059.005 · Regex: wscript/cscript script</small></a><a class="ref-hub-card" data-q="wlmm-045 obfuscated cmd.exe chaining / dropper execution t1059.003 regex: cmd /c caret/echo ps1" href="wlmm-045.html"><strong>WLMM-045 · High</strong><span>Obfuscated cmd.exe Chaining / Dropper</span><small>T1059.003 · Regex: cmd /c caret/echo ps1</small></a><a class="ref-hub-card" data-q="wlmm-046 wmi remote or shadowcopy execution execution t1047 regex: wmic /node / shadowcopy" href="wlmm-046.html"><strong>WLMM-046 · High</strong><span>WMI Remote or ShadowCopy Execution</span><small>T1047 · Regex: wmic /node / shadowcopy</small></a><a class="ref-hub-card" data-q="wlmm-047 python / node / perl inline network/exec execution t1059.006 regex: python -c / node -e" href="wlmm-047.html"><strong>WLMM-047 · High</strong><span>Python / Node / Perl Inline Network/Exec</span><small>T1059.006 · Regex: python -c / node -e</small></a><a class="ref-hub-card" data-q="wlmm-075 amsi blocked malicious script content execution t1562.001 amsi 1101 / defender 1118-1119" href="wlmm-075.html"><strong>WLMM-075 · High</strong><span>AMSI Blocked Malicious Script Content</span><small>T1562.001 · AMSI 1101 / Defender 1118-1119</small></a><a class="ref-hub-card" data-q="wlmm-140 clickfix / clipboard run-dialog execution execution t1204.004 regex: clickfix / iex gcb" href="wlmm-140.html"><strong>WLMM-140 · Critical</strong><span>ClickFix / Clipboard Run-Dialog Execution</span><small>T1204.004 · Regex: ClickFix / IEX gcb</small></a><a class="ref-hub-card" data-q="wlmm-150 signature-base known-malicious file hash execution t1204 sysmon / event hash + sigbase" href="wlmm-150.html"><strong>WLMM-150 · Critical</strong><span>signature-base Known-Malicious File Hash</span><small>T1204 · Sysmon / Event Hash + SigBase</small></a><a class="ref-hub-card" data-q="wlmm-159 threathunting-keywords high-severity indicator execution t1059 exec/script/artifact + simd huntkw" href="wlmm-159.html"><strong>WLMM-159 · High</strong><span>ThreatHunting-Keywords High-Severity Indicator</span><small>T1059 · Exec/Script/Artifact + SIMD HuntKw</small></a></div></section><section style="margin-top:34px;"><h2>Initial Access (13)</h2><div class="ref-hub-grid"><a class="ref-hub-card" data-q="wlmm-020 web attack payload in third-party logs initial access t1190 web log regex" href="wlmm-020.html"><strong>WLMM-020 · High</strong><span>Web Attack Payload in Third-Party Logs</span><small>T1190 · Web log regex</small></a><a class="ref-hub-card" data-q="wlmm-024 brute-force followed by successful logon initial access t1078 4625 &gt;= 3 -&gt; 4624 / 10m" href="wlmm-024.html"><strong>WLMM-024 · Critical</strong><span>Brute-Force Followed by Successful Logon</span><small>T1078 · 4625 &gt;= 3 -&gt; 4624 / 10m</small></a><a class="ref-hub-card" data-q="wlmm-026 external rdp logon (type 10) initial access t1078 event 4624 logontype=10 + ext ip" href="wlmm-026.html"><strong>WLMM-026 · High</strong><span>External RDP Logon (Type 10)</span><small>T1078 · Event 4624 LogonType=10 + ext IP</small></a><a class="ref-hub-card" data-q="wlmm-028 rdp remote connection manager inbound auth initial access t1021.001 rcm event id 1149" href="wlmm-028.html"><strong>WLMM-028 · Medium</strong><span>RDP Remote Connection Manager Inbound Auth</span><small>T1021.001 · RCM Event ID 1149</small></a><a class="ref-hub-card" data-q="wlmm-033 openssh inbound authentication event initial access t1021.004 openssh event id 4" href="wlmm-033.html"><strong>WLMM-033 · Medium</strong><span>OpenSSH Inbound Authentication Event</span><small>T1021.004 · OpenSSH Event ID 4</small></a><a class="ref-hub-card" data-q="wlmm-034 office application spawning shell / lolbin initial access t1566.001 office -&gt; shell/lolbin regex" href="wlmm-034.html"><strong>WLMM-034 · Critical</strong><span>Office Application Spawning Shell / LOLBin</span><small>T1566.001 · Office -&gt; shell/LOLBin regex</small></a><a class="ref-hub-card" data-q="wlmm-122 iis webshell / log4shell / rce attempt initial access t1505.003 regex: jndi / w3wp-&gt;shell / aspx" href="wlmm-122.html"><strong>WLMM-122 · Critical</strong><span>IIS WebShell / Log4Shell / RCE Attempt</span><small>T1505.003 · Regex: jndi / w3wp-&gt;shell / aspx</small></a><a class="ref-hub-card" data-q="wlmm-125 database / container / 3rd-party auth abuse initial access t1190 3rd-party db/redis/docker regex" href="wlmm-125.html"><strong>WLMM-125 · High</strong><span>Database / Container / 3rd-Party Auth Abuse</span><small>T1190 · 3rd-party DB/Redis/Docker regex</small></a><a class="ref-hub-card" data-q="wlmm-131 hosting / cloud asn inbound remote auth initial access t1078 tracking db: dch asn + remote auth" href="wlmm-131.html"><strong>WLMM-131 · High</strong><span>Hosting / Cloud ASN Inbound Remote Auth</span><small>T1078 · Tracking DB: DCH ASN + Remote Auth</small></a><a class="ref-hub-card" data-q="wlmm-133 impossible travel authentication initial access t1078.004 tracking db: haversine &gt; 900 km/h" href="wlmm-133.html"><strong>WLMM-133 · Critical</strong><span>Impossible Travel Authentication</span><small>T1078.004 · Tracking DB: Haversine &gt; 900 km/h</small></a><a class="ref-hub-card" data-q="wlmm-137 rdp / smb / winrm exposed to public internet initial access t1133 public ip + 3389/445/5985" href="wlmm-137.html"><strong>WLMM-137 · Critical</strong><span>RDP / SMB / WinRM Exposed to Public Internet</span><small>T1133 · Public IP + 3389/445/5985</small></a><a class="ref-hub-card" data-q="wlmm-138 new country observed for account (geo-novelty) initial access t1078 tracking db: user geo baseline" href="wlmm-138.html"><strong>WLMM-138 · Medium</strong><span>New Country Observed for Account (Geo-Novelty)</span><small>T1078 · Tracking DB: User Geo Baseline</small></a><a class="ref-hub-card" data-q="wlmm-155 openphish / urlhaus active phishing or malware domain initial access t1566.002 sysmon 22 / dns + openphish/urlhaus" href="wlmm-155.html"><strong>WLMM-155 · Critical</strong><span>OpenPhish / URLhaus Active Phishing or Malware Domain</span><small>T1566.002 · Sysmon 22 / DNS + OpenPhish/URLhaus</small></a></div></section><section style="margin-top:34px;"><h2>Privilege Escalation (11)</h2><div class="ref-hub-grid"><a class="ref-hub-card" data-q="wlmm-012 privileged security group modification privilege escalation t1098 event id 4728 / 4732 / 4756" href="wlmm-012.html"><strong>WLMM-012 · High</strong><span>Privileged Security Group Modification</span><small>T1098 · Event ID 4728 / 4732 / 4756</small></a><a class="ref-hub-card" data-q="wlmm-017 sysmon process injection / remote thread privilege escalation t1055 sysmon event id 8" href="wlmm-017.html"><strong>WLMM-017 · High</strong><span>Sysmon Process Injection / Remote Thread</span><small>T1055 · Sysmon Event ID 8</small></a><a class="ref-hub-card" data-q="wlmm-062 uac bypass attempt (fodhelper / eventvwr) privilege escalation t1548.002 regex: fodhelper/eventvwr/sdclt" href="wlmm-062.html"><strong>WLMM-062 · High</strong><span>UAC Bypass Attempt (Fodhelper / Eventvwr)</span><small>T1548.002 · Regex: fodhelper/eventvwr/sdclt</small></a><a class="ref-hub-card" data-q="wlmm-063 token impersonation / potato escalation privilege escalation t1134.001 regex: printspoofer/godpotato" href="wlmm-063.html"><strong>WLMM-063 · Critical</strong><span>Token Impersonation / Potato Escalation</span><small>T1134.001 · Regex: PrintSpoofer/GodPotato</small></a><a class="ref-hub-card" data-q="wlmm-064 known vulnerable driver load (byovd) privilege escalation t1068 sysmon 6/7045 + byovd list" href="wlmm-064.html"><strong>WLMM-064 · Critical</strong><span>Known Vulnerable Driver Load (BYOVD)</span><small>T1068 · Sysmon 6/7045 + BYOVD list</small></a><a class="ref-hub-card" data-q="wlmm-066 domain / system password policy modified privilege escalation t1484 event id 4713 / 4739" href="wlmm-066.html"><strong>WLMM-066 · High</strong><span>Domain / System Password Policy Modified</span><small>T1484 · Event ID 4713 / 4739</small></a><a class="ref-hub-card" data-q="wlmm-068 sid history added to account privilege escalation t1134.005 event id 4765 / 4766" href="wlmm-068.html"><strong>WLMM-068 · Critical</strong><span>SID History Added to Account</span><small>T1134.005 · Event ID 4765 / 4766</small></a><a class="ref-hub-card" data-q="wlmm-082 process injection api / framework signature privilege escalation t1055 regex: injection apis/frameworks" href="wlmm-082.html"><strong>WLMM-082 · Critical</strong><span>Process Injection API / Framework Signature</span><small>T1055 · Regex: injection APIs/frameworks</small></a><a class="ref-hub-card" data-q="wlmm-121 gpo / delegation / shadowcredentials change privilege escalation t1484.001 event 5136 + gpo/delegation" href="wlmm-121.html"><strong>WLMM-121 · Critical</strong><span>GPO / Delegation / ShadowCredentials Change</span><small>T1484.001 · Event 5136 + GPO/delegation</small></a><a class="ref-hub-card" data-q="wlmm-142 wsl / container escape privileged exec privilege escalation t1611 regex: container escape" href="wlmm-142.html"><strong>WLMM-142 · Critical</strong><span>WSL / Container Escape Privileged Exec</span><small>T1611 · Regex: Container Escape</small></a><a class="ref-hub-card" data-q="wlmm-149 loldrivers vulnerable kernel driver (byovd) privilege escalation t1068 sysmon 6/7045 + loldrivers" href="wlmm-149.html"><strong>WLMM-149 · Critical</strong><span>LOLDrivers Vulnerable Kernel Driver (BYOVD)</span><small>T1068 · Sysmon 6/7045 + LOLDrivers</small></a></div></section><section style="margin-top:34px;"><h2>Lateral Movement (10)</h2><div class="ref-hub-grid"><a class="ref-hub-card" data-q="wlmm-027 explicit credentials used (runas / pth) lateral movement t1078 event id 4648" href="wlmm-027.html"><strong>WLMM-027 · Medium</strong><span>Explicit Credentials Used (RunAs / PtH)</span><small>T1078 · Event ID 4648</small></a><a class="ref-hub-card" data-q="wlmm-029 rdp session reconnect / potential hijack lateral movement t1563.002 lsm event id 25" href="wlmm-029.html"><strong>WLMM-029 · Medium</strong><span>RDP Session Reconnect / Potential Hijack</span><small>T1563.002 · LSM Event ID 25</small></a><a class="ref-hub-card" data-q="wlmm-030 winrm remote shell session established lateral movement t1021.006 winrm event 6 / 91 / 169" href="wlmm-030.html"><strong>WLMM-030 · Medium</strong><span>WinRM Remote Shell Session Established</span><small>T1021.006 · WinRM Event 6 / 91 / 169</small></a><a class="ref-hub-card" data-q="wlmm-031 legacy smbv1 protocol access lateral movement t1021.002 smbserver event 3000 / 1009" href="wlmm-031.html"><strong>WLMM-031 · High</strong><span>Legacy SMBv1 Protocol Access</span><small>T1021.002 · SMBServer Event 3000 / 1009</small></a><a class="ref-hub-card" data-q="wlmm-032 administrative share access (admin$/c$/ipc$) lateral movement t1021.002 event 5140 / 5145 + admin share" href="wlmm-032.html"><strong>WLMM-032 · Medium</strong><span>Administrative Share Access (ADMIN$/C$/IPC$)</span><small>T1021.002 · Event 5140 / 5145 + admin share</small></a><a class="ref-hub-card" data-q="wlmm-098 psexec / impacket lateral execution lateral movement t1569.002 regex: psexesvc / impacket" href="wlmm-098.html"><strong>WLMM-098 · High</strong><span>PsExec / Impacket Lateral Execution</span><small>T1569.002 · Regex: PSEXESVC / impacket</small></a><a class="ref-hub-card" data-q="wlmm-100 rdp hijacking / shadowing / portproxy lateral movement t1563.002 regex: tscon / shadow / portproxy" href="wlmm-100.html"><strong>WLMM-100 · High</strong><span>RDP Hijacking / Shadowing / PortProxy</span><small>T1563.002 · Regex: tscon / shadow / portproxy</small></a><a class="ref-hub-card" data-q="wlmm-101 dcom lateral movement indicator lateral movement t1021.003 regex: mmc20 / shellwindows" href="wlmm-101.html"><strong>WLMM-101 · High</strong><span>DCOM Lateral Movement Indicator</span><small>T1021.003 · Regex: MMC20 / ShellWindows</small></a><a class="ref-hub-card" data-q="wlmm-102 winrm trustedhosts / psremoting modified lateral movement t1021.006 regex: trustedhosts / quickconfig" href="wlmm-102.html"><strong>WLMM-102 · High</strong><span>WinRM TrustedHosts / PSRemoting Modified</span><small>T1021.006 · Regex: TrustedHosts / quickconfig</small></a><a class="ref-hub-card" data-q="wlmm-104 remote scheduled task or service creation lateral movement t1053.005 regex: schtasks /s / sc \\\\host" href="wlmm-104.html"><strong>WLMM-104 · High</strong><span>Remote Scheduled Task or Service Creation</span><small>T1053.005 · Regex: schtasks /s / sc \\\\host</small></a></div></section><section style="margin-top:34px;"><h2>Impact (7)</h2><div class="ref-hub-grid"><a class="ref-hub-card" data-q="wlmm-006 shadow copy / recovery destruction (ransomware) impact t1490 lolbin/ransomware regex" href="wlmm-006.html"><strong>WLMM-006 · Critical</strong><span>Shadow Copy / Recovery Destruction (Ransomware)</span><small>T1490 · LOLBin/Ransomware regex</small></a><a class="ref-hub-card" data-q="wlmm-021 rapid critical error / crash burst impact t1489 high-rate critical/error" href="wlmm-021.html"><strong>WLMM-021 · Medium</strong><span>Rapid Critical Error / Crash Burst</span><small>T1489 · High-rate Critical/Error</small></a><a class="ref-hub-card" data-q="wlmm-113 windows hosts file tampered impact t1565.001 regex: drivers\\etc\\hosts" href="wlmm-113.html"><strong>WLMM-113 · High</strong><span>Windows Hosts File Tampered</span><small>T1565.001 · Regex: drivers\\etc\\hosts</small></a><a class="ref-hub-card" data-q="wlmm-116 ransomware extension / ransom note created impact t1486 regex: .lockbit/.akira/readme_restore" href="wlmm-116.html"><strong>WLMM-116 · Critical</strong><span>Ransomware Extension / Ransom Note Created</span><small>T1486 · Regex: .lockbit/.akira/README_RESTORE</small></a><a class="ref-hub-card" data-q="wlmm-117 disk / backup wiping utility invoked impact t1485 regex: diskshadow/sdelete/cipher /w" href="wlmm-117.html"><strong>WLMM-117 · Critical</strong><span>Disk / Backup Wiping Utility Invoked</span><small>T1485 · Regex: diskshadow/sdelete/cipher /w</small></a><a class="ref-hub-card" data-q="wlmm-118 ransomware stopping backup / db / av service impact t1489 regex: net stop vss/sql/veeam/av" href="wlmm-118.html"><strong>WLMM-118 · Critical</strong><span>Ransomware Stopping Backup / DB / AV Service</span><small>T1489 · Regex: net stop vss/sql/veeam/av</small></a><a class="ref-hub-card" data-q="wlmm-124 hyper-v / failover cluster disruption impact t1485 cluster 1135/1205/1230 / hyper-v" href="wlmm-124.html"><strong>WLMM-124 · High</strong><span>Hyper-V / Failover Cluster Disruption</span><small>T1485 · Cluster 1135/1205/1230 / Hyper-V</small></a></div></section><section style="margin-top:34px;"><h2>Discovery (6)</h2><div class="ref-hub-grid"><a class="ref-hub-card" data-q="wlmm-096 active directory / bloodhound enumeration discovery t1087.002 regex: bloodhound/adfind/nltest" href="wlmm-096.html"><strong>WLMM-096 · High</strong><span>Active Directory / BloodHound Enumeration</span><small>T1087.002 · Regex: BloodHound/AdFind/nltest</small></a><a class="ref-hub-card" data-q="wlmm-097 network / admin group reconnaissance discovery t1046 regex: nmap/net view/whoami /all" href="wlmm-097.html"><strong>WLMM-097 · Medium</strong><span>Network / Admin Group Reconnaissance</span><small>T1046 · Regex: nmap/net view/whoami /all</small></a><a class="ref-hub-card" data-q="wlmm-103 av / edr / security software enumeration discovery t1518.001 regex: fltmc / sc query windefend" href="wlmm-103.html"><strong>WLMM-103 · Medium</strong><span>AV / EDR / Security Software Enumeration</span><small>T1518.001 · Regex: fltmc / sc query windefend</small></a><a class="ref-hub-card" data-q="wlmm-114 firewall dropped high-risk inbound port discovery t1046 pfirewall drop high-risk port" href="wlmm-114.html"><strong>WLMM-114 · Medium</strong><span>Firewall Dropped High-Risk Inbound Port</span><small>T1046 · pfirewall DROP high-risk port</small></a><a class="ref-hub-card" data-q="wlmm-136 port scan / horizontal sweep detected discovery t1046 tracking db: &gt;=10 ports / 60s" href="wlmm-136.html"><strong>WLMM-136 · High</strong><span>Port Scan / Horizontal Sweep Detected</span><small>T1046 · Tracking DB: &gt;=10 ports / 60s</small></a><a class="ref-hub-card" data-q="wlmm-151 maltrail known mass scanner activity discovery t1046 tracking db: maltrail mass_scanner" href="wlmm-151.html"><strong>WLMM-151 · Medium</strong><span>Maltrail Known Mass Scanner Activity</span><small>T1046 · Tracking DB: Maltrail mass_scanner</small></a></div></section><section style="margin-top:34px;"><h2>Exfiltration (3)</h2><div class="ref-hub-grid"><a class="ref-hub-card" data-q="wlmm-109 cloud storage / bulk exfiltration utility exfiltration t1567.002 regex: rclone/azcopy/winscp" href="wlmm-109.html"><strong>WLMM-109 · High</strong><span>Cloud Storage / Bulk Exfiltration Utility</span><small>T1567.002 · Regex: rclone/azcopy/winscp</small></a><a class="ref-hub-card" data-q="wlmm-112 discord / telegram / pastebin data exfil url exfiltration t1567 regex: webhook/telegram/transfer.sh" href="wlmm-112.html"><strong>WLMM-112 · High</strong><span>Discord / Telegram / Pastebin Data Exfil URL</span><small>T1567 · Regex: webhook/telegram/transfer.sh</small></a><a class="ref-hub-card" data-q="wlmm-139 potential outbound data exfiltration burst exfiltration t1041 tracking db: &gt;=40 hits/60s" href="wlmm-139.html"><strong>WLMM-139 · High</strong><span>Potential Outbound Data Exfiltration Burst</span><small>T1041 · Tracking DB: &gt;=40 hits/60s</small></a></div></section><section style="margin-top:34px;"><h2>Collection (2)</h2><div class="ref-hub-grid"><a class="ref-hub-card" data-q="wlmm-094 keylogger / clipboard / screen capture api collection t1056.001 regex: keylog / clipboard api" href="wlmm-094.html"><strong>WLMM-094 · High</strong><span>Keylogger / Clipboard / Screen Capture API</span><small>T1056.001 · Regex: keylog / clipboard API</small></a><a class="ref-hub-card" data-q="wlmm-105 data staging / passworded archive export collection t1560.001 regex: 7z -p / robocopy / staging" href="wlmm-105.html"><strong>WLMM-105 · Medium</strong><span>Data Staging / Passworded Archive Export</span><small>T1560.001 · Regex: 7z -p / robocopy / staging</small></a></div></section><section style="margin-top:34px;"><h2>Reconnaissance (1)</h2><div class="ref-hub-grid"><a class="ref-hub-card" data-q="wlmm-153 multi-feed known attacker ip hit reconnaissance t1595 tracking db: cins/et/dshield/greensnow/blocklist.de" href="wlmm-153.html"><strong>WLMM-153 · High</strong><span>Multi-Feed Known Attacker IP Hit</span><small>T1595 · Tracking DB: CINS/ET/DShield/GreenSnow/Blocklist.de</small></a></div></section>
       </div>
     </section>
-
-    <!-- BAND 3: DEEP EMERALD ACTION BAND WITH SCROLLING LIVE FEED -->
-    <section class="emerald-band">
-      <div class="container">
-        <div class="emerald-grid">
-          <div>
-            <h2>Experience WLMM EventPrism in action</h2>
-            <p>Watch real Windows Event IDs, PowerShell obfuscation, Kerberoasting bursts, CISA KEV CVEs, and malicious drivers surface instantaneously—processed 100% locally with zero open ports.</p>
-            <a class="btn-pill btn-pill-white" href="knowledge-base.html">Try the Knowledge Base →</a>
-          </div>
-          <div class="feed-window" aria-label="Live simulated detection stream">
-            <div class="feed-track"><div class="feed-card crit"><div><strong>Security · Event 1102</strong><span>Audit log clear detected · MITRE T1070.001</span></div><span class="feed-chk">✓</span></div><div class="feed-card warn"><div><strong>PowerShell · Event 4104</strong><span>UTF-16LE Base64 decoded · Shannon entropy 5.4</span></div><span class="feed-chk">✓</span></div><div class="feed-card crit"><div><strong>Sysmon · Event 10 LSASS</strong><span>Credential access attempt · Rule WLMM-042</span></div><span class="feed-chk">✓</span></div><div class="feed-card warn"><div><strong>Kerberos · Event 4769</strong><span>RC4 downgrade burst (0x17) · T1558.003</span></div><span class="feed-chk">✓</span></div><div class="feed-card crit"><div><strong>CISA KEV · Enrichment</strong><span>Active ransomware CVE upgraded to Critical</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>GeoIP · Tor / C2 Match</strong><span>1.1M+ offline IOC hit · zero DNS leak</span></div><span class="feed-chk">✓</span></div><div class="feed-card warn"><div><strong>LOLDrivers · BYOVD</strong><span>Vulnerable kernel driver SHA-256 flagged</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>Defender · ASR Triggered</strong><span>19 official rules audited via Registry</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>Telemetry v5.0 · Auditpol</strong><span>50+2 GUID subcategories verified (en/ar/hi)</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>Case Bundle · Exported</strong><span>SHA-256 hash-chained wlmm-audit.jsonl</span></div><span class="feed-chk">✓</span></div><div class="feed-card crit"><div><strong>Security · Event 1102</strong><span>Audit log clear detected · MITRE T1070.001</span></div><span class="feed-chk">✓</span></div><div class="feed-card warn"><div><strong>PowerShell · Event 4104</strong><span>UTF-16LE Base64 decoded · Shannon entropy 5.4</span></div><span class="feed-chk">✓</span></div><div class="feed-card crit"><div><strong>Sysmon · Event 10 LSASS</strong><span>Credential access attempt · Rule WLMM-042</span></div><span class="feed-chk">✓</span></div><div class="feed-card warn"><div><strong>Kerberos · Event 4769</strong><span>RC4 downgrade burst (0x17) · T1558.003</span></div><span class="feed-chk">✓</span></div><div class="feed-card crit"><div><strong>CISA KEV · Enrichment</strong><span>Active ransomware CVE upgraded to Critical</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>GeoIP · Tor / C2 Match</strong><span>1.1M+ offline IOC hit · zero DNS leak</span></div><span class="feed-chk">✓</span></div><div class="feed-card warn"><div><strong>LOLDrivers · BYOVD</strong><span>Vulnerable kernel driver SHA-256 flagged</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>Defender · ASR Triggered</strong><span>19 official rules audited via Registry</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>Telemetry v5.0 · Auditpol</strong><span>50+2 GUID subcategories verified (en/ar/hi)</span></div><span class="feed-chk">✓</span></div><div class="feed-card "><div><strong>Case Bundle · Exported</strong><span>SHA-256 hash-chained wlmm-audit.jsonl</span></div><span class="feed-chk">✓</span></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- BAND 4: 3x3 ROUNDED FEATURES OVERVIEW -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2>Features Overview</h2>
-          <p>Engineered for SOC analysts, incident responders, and Windows administrators who demand full visibility with complete privacy.</p>
-        </div>
-        <div class="feat-grid">
-          <article class="feat-card"><div class="feat-top"><span class="feat-ico">⊞</span><h3>OS-Drive Deep Scanner</h3></div><p>Auto-detects the volume hosting Windows, skips removable/network drives and reparse points, and cleans or archives logs safely with SHA-256 checks. Review <a href="guides/offline-evtx-dfir-triage-checklist.html">offline triage best practices</a>.</p><a class="feat-more" href="features.html#scanner">Explore OS-Drive Scanner ›</a></article>
-          <article class="feat-card"><div class="feat-top"><span class="feat-ico">🛡</span><h3>Enterprise Telemetry v5.0</h3></div><p>One-click hardening configures 120 DFIR/Server channels, 50 (+2 optional) <a href="guides/windows-maximum-logging-auditpol.html">GUID auditpol subcategories</a>, Event 4688 CmdLine, 19 Defender ASR rules, and full rollback snapshots.</p><a class="feat-more" href="features.html#telemetry">Explore Telemetry v5.0 ›</a></article>
-          <article class="feat-card"><div class="feat-top"><span class="feat-ico">⌘</span><h3>Command-Line &amp; Script Hunting</h3></div><p>Inspect <a href="guides/windows-event-id-4688-command-line.html">Event ID 4688</a> arguments and <a href="guides/powershell-script-block-logging-4104.html">PowerShell 4104</a> script blocks with automatic Base64 UTF-16LE decoding and Shannon entropy scoring.</p><a class="feat-more" href="features.html#intel">Explore Command-Line Hunting ›</a></article>
-          <article class="feat-card"><div class="feat-top"><span class="feat-ico">◎</span><h3>Live GeoIP Map &amp; 249 Flags</h3></div><p>Visualize remote sockets on a Natural Earth vector world map with Full-Screen mode, 9 offline MMDBs, Tor/Proxy/VPN detection, and all 249 HD ISO 3166-1 country flags.</p><a class="feat-more" href="features.html#geoip">Explore Offline GeoIP Map ›</a></article>
-          <article class="feat-card"><div class="feat-top"><span class="feat-ico">✦</span><h3>14,012 External Rules</h3></div><p>Stream SigmaHQ, Hayabusa, Elastic, Splunk, and Azure Sentinel rules straight from lossless ZIP archives alongside 278 real-world EVTX attack samples in <code>Tracking DB</code>.</p><a class="feat-more" href="features.html#corpus">Explore 14,012 External Rules ›</a></article>
-          <article class="feat-card"><div class="feat-top"><span class="feat-ico">!</span><h3>Ransomware &amp; KEV Enrichment</h3></div><p>Correlates <a href="guides/ransomware-early-warning-windows-logs.html">pre-encryption signals</a>, Event 1102 log clears, and 1,870 CISA KEV CVEs—upgrading known ransomware vulnerabilities to Critical automatically.</p><a class="feat-more" href="knowledge-base.html">Explore KEV ›</a></article>
-          <article class="feat-card"><div class="feat-top"><span class="feat-ico">⚡</span><h3>LOLBAS, LOLRMM &amp; HijackLibs</h3></div><p>Cross-check processes and DLL loads against <a href="guides/living-off-the-land-lolbas-detection.html">259 LOLBAS binaries</a>, 263 RMM tools, 623 HijackLibs DLLs, and 699 vulnerable BYOVD kernel drivers.</p><a class="feat-more" href="knowledge-base.html">Search Records ›</a></article>
-          <article class="feat-card"><div class="feat-top"><span class="feat-ico">✓</span><h3>6-Framework Compliance</h3></div><p>Track auditing posture across six security frameworks with locale-independent Win32 policy checks, SHA-256 FIM, and a hash-chained <code>wlmm-audit.jsonl</code> ledger.</p><a class="feat-more" href="features.html#dfir">Explore 6-Framework Compliance ›</a></article>
-          <article class="feat-card"><div class="feat-top"><span class="feat-ico">文</span><h3>16 Languages + Auto RTL</h3></div><p>Switch instantly between English, Hindi, Spanish, French, German, Portuguese, Arabic (RTL), Chinese, Japanese, Korean, Russian, Indonesian, Turkish, Italian, and Dutch.</p><a class="feat-more" href="features.html#global">Explore 16 Languages + RTL ›</a></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- BAND 4.5: REAL APPLICATION SCREENSHOTS GALLERY (ALL 12 MODULES) -->
-    <section class="shot-band" id="screenshots" aria-labelledby="shots-heading">
-      <div class="container">
-        <div class="section-head">
-          <h2 id="shots-heading">Real Interface — Inside WLMM EventPrism v2.0.0</h2>
-          <p>Twelve unedited, high-resolution captures from the native Windows <code>.NET 10</code> desktop console. Click any screen to inspect full size.</p>
-        </div>
-        <div class="shot-grid">
-          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-live-dashboard.webp" data-caption="Live Dashboard — LIVE monitoring orb, 6 KPI tiles, EPS sparkline & severity donut across 3,648 sources." aria-label="View full-size screenshot: Live Dashboard"><img src="assets/screenshots/wlmm-live-dashboard.webp" alt="WLMM EventPrism v2.0.0 Live Dashboard showing active monitoring orb, 3,648 discovered log sources, 1,216 event channels, 2,432 third-party files, live EPS rate graph, and severity donut." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Live Dashboard</strong><span>LIVE monitoring orb, 6 KPI tiles, EPS sparkline & severity donut across 3,648 sources.</span></figcaption></figure>
-          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-geoip-map.webp" data-caption="Network Logs & Live GeoIP Map — 9 offline MMDBs, 1.1M+ threat IOCs, Natural Earth map, country flags, Full Screen & IP lookup." aria-label="View full-size screenshot: Network Logs & Live GeoIP Map"><img src="assets/screenshots/wlmm-geoip-map.webp" alt="WLMM EventPrism Network Logs and Live Global Geo-Location Map displaying 803 network logs, 38 public IPs, 8 countries, 11,13,491 loaded threat IOCs, flag pins, and instant 9-DB IP lookup." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Network Logs & Live GeoIP Map</strong><span>9 offline MMDBs, 1.1M+ threat IOCs, Natural Earth map, country flags, Full Screen & IP lookup.</span></figcaption></figure>
-          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-threat-detection.webp" data-caption="Threat & Anomaly Detection — Triggered SOC/DFIR alerts with triage dropdowns and all 159 built-in MITRE ATT&CK rules." aria-label="View full-size screenshot: Threat & Anomaly Detection"><img src="assets/screenshots/wlmm-threat-detection.webp" alt="WLMM EventPrism Threat & Anomaly Detection screen displaying triggered Critical and Medium alerts above the armed catalog of 159 built-in MITRE ATT&CK rules (WLMM-001 through WLMM-008 visible)." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Threat & Anomaly Detection</strong><span>Triggered SOC/DFIR alerts with triage dropdowns and all 159 built-in MITRE ATT&CK rules.</span></figcaption></figure>
-          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-intelligence-hub.webp" data-caption="Intelligence Hub — Composite 0–100 risk score, 15m correlated attack chains, anomalies, decoded payloads & SNR." aria-label="View full-size screenshot: Intelligence Hub"><img src="assets/screenshots/wlmm-intelligence-hub.webp" alt="WLMM EventPrism Intelligence Hub showing risk score, correlated 15-minute multi-stage MITRE attack chain, prioritized recommendations, anomalies, and decoded obfuscated payloads." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Intelligence Hub</strong><span>Composite 0–100 risk score, 15m correlated attack chains, anomalies, decoded payloads & SNR.</span></figcaption></figure>
-          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-configure-telemetry.webp" data-caption="Configure & Telemetry v5.0 — DEEP SCAN orb (OS drive C:\ only) and one-click Enterprise Telemetry Profile v5.0 with rollback." aria-label="View full-size screenshot: Configure & Telemetry v5.0"><img src="assets/screenshots/wlmm-configure-telemetry.webp" alt="WLMM EventPrism Configure tab displaying OS-drive-only deep scan completion, 120 DFIR/Server channels, 50 GUID auditpol subcategories, 19 Defender ASR rules, and Sysmon 4.90 options." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Configure & Telemetry v5.0</strong><span>DEEP SCAN orb (OS drive C:\ only) and one-click Enterprise Telemetry Profile v5.0 with rollback.</span></figcaption></figure>
-          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-dfir-hunt.webp" data-caption="DFIR, Forensics & Hunt — 7-tab workbench: Autoruns, Processes, Prefetch/Amcache/SRUM, Offline EVTX, Corpus, Compliance & FIM." aria-label="View full-size screenshot: DFIR, Forensics & Hunt"><img src="assets/screenshots/wlmm-dfir-hunt.webp" alt="WLMM EventPrism DFIR, Forensics & Hunt tab listing Registry Autoruns, IFEO hijack findings, and service persistence entries alongside 7 forensic sub-tabs." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>DFIR, Forensics & Hunt</strong><span>7-tab workbench: Autoruns, Processes, Prefetch/Amcache/SRUM, Offline EVTX, Corpus, Compliance & FIM.</span></figcaption></figure>
-          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-live-events.webp" data-caption="Live Events Explorer — Real-time unified event stream with Event ID filtering, CSV/JSON/JSONL/HTML export & XML inspector." aria-label="View full-size screenshot: Live Events Explorer"><img src="assets/screenshots/wlmm-live-events.webp" alt="WLMM EventPrism Live Events Explorer showing 4,631 unified events, Event ID 4673 AuditFailure rows, quick export buttons, and live auto-update filtering." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Live Events Explorer</strong><span>Real-time unified event stream with Event ID filtering, CSV/JSON/JSONL/HTML export & XML inspector.</span></figcaption></figure>
-          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-audit-posture.webp" data-caption="Audit & Telemetry Posture — Read-only pre-change checks flagging missing Event 4688 CmdLine, 4104 SBL, 4103 & Transcription." aria-label="View full-size screenshot: Audit & Telemetry Posture"><img src="assets/screenshots/wlmm-audit-posture.webp" alt="WLMM EventPrism Audit & Telemetry Posture screen flagging missing Event ID 4688 command-line logging, PowerShell 4104 Script Block Logging, Module Logging, and Transcription gaps." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Audit & Telemetry Posture</strong><span>Read-only pre-change checks flagging missing Event 4688 CmdLine, 4104 SBL, 4103 & Transcription.</span></figcaption></figure>
-          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-third-party-artifacts.webp" data-caption="Third-Party Artifacts — OS-drive discovery across 2,432 files by category and format (EVTX, Plaintext, JSONL, ETL, W3C)." aria-label="View full-size screenshot: Third-Party Artifacts"><img src="assets/screenshots/wlmm-third-party-artifacts.webp" alt="WLMM EventPrism Third-Party Artifacts view categorizing 2,432 log files across Third-Party Apps, Core Windows, Browsers, Drivers & GPU, and Defender with EVTX/JSONL/ETL format bars." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Third-Party Artifacts</strong><span>OS-drive discovery across 2,432 files by category and format (EVTX, Plaintext, JSONL, ETL, W3C).</span></figcaption></figure>
-          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-analytics-forensics.webp" data-caption="Analytics & Forensics — EPS timeline with alert markers, Top Event IDs, Top Log Sources, Accounts & MITRE Tactics." aria-label="View full-size screenshot: Analytics & Forensics"><img src="assets/screenshots/wlmm-analytics-forensics.webp" alt="WLMM EventPrism Analytics & Forensics tab showing real-time throughput timeline, top Windows Event IDs (5156, 5158, 4673, 4688), active log sources, accounts, and MITRE ATT&CK tactic counts." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Analytics & Forensics</strong><span>EPS timeline with alert markers, Top Event IDs, Top Log Sources, Accounts & MITRE Tactics.</span></figcaption></figure>
-          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-retention-exports.webp" data-caption="Retention, Backups & Exports — SHA-256 exports, Forensic Case Bundle (.zip), Storage Analyzer & 685 hash-chained audit records." aria-label="View full-size screenshot: Retention, Backups & Exports"><img src="assets/screenshots/wlmm-retention-exports.webp" alt="WLMM EventPrism Retention, Backups & Exports screen showing verified 685 hash-chained audit records, SHA-256 backup manifest, storage analyzer, and Forensic Case (.zip) export controls." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Retention, Backups & Exports</strong><span>SHA-256 exports, Forensic Case Bundle (.zip), Storage Analyzer & 685 hash-chained audit records.</span></figcaption></figure>
-          <figure class="shot-card"><button type="button" class="shot-btn" data-full="assets/screenshots/wlmm-settings-health.webp" data-caption="Settings & System Health — 0.3% CPU live health, Dark/Light Glass mode, 16 languages + RTL, OS-drive scope & security checklist." aria-label="View full-size screenshot: Settings & System Health"><img src="assets/screenshots/wlmm-settings-health.webp" alt="WLMM EventPrism Settings & System Health tab showing 0.3% CPU usage, 159 active watchers, Dark/Light Glass toggle, Auto/16-language selector, OS-drive-only scan notice, and architecture checklist." width="1600" height="900" loading="lazy" decoding="async" /><span class="shot-zoom" aria-hidden="true">🔍 Expand</span></button><figcaption class="shot-cap"><strong>Settings & System Health</strong><span>0.3% CPU live health, Dark/Light Glass mode, 16 languages + RTL, OS-drive scope & security checklist.</span></figcaption></figure>
-        </div>
-        <div style="text-align:center;margin-top:28px;">
-          <a class="btn-pill btn-pill-outline" href="features.html">Explore All Module Deep-Dives →</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- BAND 5: DARK FOREST-BLACK CONTRAST SECTION (#0a1816) -->
-    <section class="dark-band">
-      <div class="container">
-        <div class="section-head">
-          <h2>Built for zero-trust, offline defense</h2>
-          <p>Ensuring privacy, host stability, global compatibility, and forensic integrity on every Windows machine.</p>
-        </div>
-        <div class="res-grid">
-          <article class="res-card"><span class="res-tag">ZERO ATTACK SURFACE</span><h3>0 Open Ports · 100% In-Process</h3><p>No local HTTP server, no WebSocket listener, no bundled Chromium, and no loose <code>.ps1</code> or <code>.bat</code> helpers. Everything executes safely inside one native WPF binary.</p><a class="feat-more" href="compare.html">Compare architectures ›</a></article>
-          <article class="res-card"><span class="res-tag">HOST STABILITY</span><h3>Adaptive Load Governor</h3><p>After parallel deep scans finish, WLMM automatically shifts between <code>ECO</code>, <code>BALANCED</code>, and <code>PROTECT</code> modes so live monitoring stays silky smooth without lagging the PC.</p><a class="feat-more" href="docs.html">Read tuning docs ›</a></article>
-          <article class="res-card"><span class="res-tag">GLOBAL ACCESS</span><h3>249 Flags &amp; Locale-Safe Win32 APIs</h3><p>Uses canonical GUID <code>AuditQuerySystemPolicy</code>, WellKnown SIDs, and Registry checks so auditing accuracy never breaks on non-English Windows 10, 11, or Server hosts.</p><a class="feat-more" href="guides/windows-maximum-logging-auditpol.html">See GUID guide ›</a></article>
-          <article class="res-card"><span class="res-tag">OPEN KNOWLEDGE</span><h3>5,217+ Verified Reference Records</h3><p>Browse real WLMM rules, MITRE ATT&amp;CK techniques, CISA KEV CVEs, LOLBAS, LOLRMM, HijackLibs, and LOLDrivers right on <strong>wlmm.org</strong>—powered by structured JSON.</p><a class="feat-more" href="knowledge-base.html">Open Knowledge Base ›</a></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- BAND 6: SOFT PASTEL ARCHITECTURE & BENCHMARKS SHOWCASE -->
-    <section class="pastel-band">
-      <div class="container">
-        <div class="section-head">
-          <h2>Your entire Windows defense stack, one platform</h2>
-          <p>Compressed offline <code>Tracking DB</code> loads 130× faster and reduces disk footprint by 83.2% with SHA-256 verification.</p>
-        </div>
-        <img src="assets/wlmm-architecture-light.svg" alt="WLMM five-stage offline pipeline diagram" width="1200" height="248" loading="lazy" style="margin-bottom:28px;"  decoding="async" />
-        <img src="assets/wlmm-benchmarks-light.svg" alt="WLMM verified benchmarks: 83.2% smaller Tracking DB, 130x faster load, ~5,000x faster storage scan, 282/282 tests passed" width="1200" height="260" loading="lazy"  decoding="async" />
-      </div>
-    </section>
-
-    <!-- BAND 7: GLOBAL FLAGS + GUIDES CAROUSEL + FAQ + PRE-FOOTER CTA -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2>Trusted <span class="grad-lime">worldwide</span> visibility &amp; playbooks</h2>
-          <p>Complete offline ISO 3166-1 flag packs and practical DFIR guides built for global defenders.</p>
-        </div>
-        <img src="assets/wlmm-flags-light.svg" alt="Animated marquee of all 249 ISO 3166-1 country and territory flags bundled offline inside WLMM" width="1200" height="142" loading="lazy" style="margin-bottom:44px;"  decoding="async" />
-
-        <div class="car-wrap">
-          <div class="car-track">
-            <article class="car-card"><span class="res-tag">GUIDE · EVENT 4688</span><h3>Command-Line Process Auditing</h3><p>Capture full command lines in Security Event 4688 to spot encoded PowerShell, LOLBins, and lateral movement early.</p><a class="btn-sm green" style="width:fit-content;margin-top:auto;" href="guides/windows-event-id-4688-command-line.html">Read guide</a></article>
-            <article class="car-card"><span class="res-tag">GUIDE · SYSMON 4.90</span><h3>Sysmon Deployment &amp; Hardening</h3><p>Essential Event IDs (1, 3, 7, 10, 11, 13, 22), XML validation, and WinVerifyTrust safety for workstations and servers.</p><a class="feat-more" href="guides/sysmon-windows-deployment-guide.html">Read guide ›</a></article>
-            <article class="car-card"><span class="res-tag">GUIDE · RANSOMWARE</span><h3>Early-Warning Ransomware Signals</h3><p>Detect Event 1102 log clearing, shadow-copy deletion, Defender tampering, and LOLRMM tools before encryption finishes.</p><a class="feat-more" href="guides/ransomware-early-warning-windows-logs.html">Read guide ›</a></article>
-            <article class="car-card"><span class="res-tag">GUIDE · ACTIVE DIRECTORY</span><h3>Detecting Kerberoasting (4769)</h3><p>Spot RC4 downgrade bursts (0x17), filter SPN noise, and migrate service accounts safely to gMSA.</p><a class="feat-more" href="guides/detecting-kerberoasting-event-4769.html">Read guide ›</a></article>
-            <article class="car-card"><span class="res-tag">GUIDE · AUDITPOL</span><h3>GUID-Based Maximum Logging</h3><p>Build locale-independent Windows audit baselines using Win32 AuditQuerySystemPolicy across non-English OS installs.</p><a class="feat-more" href="guides/windows-maximum-logging-auditpol.html">Read guide ›</a></article>
-            <article class="car-card"><span class="res-tag">GUIDE · DFIR</span><h3>Offline EVTX Triage Checklist</h3><p>Preserve channels, verify SHA-256 chain of custody, run Sigma hunts, and produce CWE-1236-safe reports.</p><a class="feat-more" href="guides/offline-evtx-dfir-triage-checklist.html">Read guide ›</a></article>
-          </div>
-          <div class="car-nav">
-            <button type="button" class="car-btn" id="carPrev" aria-label="Previous guides">←</button>
-            <button type="button" class="car-btn active" id="carNext" aria-label="Next guides">→</button>
-          </div>
-        </div>
-
-        <div class="section-head" style="margin-top:68px;">
-          <h2>Frequently Asked Questions</h2>
-        </div>
-        <div class="faq-list">
-          <details class="faq-item"><summary>What is WLMM EventPrism and how is it different from Event Viewer?</summary><div class="faq-body">WLMM (Windows Logs Management &amp; Monitoring) is a free, MIT-licensed native desktop monitor that replaces slow Event Viewer filtering with parallel OS-drive discovery, 159 built-in MITRE ATT&amp;CK rules, 14,012 external Sigma/Hayabusa/Elastic/Splunk/Sentinel rules, 1.1M+ threat IOCs, live GeoIP mapping, and 1-click Forensic Case Bundles.</div></details>
-          <details class="faq-item"><summary>Does WLMM require internet access or open any network ports?</summary><div class="faq-body">No. It runs 100% locally and in-process with zero open TCP or localhost ports and zero telemetry uploads. Optional outbound HTTPS is used only if you trigger the opt-in Microsoft-signed Sysmon download (TLS 1.2+/1.3, <code>WinVerifyTrust</code>, 20 MB streaming cap).</div></details>
-          <details class="faq-item"><summary>Which Windows versions and architectures are supported?</summary><div class="faq-body">Windows 10, Windows 11, and Windows Server 2016, 2019, 2022, and 2025 on both <strong>x64</strong> and <strong>ARM64</strong>. Self-contained ZIPs bundle the .NET 10 runtime.</div></details>
-          <details class="faq-item"><summary>Why does Windows SmartScreen warn on first launch?</summary><div class="faq-body">Public v2.0.0 binaries are currently unsigned (no paid OV/EV Authenticode certificate yet). Verify published SHA-256 checksums on our <a href="download.html">Download page</a> or build directly from source.</div></details>
-                    <details class="faq-item"><summary>Is WLMM EventPrism related to Windows Live Movie Maker or EventPrism apps?</summary><div class="faq-body">No. WLMM EventPrism (wlmm.org) stands for Windows Logs Management &amp; Monitoring—a free, MIT-licensed cybersecurity, SIEM, and DFIR desktop tool built by Xpert4Cyber. It has no affiliation with Microsoft Windows Live Movie Maker or event-planning services and mobile apps named EventPrism.</div></details>
-          <details class="faq-item"><summary>Is WLMM free for personal and commercial SOC use?</summary><div class="faq-body">Yes — released under the permissive MIT License for free personal, educational, DFIR, and commercial use.</div></details>
-        </div>
-
-        <div style="text-align:center;margin:58px 0 42px;">
-          <h2 style="font-size:clamp(1.7rem,3vw,2.3rem);color:var(--text);margin:0 0 18px;">Ready to upgrade your Windows log visibility?</h2>
-          <a class="btn-pill btn-pill-green" href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/releases" target="_blank" rel="noopener noreferrer">Download WLMM v2.0.0 — Free</a>
-        </div>
-
-        <div class="dev-card">
-          <img class="dev-avatar" src="assets/developer.webp" alt="Xpert4Cyber developer portrait" width="76" height="76" loading="lazy"  decoding="async" />
-          <div style="flex:1 1 320px;">
-            <h3 style="margin:0 0 4px;color:var(--text);">Developed by <a href="https://github.com/xpert4cyber" target="_blank" rel="noopener noreferrer">Xpert4Cyber</a></h3>
-            <p style="margin:0;color:var(--body);font-size:0.94rem;">Open-source, free forever, and community-supported. Donations help fund rule updates, code signing, and Windows Server/ARM64 validation.</p>
-          </div>
-          <div style="display:flex;flex-wrap:wrap;gap:10px;">
-            <a class="btn-pill btn-pill-green" style="padding:11px 22px;font-size:0.8rem;" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate via PayPal</a>
-            <a class="btn-pill btn-pill-outline" style="padding:11px 20px;font-size:0.8rem;" href="contact.html">Contact Us</a>
-          </div>
-        </div>
-      </div>
-    </section>
+<script>
+document.getElementById('hubFilter')?.addEventListener('input', function(e){
+  const q = e.target.value.trim().toLowerCase();
+  document.querySelectorAll('.ref-hub-card').forEach(c => {
+    c.style.display = (!q || (c.dataset.q || '').includes(q)) ? '' : 'none';
+  });
+});
+</script>
   </main>
-
-  <footer class="site-footer">
+<footer class="site-footer">
     <div class="container">
       <div class="footer-summary">
         <strong>All-in-one Windows defense:</strong>
-        <a href="features.html#scanner">OS-Drive Scanner</a> ·
-        <a href="features.html#telemetry">Telemetry v5.0</a> ·
-        <a href="guides/sysmon-windows-deployment-guide.html">Sysmon 4.90</a> ·
-        <a href="knowledge-base.html">MITRE ATT&amp;CK</a> ·
-        <a href="features.html#corpus">Sigma / Hayabusa</a> ·
-        <a href="features.html#geoip">GeoIP Map &amp; 249 Flags</a> ·
-        <a href="features.html#intel">Welford Anomaly</a> ·
-        <a href="features.html#dfir">DFIR &amp; FIM</a> · <a href="event-ids/">Event IDs (638)</a> · <a href="rules/">WLMM Rules (159)</a> · <a href="lolbas/">LOLBAS (259)</a>
+        <a href="../features.html#scanner">OS-Drive Scanner</a> ·
+        <a href="../features.html#telemetry">Telemetry v5.0</a> ·
+        <a href="../guides/sysmon-windows-deployment-guide.html">Sysmon 4.90</a> ·
+        <a href="../knowledge-base.html">MITRE ATT&amp;CK</a> ·
+        <a href="../features.html#corpus">Sigma / Hayabusa</a> ·
+        <a href="../features.html#geoip">GeoIP Map &amp; 249 Flags</a> ·
+        <a href="../features.html#intel">Welford Anomaly</a> ·
+        <a href="../features.html#dfir">DFIR &amp; FIM</a> · <a href="../event-ids/">Event IDs (638)</a> · <a href="../rules/">WLMM Rules (159)</a> · <a href="../lolbas/">LOLBAS (259)</a> · <a href="../event-ids/">Event IDs (638)</a> · <a href="../rules/">WLMM Rules (159)</a> · <a href="../lolbas/">LOLBAS (259)</a>
       </div>
       <div class="footer-grid">
         <div>
           <a class="brand" href="/" style="margin-bottom:12px;">
-            <img src="assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
+            <img src="../assets/wlmm-logo.png" alt="WLMM EventPrism Logo" width="34" height="34"  decoding="async" />
             <span class="brand-text"><span class="brand-name">WLMM</span><span class="brand-sub">EventPrism</span></span>
           </a>
           <p style="font-size:0.89rem;color:#475569;max-width:34ch;margin:8px 0 16px;">Free, MIT-licensed offline Windows event log manager, SIEM, SOC &amp; DFIR monitor with zero open network ports.</p>
@@ -651,54 +269,53 @@
         <div>
           <p class="footer-heading">Monitoring &amp; Intel</p>
           <ul class="footer-links">
-            <li><a href="features.html">All Features</a></li>
-            <li><a href="download.html">Download x64 &amp; ARM64</a></li>
-            <li><a href="knowledge-base.html">Knowledge Base (5,217+)</a></li>
-            <li><a href="compare.html">Compare Alternatives</a></li>
-            <li><a href="docs.html">Documentation &amp; CLI</a></li>
+            <li><a href="../features.html">All Features</a></li>
+            <li><a href="../download.html">Download x64 &amp; ARM64</a></li>
+            <li><a href="../knowledge-base.html">Knowledge Base (5,217+)</a></li>
+            <li><a href="../compare.html">Compare Alternatives</a></li>
+            <li><a href="../docs.html">Documentation &amp; CLI</a></li>
           </ul>
         </div>
         <div>
           <p class="footer-heading">DFIR Guides</p>
           <ul class="footer-links">
-            <li><a href="guides.html">All 8 Technical Guides</a></li>
-            <li><a href="guides/windows-event-id-4688-command-line.html">Event ID 4688 Guide</a></li>
-            <li><a href="guides/sysmon-windows-deployment-guide.html">Sysmon 4.90 Setup</a></li>
-            <li><a href="guides/powershell-script-block-logging-4104.html">PowerShell 4104</a></li>
-            <li><a href="guides/ransomware-early-warning-windows-logs.html">Ransomware Signals</a></li>
+            <li><a href="../guides.html">All 8 Technical Guides</a></li>
+            <li><a href="../guides/windows-event-id-4688-command-line.html">Event ID 4688 Guide</a></li>
+            <li><a href="../guides/sysmon-windows-deployment-guide.html">Sysmon 4.90 Setup</a></li>
+            <li><a href="../guides/powershell-script-block-logging-4104.html">PowerShell 4104</a></li>
+            <li><a href="../guides/ransomware-early-warning-windows-logs.html">Ransomware Signals</a></li>
           </ul>
         </div>
         <div>
           <p class="footer-heading">Resources &amp; Legal</p>
           <ul class="footer-links">
-            <li><a href="about.html">About &amp; Mission</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
-            <li><a href="privacy-policy.html">Privacy Policy</a></li>
-            <li><a href="terms.html">Terms of Service</a></li>
-            <li><a href="cookies.html">Cookie Policy</a></li>
-            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="../about.html">About &amp; Mission</a></li>
+            <li><a href="../contact.html">Contact Us</a></li>
+            <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="../terms.html">Terms of Service</a></li>
+            <li><a href="../cookies.html">Cookie Policy</a></li>
+            <li><a href="../disclaimer.html">Disclaimer</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <div class="footer-legal">
           <a href="/">Home</a> ·
-          <a href="privacy-policy.html">Privacy Policy</a> ·
-          <a href="terms.html">Terms</a> ·
-          <a href="cookies.html">Cookies</a> ·
-          <a href="disclaimer.html">Disclaimer</a> ·
-          <a href="sitemap.xml">Sitemap</a> ·
+          <a href="../privacy-policy.html">Privacy Policy</a> ·
+          <a href="../terms.html">Terms</a> ·
+          <a href="../cookies.html">Cookies</a> ·
+          <a href="../disclaimer.html">Disclaimer</a> ·
+          <a href="../sitemap.xml">Sitemap</a> ·
           <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">Security</a>
         </div>
         <div>© 2027 WLMM EventPrism (wlmm.org) · MIT License · Developed by <a href="https://github.com/xpert4cyber" target="_blank" rel="noopener noreferrer" style="font-weight:700;">Xpert4Cyber</a></div>
       </div>
     </div>
   </footer>
-
-  <!-- Right-edge sticky action dock (desktop only) -->
+<!-- Right-edge sticky action dock (desktop only) -->
   <div class="side-dock" aria-label="Quick actions">
     <a class="dock-btn" href="https://www.paypal.com/ncp/payment/NC6X9GYLLUP7G" target="_blank" rel="noopener noreferrer">♥ Donate</a>
-    <a class="dock-btn alt" href="contact.html">Contact</a>
+    <a class="dock-btn alt" href="../contact.html">Contact</a>
   </div>
 
   <!-- Circular SVG Scroll-Progress Go-To-Top Button -->
@@ -710,7 +327,6 @@
     <span class="gt-center"><span class="gt-arrow">↑</span><span id="goTopPct">0%</span></span>
   </button>
 
-  <script src="assets/site.js" defer></script>
-
+  <script src="../assets/site.js" defer></script>
 </body>
 </html>
